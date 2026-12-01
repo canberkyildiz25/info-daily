@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Articles — InfoDaily',
-  description: 'Every technology and gaming guide on InfoDaily, newest first.',
+  description: 'Every news story and guide on InfoDaily, newest first.',
   alternates: { canonical: 'https://www.infodaily.net/articles' },
 };
 
@@ -26,8 +26,8 @@ export default function ArticlesPage() {
     <div>
       <PageHead
         label="Index"
-        title="All guides"
-        intro="Every technology and gaming guide on InfoDaily, newest first."
+        title="All articles"
+        intro="Every news story and guide on InfoDaily, newest first."
       >
         <nav aria-label="Jump to section" className="mt-8 flex flex-wrap gap-x-8">
           {categoriesWithPosts.map(cat => (
@@ -48,7 +48,7 @@ export default function ArticlesPage() {
             <SectionHead
               id={`h-${cat.slug}`}
               title={cat.label}
-              meta={`${cat.posts.length} guides`}
+              meta={`${cat.posts.length} ${cat.posts.length === 1 ? 'article' : 'articles'}`}
               href={`/category/${cat.slug}`}
               linkLabel={`${cat.label} page`}
             />

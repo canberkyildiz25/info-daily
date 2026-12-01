@@ -79,9 +79,9 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       </PageHead>
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10">
-        <SectionHead id="guides" title="Guides" meta={`${allPosts.length} in the archive`} />
+        <SectionHead id="guides" title="Articles" meta={`${allPosts.length} in the archive`} />
         {posts.length === 0 ? (
-          <p className="text-[var(--text-muted)] py-20">No guides yet.</p>
+          <p className="text-[var(--text-muted)] py-20">No articles yet.</p>
         ) : (
           <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
             {posts.map(post => (

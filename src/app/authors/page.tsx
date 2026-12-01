@@ -42,7 +42,7 @@ export default function AuthorsPage() {
         intro="We publish practical guides and timely explainers under one accountable editorial byline. Here is who that is, what we cover, and what to expect from every article."
       >
         <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">
-          {total} guides · {CATEGORIES.length} sections · {AUTHORS.length === 1 ? 'one editorial desk' : `${AUTHORS.length} bylines`}
+          {total} articles · {CATEGORIES.length} sections · {AUTHORS.length === 1 ? 'one editorial desk' : `${AUTHORS.length} bylines`}
         </p>
       </PageHead>
 
@@ -61,7 +61,7 @@ export default function AuthorsPage() {
                   <p className="mt-4 max-w-[60ch] text-[var(--text-muted)] leading-relaxed">{author.bio}</p>
                 </div>
                 <span className="type-label text-[var(--text-muted)] tabular-nums sm:pt-2">
-                  {author.articleCount} guide{author.articleCount !== 1 ? 's' : ''}
+                  {author.articleCount} article{author.articleCount !== 1 ? 's' : ''}
                 </span>
               </Link>
             </li>

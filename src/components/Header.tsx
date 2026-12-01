@@ -2,8 +2,8 @@
 /* Eskiden başlık yaklaşık on iki kontrol taşıyordu: altı metin bağlantısı,
  * arama, yazı tipi seçici, tema seçici, mobil menü, ve altında kaydırma
  * oklarıyla ikinci bir kategori satırı — sayfadaki en yoğun şey. Şimdi
- * logo solda; iki kategori, Articles, arama ve menü sağda. Geri kalan her
- * şey (About, Videos, Games, Editorial, tema, okuma yazı tipi) menüde.
+ * logo solda; kategoriler, arama ve menü sağda. Geri kalan her şey (tüm
+ * yazılar, About, Videos, Games, Editorial, tema, okuma yazı tipi) menüde.
  *
  * Anasayfada başlık sahnenin parçası: koyu, ve sayfanın en üstündeyken
  * açılış görselinin üstünde saydam. */
@@ -15,14 +15,20 @@ import ThemeIcon from './ThemeIcon';
 import SearchBar from './SearchBar';
 import { useTheme, THEMES } from './ThemeProvider';
 import { useFont, FONTS } from './FontProvider';
+import { CATEGORIES } from '@/lib/categories';
 
-const PRIMARY = [
-  { href: '/category/technology', label: 'Technology', match: ['/category/technology', '/technology/'] },
-  { href: '/category/gaming',     label: 'Gaming',     match: ['/category/gaming', '/gaming/'] },
-  { href: '/articles',            label: 'Articles',   match: ['/articles'] },
-];
+/* Kategoriler tek kaynaktan geliyor (lib/categories). Beşe çıkınca Articles
+   başlıktan menüye taşındı: beş kategori ile arama ve menü 1024px'e sığıyor,
+   altısı sığmıyordu. Aynı sebeple masaüstü satırı md yerine lg'de açılıyor;
+   aradaki genişlikte kategoriler menüde ve alttaki bölüm çekmecesinde. */
+const PRIMARY = CATEGORIES.map(c => ({
+  href: `/category/${c.slug}`,
+  label: c.label,
+  match: [`/category/${c.slug}`, `/${c.slug}/`],
+}));
 
 const MORE = [
+  { href: '/articles', label: 'All articles' },
   { href: '/videos',  label: 'Videos' },
   { href: '/games',   label: 'Games' },
 ];
@@ -214,7 +220,7 @@ export default function Header() {
           <Wordmark />
 
           <div className="flex items-center gap-1 sm:gap-2">
-            <nav className="hidden md:flex items-center gap-7 mr-4" aria-label="Primary">
+            <nav className="hidden lg:flex items-center gap-6 xl:gap-7 mr-3 xl:mr-4" aria-label="Primary">
               {PRIMARY.map(item => {
                 const active = isActive(pathname, item.match);
                 return (

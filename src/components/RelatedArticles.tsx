@@ -49,7 +49,7 @@ export default function RelatedArticles({ currentSlug, currentCategory, currentT
         id="related"
         title="Read next"
         href={`/category/${currentCategory}`}
-        linkLabel={`All ${totalInCategory} ${currentCat?.label.toLowerCase()} guides`}
+        linkLabel={`All ${totalInCategory} ${currentCat?.label.toLowerCase()} articles`}
       />
       <div className="grid gap-x-8 gap-y-12 sm:grid-cols-3">
         {scored.map(post => (

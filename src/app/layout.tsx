@@ -29,35 +29,35 @@ const sourceSerif = Source_Serif_4({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.infodaily.net'),
   title: {
-    default: 'InfoDaily — Tech & Gaming Guides for What You Already Own',
+    default: 'InfoDaily — News and Guides That Show Their Sources',
     template: '%s | InfoDaily',
   },
-  description: 'Practical technology and gaming guides: how to make the hardware and software you already own faster, safer, and longer-lived.',
-  /* Site teknolojiye döndüğü hâlde burada hâlâ sağlık, yemek, ilişki,
-     seyahat anahtar kelimeleri duruyordu — sayfanın beyan ettiği konu ile
-     içeriği birbirini tutmuyordu. */
+  description: 'Technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.',
+  /* Anahtar kelimeler sitede gerçekten yazı olan konulardan seçiliyor;
+     Eylül'de burada içeriği olmayan sağlık, yemek, seyahat kelimeleri
+     duruyordu. */
   keywords: [
-    'tech guides', 'how-to', 'smartphone tips', 'PC hardware', 'gaming hardware',
-    'console gaming', 'Wi-Fi', 'privacy settings', 'security', 'AI tools', 'buying guide',
+    'tech news', 'gaming news', 'space news', 'streaming prices', 'product recalls',
+    'how-to', 'PC hardware', 'console gaming', 'privacy settings', 'security',
   ],
   authors: [{ name: 'InfoDaily Editorial Team', url: 'https://www.infodaily.net' }],
   creator: 'InfoDaily',
   publisher: 'InfoDaily',
   applicationName: 'InfoDaily',
-  category: 'technology',
+  category: 'news',
   openGraph: {
     type: 'website',
     siteName: 'InfoDaily',
     locale: 'en_US',
     url: 'https://www.infodaily.net',
-    title: 'InfoDaily — Tech & Gaming Guides for What You Already Own',
-    description: 'Practical technology and gaming guides for the devices you already own.',
+    title: 'InfoDaily — News and Guides That Show Their Sources',
+    description: 'Technology, gaming, science, streaming and consumer news, linked to every source.',
     images: [
       {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'InfoDaily — Guides for the hardware and software you already own.',
+        alt: 'InfoDaily — News and guides that show their sources.',
       },
     ],
   },
@@ -65,8 +65,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@infodaily',
     creator: '@infodaily',
-    title: 'InfoDaily — Tech & Gaming Guides for What You Already Own',
-    description: 'Practical technology and gaming guides for the devices you already own.',
+    title: 'InfoDaily — News and Guides That Show Their Sources',
+    description: 'Technology, gaming, science, streaming and consumer news, linked to every source.',
     images: ['/opengraph-image'],
   },
   robots: {

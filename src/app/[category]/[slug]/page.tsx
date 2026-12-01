@@ -176,7 +176,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
       </div>
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10 mt-12 sm:mt-16 grid gap-x-12 lg:grid-cols-[14rem_minmax(0,42rem)] lg:justify-center min-[1400px]:grid-cols-[minmax(0,1fr)_42rem_minmax(0,1fr)]">
-        <aside className="hidden lg:block" aria-label="In this guide">
+        <aside className="hidden lg:block" aria-label="On this page">
           <div className="sticky top-24">
             <TableOfContents headings={headings} />
           </div>
@@ -186,7 +186,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
           {headings.length >= 2 && (
             <details className="lg:hidden mb-10 border-y border-[var(--border)] group/toc">
               <summary className="flex items-center justify-between min-h-12 cursor-pointer list-none type-label text-[var(--text-muted)]">
-                In this guide
+                On this page
                 <span aria-hidden className="text-lg leading-none transition-transform group-open/toc:rotate-45">+</span>
               </summary>
               <div className="pb-4"><TableOfContents headings={headings} bare /></div>
@@ -216,7 +216,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
             dangerouslySetInnerHTML={{
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
-                '@type': 'Article',
+                /* Kasım 2026'da açılan üç bölüm haber yazıyor; teknoloji ve
+                   oyun yazılarının çoğu rehber. */
+                '@type': ['science', 'streaming', 'consumer'].includes(category) ? 'NewsArticle' : 'Article',
                 headline: post.title,
                 description: post.excerpt,
                 image: coverImage ? {

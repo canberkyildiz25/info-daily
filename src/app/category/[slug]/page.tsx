@@ -86,12 +86,12 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
         }}
       />
       <PageHead label="Section" title={cat.label} intro={cat.description + '.'}>
-        <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">{posts.length} guides</p>
+        <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">{posts.length} {posts.length === 1 ? 'article' : 'articles'}</p>
       </PageHead>
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10">
         {posts.length === 0 ? (
-          <p className="text-[var(--text-muted)] py-20">No guides here yet.</p>
+          <p className="text-[var(--text-muted)] py-20">No articles here yet.</p>
         ) : (
           <CategoryPostGrid posts={posts} />
         )}

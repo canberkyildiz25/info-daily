@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
-export const alt = 'InfoDaily — Guides for the hardware and software you already own.';
+export const alt = 'InfoDaily — News and guides that show their sources.';
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
@@ -18,7 +18,7 @@ const STAGE = {
   mark: '#007883',
 };
 
-const HEADLINE = 'Guides for the hardware and software you already own.';
+const HEADLINE = 'News and guides that show their sources.';
 
 /* Satori değişken fontun genişlik eksenini okuyamıyor; Archivo'nun sabit
    dar kesimi Archivo Narrow aynı iskelet. Google Fonts'tan yalnızca bu

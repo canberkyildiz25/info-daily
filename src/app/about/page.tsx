@@ -25,7 +25,7 @@ const ORGANIZATION_SCHEMA = {
     '@type': 'ImageObject',
     url: 'https://www.infodaily.net/logo.svg',
   },
-  description: 'InfoDaily is an independent digital publication covering technology and gaming, with research-backed editorial standards.',
+  description: 'InfoDaily is an independent digital publication covering technology, gaming, science, streaming and consumer news, with every claim linked to its source.',
   foundingDate: '2025',
   contactPoint: {
     '@type': 'ContactPoint',
@@ -43,7 +43,7 @@ const WEBPAGE_SCHEMA = {
   '@type': 'AboutPage',
   name: 'About InfoDaily',
   url: 'https://www.infodaily.net/about',
-  description: 'What InfoDaily covers, how a guide is researched and written, the sources we cite most, and how to report an error.',
+  description: 'What InfoDaily covers, how a news story or guide is researched and written, the sources we cite most, and how to report an error.',
   publisher: {
     '@type': 'Organization',
     name: 'InfoDaily',
@@ -68,10 +68,10 @@ export default function AboutPage() {
       <PageHead
         label="About"
         title="About InfoDaily"
-        intro="Guides for the hardware and software you already own — and straight answers on whether the new stuff is worth buying."
+        intro="News and guides that show their sources: what happened, what it means for you, and where each claim comes from."
       >
         <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">
-          {articleCount} guides · {CATEGORIES.length} sections · free to read
+          {articleCount} articles · {CATEGORIES.length} sections · free to read
         </p>
       </PageHead>
 
@@ -79,14 +79,22 @@ export default function AboutPage() {
         <div className="article-body reading prose prose-lg max-w-[42rem]">
           <h2>What InfoDaily is</h2>
           <p>
-            InfoDaily is a guide publication about consumer technology and gaming. Most of what we write is about the phones, laptops, consoles, routers and software people already own: how to set them up, keep them secure, make them faster and get more years out of them. When new hardware comes out, we write about it from the same angle — what actually changed, and whether it is worth buying.
+            InfoDaily publishes news and guides for people who want to know what changed and what it means for them. We started with consumer technology and gaming — the phones, laptops, consoles, routers and software people already own — and in November 2026 added science, streaming and consumer news. Every story is written from the same angle: what actually happened, who said so, and what, if anything, you should do about it.
           </p>
 
           <h2>What we cover</h2>
           <ul>
-            <li><Link href="/category/technology">Technology</Link> — devices, software, security and privacy settings, and the AI tools now built into all three. {countOf('technology')} guides.</li>
-            <li><Link href="/category/gaming">Gaming</Link> — hardware, setups and accessories, platform and price changes, and games worth your time. {countOf('gaming')} guides.</li>
+            <li><Link href="/category/technology">Technology</Link> — devices, software, security and privacy settings, and the AI tools now built into all three. {countOf('technology')} articles.</li>
+            <li><Link href="/category/gaming">Gaming</Link> — hardware, setups and accessories, platform and price changes, and games worth your time. {countOf('gaming')} articles.</li>
+            <li><Link href="/category/science">Science</Link> — space missions, sky events and research, each traced to the agency or paper it comes from. {countOf('science')} articles.</li>
+            <li><Link href="/category/streaming">Streaming</Link> — price changes, ownership deals and what they mean for the services you pay for. {countOf('streaming')} articles.</li>
+            <li><Link href="/category/consumer">Consumer</Link> — product recalls, return rules and price changes, from the regulator or the retailer&rsquo;s own policy. {countOf('consumer')} articles.</li>
           </ul>
+
+          <h2>How a news story is written</h2>
+          <p>
+            We do not run an automated news feed, and we do not rewrite other outlets&rsquo; stories. Each news article is written by hand from the primary source where one exists: the space agency&rsquo;s mission blog, the company&rsquo;s announcement or pricing page, the regulator&rsquo;s recall notice, the court filing. Where we rely on another publication&rsquo;s reporting, we name and link it. If something is not yet confirmed, the article says so, and we update it when that changes.
+          </p>
 
           <h2>How a guide is written</h2>
           <p>

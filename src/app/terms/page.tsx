@@ -21,7 +21,7 @@ export default function TermsPage() {
 
         <h2>1. Use of the Site</h2>
         <p>
-          InfoDaily provides informational guides about consumer technology and gaming: devices, software, security settings, and games. The content on this site is intended for general informational purposes only and does not constitute professional advice of any kind.
+          InfoDaily provides informational news articles and guides about consumer technology, gaming, science, streaming services and consumer matters such as recalls and returns. The content on this site is intended for general informational purposes only and does not constitute professional advice of any kind.
         </p>
         <p>
           You may use this site for personal, non-commercial purposes. You may not:

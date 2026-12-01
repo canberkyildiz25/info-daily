@@ -32,7 +32,7 @@ export default function TableOfContents({ headings, bare = false }: { headings: 
 
   return (
     <div>
-      {!bare && <p className="type-label text-[var(--text-muted)] mb-4">In this guide</p>}
+      {!bare && <p className="type-label text-[var(--text-muted)] mb-4">On this page</p>}
       <ol className="border-l border-[var(--border)]">
         {headings.map(({ id, text, level }) => {
           const active = activeId === id;

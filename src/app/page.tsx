@@ -110,7 +110,7 @@ function LeadStory({ post }: { post: Post }) {
             href={href}
             className="inline-flex items-center gap-3 h-12 px-6 bg-[var(--text-base)] text-[var(--bg-base)] text-[0.9375rem] font-semibold hover:bg-[var(--accent)] active:scale-[0.97] transition-[background-color,transform] duration-150 ease-[var(--ease-out)]"
           >
-            Read the guide
+            Read the article
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={1.75} aria-hidden>
               <path d="M2 8h11M9 4l4 4-4 4" strokeLinecap="square" />
             </svg>
@@ -151,7 +151,7 @@ export default async function HomePage() {
 
   return (
     <div data-surface="stage" className="dark">
-      <h1 className="sr-only">InfoDaily — practical guides for the technology and games you already own</h1>
+      <h1 className="sr-only">InfoDaily — news and guides that show their sources</h1>
 
       <LeadStory post={lead} />
 
@@ -161,7 +161,7 @@ export default async function HomePage() {
         {latestLead && (
           <section aria-labelledby="latest" className="pt-16 sm:pt-24">
             <Reveal>
-              <SectionHead id="latest" title="Latest" meta={`${allPosts.length} guides`} href="/articles" linkLabel="All guides" />
+              <SectionHead id="latest" title="Latest" meta={`${allPosts.length} articles`} href="/articles" linkLabel="All articles" />
             </Reveal>
             <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
               <Reveal><ArticleCard post={latestLead} featured size="l" /></Reveal>
@@ -194,7 +194,7 @@ export default async function HomePage() {
               <SectionHead
                 id={id}
                 title={cat.label}
-                meta={`${total} guides`}
+                meta={`${total} ${total === 1 ? 'article' : 'articles'}`}
                 href={`/category/${cat.slug}`}
                 linkLabel={`All ${cat.label.toLowerCase()}`}
               />

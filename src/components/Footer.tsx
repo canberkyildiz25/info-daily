@@ -3,11 +3,11 @@
  * için üçüncü bir koyu gri icat etmeye gerek yok. */
 import Link from 'next/link';
 import SubscribeForm from './SubscribeForm';
+import { CATEGORIES } from '@/lib/categories';
 
 const LINKS = [
-  { href: '/category/technology', label: 'Technology' },
-  { href: '/category/gaming', label: 'Gaming' },
-  { href: '/articles', label: 'All guides' },
+  ...CATEGORIES.map(c => ({ href: `/category/${c.slug}`, label: c.label })),
+  { href: '/articles', label: 'All articles' },
   { href: '/videos', label: 'Videos' },
   { href: '/about', label: 'About' },
   { href: '/authors', label: 'Editorial standards' },
@@ -24,7 +24,7 @@ export default function Footer() {
         <div className="grid gap-12 py-16 sm:py-20 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
           <div>
             <p className="type-display type-display-l max-w-[18ch] text-[var(--text-base)]">
-              Guides for the hardware and software you already own.
+              News and guides that show their sources.
             </p>
             <nav aria-label="Footer" className="mt-10">
               <ul className="flex flex-wrap gap-x-7">

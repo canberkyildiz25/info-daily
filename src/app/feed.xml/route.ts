@@ -3,8 +3,8 @@ import { getAllPosts } from '@/lib/posts';
 export const dynamic = 'force-dynamic';
 
 const SITE_URL = 'https://www.infodaily.net';
-const SITE_TITLE = 'InfoDaily — Tech & Gaming Guides for What You Already Own';
-const SITE_DESCRIPTION = 'Practical technology and gaming guides: how to make the hardware and software you already own faster, safer, and longer-lived.';
+const SITE_TITLE = 'InfoDaily — News and Guides That Show Their Sources';
+const SITE_DESCRIPTION = 'Technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.';
 
 export async function GET() {
   const posts = getAllPosts()

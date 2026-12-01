@@ -69,6 +69,20 @@ const PATHS: Record<string, ReactElement> = {
       <path d="M7 5v14M17 5v14M2.5 9.5h4.5M2.5 14.5h4.5M17 9.5h4.5M17 14.5h4.5" />
     </>
   ),
+  // Yayın platformları — ekran ve oynat üçgeni
+  streaming: (
+    <>
+      <rect x="2.5" y="4" width="19" height="13" rx="2" />
+      <path d="M8.5 20.5h7M10.25 7.9v5.2L14.75 10.5l-4.5-2.6Z" />
+    </>
+  ),
+  // Tüketici — fiyat etiketi
+  consumer: (
+    <>
+      <path d="M3.5 11.9V5A1.5 1.5 0 0 1 5 3.5h6.9a1.5 1.5 0 0 1 1.06.44l7.1 7.1a1.5 1.5 0 0 1 0 2.12l-6.9 6.9a1.5 1.5 0 0 1-2.12 0l-7.1-7.1a1.5 1.5 0 0 1-.44-1.06Z" />
+      <circle cx="8.25" cy="8.25" r="1.25" />
+    </>
+  ),
   // Oyun — kumanda
   gaming: (
     <>
