@@ -1,118 +1,82 @@
 ---
 title: "How to Spot a Phishing Email Before It Is Too Late"
-excerpt: "Learn how to identify phishing emails with practical tips, real examples, and red flags that can protect you from costly cyber scams."
+excerpt: "Phishing was the crime Americans reported to the FBI most often in 2025. Here are the signs the FTC and CISA tell people to look for, the one question that settles most cases, what to do if you clicked, and where to report it in the US and the UK."
 date: "2026-04-13"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/5426403/pexels-photo-5426403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["phishing emails", "cybersecurity", "email scams", "online safety", "digital security"]
+tags: ["phishing emails", "scam texts", "online safety", "multi-factor authentication", "passkeys"]
 ---
 
-You open your inbox on a Monday morning, coffee in hand, and there it is — an urgent message from your bank warning you about suspicious activity on your account. Your heart rate spikes. You almost click the link. But something feels slightly off. That split-second hesitation? It might just save you thousands of dollars, your personal data, or even your identity. Phishing emails are getting smarter, more convincing, and harder to detect — but they are far from unbeatable if you know exactly what to look for.
+**Rewritten 1 December 2026.** An earlier version of this guide quoted statistics we could not trace to a source. Every figure and recommendation below now links to where it comes from.
 
-According to the 2024 Verizon Data Breach Investigations Report, phishing remains one of the top initial attack vectors, involved in over 36% of all data breaches. The stakes have never been higher, and neither has the sophistication of these attacks. Let's break down how to spot a phishing email before it's too late — and what to do if one slips through.
+Phishing is still the most common online crime people report. The FBI's Internet Crime Complaint Center received 191,561 phishing and spoofing complaints in 2025, more than for any other crime type, [according to Help Net Security's summary](https://www.helpnetsecurity.com/2026/04/07/online-crime-financial-losses-fbi-report/) of the FBI's annual report. Reported losses from all online crime reached $20.877 billion.
 
-## What Exactly Is a Phishing Email?
+It isn't only email. In phishing simulations covered by Verizon's 2026 Data Breach Investigations Report, scams by phone call or text got a 40% higher click-through rate than email campaigns, [TechTarget reports](https://www.techtarget.com/cybersecurity/news/366643420/Verizon-2026-DBIR-6-key-takeaways-for-CISOs). Everything below applies to texts as well.
 
-Phishing is a type of social engineering attack where cybercriminals send fraudulent emails designed to trick you into revealing sensitive information — passwords, credit card numbers, Social Security numbers — or clicking malicious links that install malware on your device. These emails impersonate trusted entities like banks, tech companies, government agencies, employers, or even friends and family.
+## The Signs the FTC Lists
 
-The goal is simple: exploit your trust and urgency to make you act before you think.
+The US Federal Trade Commission's [phishing guide](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) says scam messages often:
 
-## The Red Flags You Should Never Ignore
+- claim there has been suspicious activity or a log-in attempt on your account;
+- say there is a problem with your account or payment details;
+- ask you to confirm personal or financial information;
+- include an invoice you don't recognise;
+- want you to click a link to make a payment.
 
-Not every phishing email is riddled with typos from a "Nigerian prince." Modern phishing campaigns are polished, branded, and alarmingly professional. Still, there are telltale signs that give them away if you know where to look.
+It adds that the greeting is often generic, and that "legitimate companies won't email or text with a link to update your payment information."
 
-### 1. The Sender's Email Address Doesn't Match
+## The Signs CISA Adds
 
-This is your first and most important checkpoint. A legitimate email from PayPal will come from a domain like `@paypal.com` — not `@paypa1-security.com` or `@paypal.account-verify.net`.
+The US Cybersecurity and Infrastructure Security Agency's [guide](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) adds:
 
-**What to do:** Hover over or click on the sender's name to reveal the full email address. Look for:
+- urgent or emotional language, especially threats of bad consequences if you don't act now;
+- requests for personal or financial information;
+- shortened links you can't see the destination of;
+- email addresses or links that are nearly right, such as "amazan.com".
 
-- Misspellings or extra characters in the domain (e.g., `@amaz0n.com`)
-- Unfamiliar or suspicious domain extensions (e.g., `.xyz`, `.top`, `.click`)
-- Domains that add legitimate company names as subdomains (e.g., `apple.com.malicious-site.org`)
+CISA also warns that bad grammar is no longer a reliable giveaway, because scammers now use AI to write their messages.
 
-### 2. Urgent or Threatening Language
+## The Question That Settles Most Cases
 
-Phishing emails thrive on panic. They want you to react emotionally, not logically. Watch out for phrases like:
+The FTC suggests asking one thing: do I have an account with this company, or do I know the person who contacted me?
 
-- "Your account will be suspended in 24 hours!"
-- "Unauthorized login detected — act now!"
-- "Failure to verify will result in permanent account closure."
-- "You must respond immediately to avoid legal action."
+If the answer is no, treat the message as phishing. If it is yes, still don't use anything in the message. Contact the company through a phone number or website you know is genuine, and ask whether the message is real.
 
-Legitimate companies rarely use this kind of pressure. If an email makes your stomach drop and demands immediate action, slow down. That urgency is manufactured.
+## If You Already Clicked
 
-### 3. Suspicious Links and Buttons
+The FTC's advice depends on what happened:
 
-The link text might say "Log in to your account," but the actual URL could direct you to a completely different — and dangerous — website.
+- **If you gave away a Social Security number, card number or bank details,** go to [IdentityTheft.gov](https://www.identitytheft.gov/Info-Lost-or-Stolen), which sets out steps for each type of information.
+- **If you opened an attachment or link that may have installed something,** update your security software, run a scan and remove whatever it finds.
 
-**What to do:** Hover your mouse over any link (without clicking) and look at the URL in the bottom-left corner of your browser or email client. Ask yourself:
+The FTC page doesn't cover passwords. If you typed a password into the page, assume the scammers have it, change it on the real site and anywhere else you used it, and switch on multi-factor authentication.
 
-- Does the URL match the company's official website?
-- Are there strange redirects or shortened URLs (like bit.ly links in a "bank" email)?
-- Does the URL use HTTP instead of HTTPS?
+## Where to Report It
 
-If anything looks off, don't click. Navigate directly to the company's website by typing the address into your browser instead.
+**In the US**, the FTC says to forward phishing emails to reportphishing@apwg.org, the Anti-Phishing Working Group, and phishing texts to 7726 (SPAM). You can also report to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/). CISA adds that most email services have a "report phishing" or "report spam" button.
 
-### 4. Generic Greetings and Impersonal Language
+**In the UK**, the National Cyber Security Centre asks people to [forward suspicious emails](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email) to report@phishing.gov.uk, even if they aren't sure, and to forward scam texts to 7726. If you have lost money, the NCSC points people in England, Wales and Northern Ireland to [Report Fraud](https://www.reportfraud.police.uk/). In Scotland, call Police Scotland on 101.
 
-If your bank sends you an email, it should know your name. Phishing emails often use vague greetings like:
+## Make a Mistake Cost Less
 
-- "Dear Customer"
-- "Dear User"
-- "Dear Account Holder"
+**Turn on multi-factor authentication.** The FTC says it "makes it harder for scammers to log in to your accounts if they do get your username and password."
 
-While not every generic greeting signals a scam, it's a strong indicator when combined with other red flags.
+**Use a password manager,** so that every account has its own password and one phished password opens only one door. CISA recommends one. See our [guide to password managers](/technology/best-password-managers-to-keep-your-accounts-safe).
 
-### 5. Unexpected Attachments
+**Switch to passkeys where you can.** The US standards body NIST states plainly that "passwords are not phishing-resistant" in its [authentication guidelines](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/). Passkeys are. The [FIDO Alliance](https://fidoalliance.org/passkeys/), which sets the standard, calls them "phishing resistant and secure by design," because there is no shared secret for a fake site to collect.
 
-Legitimate companies rarely send unsolicited attachments, especially in formats like `.exe`, `.zip`, `.scr`, or even `.docm` (macro-enabled Word documents). These files can contain malware, ransomware, or keyloggers that silently compromise your system the moment you open them.
+## Contact the Company Yourself, Never Through the Message
 
-**Rule of thumb:** If you weren't expecting an attachment, don't open it — even if it appears to come from someone you know. Their account may have been compromised.
+Most phishing gives itself away to the FTC's single question. If you don't have an account with the sender, delete the message. If you do, go to the company directly instead of using the link or number in the message. Multi-factor authentication and passkeys mean that one mistaken click doesn't hand over your account.
 
-### 6. Requests for Sensitive Information
+**Sources**
 
-No reputable organization will ever ask you to provide passwords, Social Security numbers, PINs, or full credit card details via email. Period. If an email asks for this information — regardless of how official it looks — it's almost certainly a phishing attempt.
-
-### 7. Too-Good-to-Be-True Offers
-
-"You've won a $500 Amazon gift card!" "Congratulations, you've been selected for a $10,000 grant!" These emails prey on excitement and greed. If you didn't enter a contest or apply for a grant, you didn't win one. Delete and move on.
-
-## Real-World Examples That Fooled Real People
-
-Here are a few common phishing scenarios that trip up even cautious users:
-
-- **The fake Microsoft 365 login page:** You receive an email saying your password is about to expire. The link takes you to a login page that looks exactly like Microsoft's. You enter your credentials — and they go straight to an attacker.
-- **The boss impersonation (Business Email Compromise):** An email from your CEO urgently asks you to purchase gift cards for a client. The email address is slightly altered, but the tone feels right. Thousands of employees fall for this every year.
-- **The shipping notification scam:** A UPS or FedEx email says your package couldn't be delivered. You click the tracking link, which installs malware. This surges during holiday shopping seasons.
-
-## What to Do If You Suspect a Phishing Email
-
-Knowing what to look for is half the battle. Here's what to do when something seems off:
-
-1. **Don't click any links or download attachments.** Resist the urge, even if the email looks convincing.
-2. **Verify independently.** Contact the company directly using a phone number or website you find on your own — not the one in the email.
-3. **Report it.** Forward phishing emails to `reportphishing@apwg.org` or to the impersonated company's abuse team. Most email providers also have a "Report phishing" button.
-4. **Delete the email.** Once reported, remove it from your inbox and trash folder.
-5. **Update your passwords.** If you accidentally clicked a link or entered credentials, change your passwords immediately and enable two-factor authentication (2FA).
-
-## Building Long-Term Phishing Resilience
-
-Spotting phishing isn't a one-time skill — it's an ongoing habit. Here are some proactive steps to keep yourself protected:
-
-- **Enable multi-factor authentication (MFA)** on every account that supports it. Even if your password is stolen, MFA adds a critical second barrier.
-- **Keep your software updated.** Security patches close vulnerabilities that phishing malware exploits.
-- **Use a password manager.** It won't autofill your credentials on a fake website, which is a built-in phishing detector.
-- **Educate your household and coworkers.** Phishing works because it only takes one person to click. Make awareness a shared responsibility.
-- **Stay informed.** Phishing tactics evolve constantly. Follow cybersecurity news and subscribe to alerts from organizations like the Cybersecurity and Infrastructure Security Agency (CISA).
-
-## Slow Down Before You Click
-
-Phishing emails are designed to exploit the moments when you're distracted, stressed, or simply moving too fast. The attackers behind them are counting on you not to pause, not to verify, and not to question. Your greatest defense isn't expensive software or IT expertise — it's the habit of slowing down and asking, "Does this feel right?"
-
-That moment of hesitation over your Monday morning coffee? It's not paranoia. It's your best security tool. Trust it.
-
-## Sources & References
-
-- [MIT AI Policy](https://computing.mit.edu/artificial-intelligence/)
+- [FTC — How to recognize and avoid phishing scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams)
+- [CISA — Recognize and report phishing](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing)
+- [NCSC — Reporting a scam email](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email)
+- [Help Net Security — FBI report: online crime losses reach $20.877 billion](https://www.helpnetsecurity.com/2026/04/07/online-crime-financial-losses-fbi-report/)
+- [TechTarget — Verizon 2026 DBIR: 6 key takeaways](https://www.techtarget.com/cybersecurity/news/366643420/Verizon-2026-DBIR-6-key-takeaways-for-CISOs)
+- [NIST SP 800-63B-4 — Authenticators](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/)
+- [FIDO Alliance — Passkeys](https://fidoalliance.org/passkeys/)
+- [IdentityTheft.gov — Steps for lost or stolen information](https://www.identitytheft.gov/Info-Lost-or-Stolen)

@@ -1,89 +1,59 @@
 ---
-title: "What Is VPN and Do You Really Need One"
-excerpt: "VPN companies promise complete online privacy and security. The reality is more nuanced — here's what a VPN actually does and whether it's worth paying for."
+title: "What Is a VPN, and Do You Really Need One?"
+excerpt: "A VPN hides your traffic from your internet provider and the local network, and shows all of it to the VPN company instead. Here is what it does and doesn't protect, why public Wi-Fi is less risky than it was, and how the EFF says to judge a provider."
 date: "2025-10-21"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/5117989/pexels-photo-5117989.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["VPN", "online security", "privacy", "internet", "cybersecurity"]
+tags: ["VPN", "public Wi-Fi", "online privacy", "HTTPS", "EFF"]
 ---
 
-VPN advertising is among the most aggressive in the tech industry. Sponsorships dominate YouTube, podcasts, and review sites, with claims of "military-grade encryption" and "complete online anonymity." Some of this marketing is accurate. A lot of it is misleading. Whether you actually need a VPN depends on what you're trying to accomplish.
+**Rewritten 1 December 2026.** An earlier version of this guide included a price table and claims we could not confirm. What follows is based on the Electronic Frontier Foundation's and the US Federal Trade Commission's guidance, linked throughout. We do not recommend a specific VPN.
+
+VPN advertising suggests you need one to be safe online. The digital rights group EFF, in its [Surveillance Self-Defense guide](https://ssd.eff.org/module/choosing-vpn-thats-right-you), says ads that present a VPN as the only tool you need "vastly oversell the benefits of VPNs." A VPN does one job well. Whether you need that job done depends on who you are trying to hide your traffic from.
 
 ## What a VPN Actually Does
 
-When you connect to the internet normally:
-1. Your device connects to your router
-2. Your router connects to your ISP (Comcast, AT&T, Verizon, etc.)
-3. Your ISP connects to the website or service you're visiting
-4. The website sees your IP address
+A VPN sends your internet traffic through the VPN company's servers. To the websites you visit, your traffic appears to come from the VPN rather than from your internet provider, which hides your IP address. In the EFF's words, a VPN "hides your outgoing traffic from your ISP and the local network owner."
 
-A VPN intercepts step 3. Instead of your traffic going directly to the destination, it routes through an encrypted tunnel to a VPN server in a location of your choice. The website sees the VPN server's IP address, not yours. Your ISP sees encrypted traffic going to the VPN — it can't see what sites you're visiting.
+So it is useful when the network you are on is the problem: a provider you don't trust, or a Wi-Fi network run by someone else.
 
-That's it. That's what a VPN does. The confusion arises from overstating what this achieves.
+## What It Doesn't Do
 
-## What a VPN Does NOT Do
+- **It doesn't hide your traffic from the VPN company.** The EFF puts it bluntly: while a VPN hides your browsing from the ISP, "it's all visible to the VPN provider." You are moving your trust, not removing the need for it.
+- **It doesn't make you anonymous.** The EFF says a VPN "is not a tool for anonymity."
+- **It doesn't keep your data from the authorities.** VPN providers receive law enforcement requests too, the EFF notes, and "many VPN providers save as much information as ISPs do."
 
-**It doesn't make you anonymous.** If you're logged into Google, Facebook, or any website, they know exactly who you are regardless of your IP address. Browser fingerprinting (the unique combination of your browser version, screen resolution, fonts, and dozens of other attributes) identifies you with high accuracy even without cookies.
+It also does nothing about the threats [CISA](https://www.cisa.gov/secure-our-world) puts first: phishing, weak passwords and out-of-date software. Our guides to [phishing](/technology/how-to-spot-a-phishing-email-before-it-is-too-late) and [password managers](/technology/best-password-managers-to-keep-your-accounts-safe) cover those.
 
-**It doesn't protect you from malware, phishing, or hacking.** A VPN is not antivirus software. It protects your internet traffic in transit — it doesn't protect your device.
+## Public Wi-Fi Is Less Risky Than It Used to Be
 
-**It doesn't protect you on work networks.** Your employer monitors work network traffic at a level that bypasses what a VPN on your device does.
+The usual reason given for a VPN is the café or airport network. That argument has weakened. The FTC [explains](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know) that public Wi-Fi used to be risky because most websites didn't encrypt traffic. "Today, most websites do use encryption," it says, so "connecting through a public Wi-Fi network is usually safe."
 
-**It doesn't protect you from law enforcement with legal authority.** Reputable VPN companies have been served with government requests and have cooperated when they do log data.
+The EFF agrees that a VPN on public Wi-Fi "isn't as necessary for everyone anymore," with one caveat. HTTPS encryption protects what you send, but not the metadata: the names of the sites you visit and when are still visible to whoever runs the network. A VPN hides that.
 
-## When a VPN Is Genuinely Useful
+The FTC adds a warning a VPN won't fix: scammers set up fake websites with encryption too. A padlock in the address bar means the connection is encrypted, not that the site is genuine.
 
-### Public Wi-Fi
-This is the clearest use case. On an unsecured network in a coffee shop, airport, or hotel, other users on the same network can potentially intercept unencrypted traffic. A VPN prevents this by encrypting your traffic before it leaves your device.
+## How to Judge a VPN Provider
 
-Note: Most websites now use HTTPS (look for the padlock icon), which already encrypts your connection. The risk on public Wi-Fi is lower than it was five years ago. But a VPN adds a layer of protection for apps or sites that don't use HTTPS, and also prevents the venue itself from tracking your browsing.
+If you decide you want one, the EFF suggests checking:
 
-### ISP Data Selling
-In the US, your ISP is legally allowed to collect and sell your browsing history to advertisers. A VPN prevents your ISP from seeing what sites you visit. Whether you consider this a priority depends on your comfort with your ISP having this data.
+- **Who runs it.** Does the company name its founders and staff? Do security professionals vouch for it? The EFF warns: "Do not assume that just because a VPN app is available on an official storefront that it's safe."
+- **How it makes money.** Some VPNs are free but "sell your data." Be wary of any service with no obvious business model.
+- **What it logs.** "A VPN company might log your data if it doesn't specifically rule it out in its privacy policy."
+- **Whether its claims are checked.** Look for independent security audits, though the EFF notes there is "no certainty that the practices aren't changed after the audit."
+- **Where it operates.** Note which countries the company does business in, since their laws apply to it.
+- **Which protocol it uses.** OpenVPN or WireGuard are fine. Avoid outdated ones such as PPTP.
+- **How you pay.** Paying by card links your identity to the account.
 
-### Geo-Restricted Content
-Connecting through a VPN server in another country lets you access content restricted to that country — streaming libraries, sports broadcasts, regional pricing. This is widely used and is explicitly against the terms of service for most streaming platforms (though rarely enforced against individual users).
+The EFF itself says it "cannot vouch for any VPN or ratings," which is a good reason to be sceptical of anyone who ranks them confidently.
 
-### Accessing Work Networks Remotely
-Corporate VPNs (which are different from consumer VPNs) create a secure connection to your company's internal network when working remotely. This is a legitimate and widespread security practice.
+## Most People Can Skip It; Choose Carefully If You Can't
 
-## Choosing a VPN (If You Decide You Need One)
+For everyday browsing on sites that use HTTPS, a VPN adds little, and you hand your browsing history to the VPN company instead of your provider. It earns its keep when you don't trust the network you are on, or you need to hide which sites you visit from your provider or the network owner. In that case, choose a provider by who runs it and what it logs, not by its advertising.
 
-The most important factor in a VPN isn't speed or price — it's trust. A dishonest VPN is worse than no VPN, because you're routing all your traffic through a company that might sell it.
+**Sources**
 
-**What to look for:**
-- Independent no-logs audit (meaning an outside security firm verified they don't keep connection logs)
-- Jurisdiction outside the Five Eyes intelligence alliance
-- Transparent ownership (no mystery parent companies)
-- Kill switch feature (cuts internet if VPN drops, preventing accidental exposure)
-
-**Reputable options:**
-
-| VPN | Price/month | Notable for |
-|-----|-------------|-------------|
-| Mullvad | $5 (flat) | Maximum anonymity, accepts cash, no account email needed |
-| ProtonVPN | Free–$10 | Swiss jurisdiction, open-source, free tier available |
-| IVPN | $6 | Strong privacy focus, independently audited |
-| ExpressVPN | $6–$13 | Fast speeds, easy to use |
-
-**Avoid:** Any free VPN without a clear business model. They monetize by selling your data — the very thing you're trying to protect.
-
-## Who Needs a VPN and Who Doesn't
-
-**You need a VPN if you:**
-- Frequently use public Wi-Fi
-- Live in a country with significant internet censorship or surveillance
-- Want to prevent your ISP from selling your browsing data
-- Need to access region-restricted content regularly
-
-**You probably don't need a VPN if you:**
-- Primarily use trusted home internet
-- Already use privacy-respecting browser settings and search engines
-- Expect it to provide anonymity from websites you're logged into
-
-For most people: a trustworthy VPN is a reasonable $5–$10/month investment. Just go in with clear expectations about what it actually protects.
-
-## Sources & References
-
-- [CISA – Cybersecurity Resources](https://www.cisa.gov/topics/cybersecurity-best-practices)
+- [EFF Surveillance Self-Defense — Choosing the VPN that's right for you](https://ssd.eff.org/module/choosing-vpn-thats-right-you)
+- [FTC — Are public Wi-Fi networks safe? What you need to know](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know)
+- [CISA — Secure Our World](https://www.cisa.gov/secure-our-world)

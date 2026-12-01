@@ -1,138 +1,73 @@
 ---
-title: "Best Password Managers to Keep Your Accounts Safe"
-excerpt: "Discover the best password managers of 2026 to protect your online accounts, generate strong passwords, and simplify your digital life."
+title: "Password Managers: What the Free Ones Cover and What the Paid Ones Cost"
+excerpt: "Your phone probably already has a free password manager. Here is what Apple's and Google's built-in options do, how Bitwarden, Proton Pass and 1Password compare on price, and what the US standards body now says about passwords."
 date: "2026-04-13"
-updatedAt: "2026-09-21"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/2882654/pexels-photo-2882654.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["password managers", "cybersecurity", "online security", "digital privacy", "account protection"]
+tags: ["password managers", "passkeys", "Bitwarden", "1Password", "account security"]
 ---
 
-If you're still reusing the same password across multiple accounts — or worse, relying on "password123" — you're far from alone, but you're also a prime target. The large majority of hacking-related breaches still come down to a stolen, guessed or reused password rather than anything exotic. The good news? Password managers exist to solve this exact problem, and the best ones make it almost effortless to stay secure. Let's break down what password managers do, why you need one, and which options deserve your attention in 2026.
+**Rewritten 1 December 2026.** An earlier version of this guide gave prices and features we could not confirm. Everything below comes from each company's own pricing or support page, read on 1 December 2026. We have not tested these apps ourselves.
 
-## What Is a Password Manager and Why Do You Need One?
+The case for a password manager is simple: it lets every account have a long, unique password without you having to remember any of them. CISA, the US cybersecurity agency, calls using one ["one of the easiest ways to protect ourselves"](https://www.cisa.gov/secure-our-world/use-strong-passwords).
 
-A password manager is a software application that stores, generates, and auto-fills complex passwords for all your online accounts. Instead of memorizing dozens of unique passwords (which no human brain is realistically designed to do), you only need to remember one master password. The manager handles everything else.
+## What the Rules Now Say About Passwords
 
-Here's why that matters:
+The US National Institute of Standards and Technology rewrote its [password guidance](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/) for the organisations that run log-ins. Several of the rules people still follow are gone:
 
-- **Unique passwords for every account.** If one service gets breached, your other accounts remain safe.
-- **Stronger passwords by default.** Password managers generate random strings of characters that are virtually impossible to guess.
-- **Protection against phishing.** Most managers only auto-fill credentials on legitimate URLs, so fake login pages won't trick them.
-- **Convenience across devices.** Your vault syncs between your phone, laptop, tablet, and browser — so you're never locked out.
+- **Length beats complexity.** Passwords used on their own must be at least 15 characters. Sites "SHALL NOT" demand mixtures of character types.
+- **No forced changes.** Sites "SHALL NOT" make you change your password on a schedule, only when there is evidence it has been compromised.
+- **Password managers must work.** Sites "SHALL allow the use of password managers and autofill" and should let you paste.
 
-Think of a password manager as a digital vault with a single key. That key is your master password, and it's the only one you ever need to remember.
+CISA's advice for individuals points the same way: at least 16 characters, or a passphrase of four to seven unrelated words.
 
-## What to Look for in a Password Manager
+## The Free One You Probably Already Have
 
-Before diving into specific recommendations, it's worth knowing what separates a good password manager from a great one. Here are the key features to evaluate:
+**On an iPhone, iPad or Mac:** Apple's Passwords app comes with iOS 18, iPadOS 18 and macOS Sequoia, [according to Apple](https://support.apple.com/en-us/120758). It stores passwords, passkeys, verification codes and Wi-Fi passwords, syncs them through iCloud Keychain, flags weak, reused or compromised passwords, and can share selected passwords with family through Shared Groups. On Windows, iCloud for Windows lets you use those passwords in Chrome or Edge.
 
-### Security Architecture
+**On Android or in Chrome:** [Google Password Manager](https://passwords.google/) is built into Chrome and Android. On an iPhone it works if you set Chrome as your AutoFill provider. Its Password Checkup warns you about compromised passwords, and you can import from and export to other managers.
 
-Look for **zero-knowledge encryption**, meaning the company itself cannot access your stored passwords. AES-256-bit encryption is the industry standard, and any reputable manager should use it.
+If you only use one ecosystem, either may be all you need. They are less convenient if you mix an iPhone with a Windows PC, or Android with a Mac, which is where a separate manager earns its place.
 
-### Cross-Platform Support
+## Three Separate Managers Compared
 
-Your password manager should work seamlessly across Windows, macOS, iOS, Android, and all major browsers. If it doesn't sync everywhere you need it, it's already failing at its job.
+| | Free plan | One person | Family |
+|---|---|---|---|
+| Bitwarden | Yes | $19.80 a year | $47.88 a year, up to 6 people |
+| Proton Pass | Yes | $35.88 a year | $59.88 a year, up to 6 people |
+| 1Password | No (14-day trial) | $3.99 a month, billed yearly | $5.99 a month, billed yearly, up to 5 people |
 
-### Ease of Use
+**[Bitwarden](https://bitwarden.com/pricing/)** has the most generous free plan of the three: unlimited passwords on unlimited devices, passkeys, and sharing with one other person. It is open source. The paid Premium plan adds a built-in authenticator for two-factor codes, file attachments, emergency access and security reports.
 
-The best security tool is the one you actually use. A clean interface, reliable auto-fill, and simple onboarding make a huge difference in whether you stick with it.
+**[Proton Pass](https://proton.me/pass/pricing)** also has a free plan with unlimited logins and devices, passkey support, sharing with two people and 10 "hide-my-email" aliases, which give each site a separate forwarding address. Pass Plus adds unlimited aliases, built-in two-factor codes, dark web monitoring and emergency access.
 
-### Additional Features
+**[1Password](https://1password.com/pricing/personal)** has no free plan. Its Watchtower feature flags weak or reused passwords, breached sites and sites that support passkeys, and the company says the app is independently audited. When we checked, new customers who buy directly were offered the first year at $2.99 a month.
 
-Many password managers now offer extras like:
+All three offer apps for Windows, macOS, iOS and Android, plus browser extensions.
 
-- Dark web monitoring (alerts you if your credentials appear in a breach)
-- Secure note storage
-- Encrypted file sharing
-- Two-factor authentication (2FA) integration
-- Emergency access for trusted contacts
+## Setting One Up
 
-## The Best Password Managers in 2026
+1. **Choose a long master password.** A passphrase of several unrelated words works, as CISA suggests. It is the one password you will still need to remember.
+2. **Turn on two-factor authentication for the manager itself.**
+3. **Import what your browser has saved.** Google's manager can export a file for this.
+4. **Work through the warnings.** Fix the reused and compromised passwords first, starting with email and banking.
 
-Here's a detailed look at the top password managers that consistently earn high marks for security, usability, and value.
+## Passkeys Are the Next Step
 
-### 1. 1Password
+A passkey is a sign-in credential stored on your phone, computer or a hardware key and unlocked with your fingerprint, face or PIN. The [FIDO Alliance](https://fidoalliance.org/passkeys/), which sets the standard, says passkeys are "phishing resistant and secure by design," because there is no shared secret to steal. Apple's Passwords app, Bitwarden, Proton Pass and 1Password can all store them, so when a site offers a passkey, accept it.
 
-**Best for:** Families and teams
+## Start With the Free One You Already Have
 
-1Password has long been a favorite among security professionals, and for good reason. It combines a polished interface with robust security features, including a unique Secret Key system that adds an extra layer of protection beyond your master password.
+If everything you own runs the same system, use Apple's or Google's built-in manager and fix the passwords it flags. If you mix systems, Bitwarden's free plan covers the basics everywhere, and Proton Pass and 1Password cost $36 to $48 a year for one person. Whichever you pick, the improvement comes from having a unique password for every account.
 
-- Watchtower feature alerts you to weak, reused, or compromised passwords
-- Travel Mode lets you temporarily remove sensitive data when crossing borders
-- Excellent family plan supports up to five members with shared vaults
-- Pricing starts at $2.99/month for individuals
+**Sources**
 
-1Password does not offer a free tier, but the paid experience is exceptionally well-rounded.
-
-### 2. Bitwarden
-
-**Best for:** Budget-conscious users and open-source advocates
-
-Bitwarden is the gold standard for anyone who wants top-tier security without paying a dime. Its free plan is remarkably generous, offering unlimited passwords across unlimited devices. The premium plan, at just $10/year, adds features like advanced 2FA options and encrypted file attachments.
-
-- Fully open-source and regularly audited by third-party security firms
-- Self-hosting option for users who want complete control over their data
-- Clean, functional interface across all platforms
-- Send feature allows you to share encrypted text or files securely
-
-If transparency and affordability are your priorities, Bitwarden is hard to beat.
-
-### 3. Dashlane
-
-**Best for:** Users who want an all-in-one security suite
-
-Dashlane goes beyond password management by bundling in a VPN, dark web monitoring, and real-time phishing alerts. It's a premium product with a premium price tag, but for users who want a comprehensive digital security dashboard, it delivers.
-
-- Automatic password changer updates weak passwords on supported sites with one click
-- Intuitive security health score gives you an at-a-glance view of your overall password hygiene
-- Plans start at $4.99/month for individuals
-- The free plan is limited to one device and 25 passwords
-
-### 4. NordPass
-
-**Best for:** Users already in the Nord ecosystem
-
-Built by the team behind NordVPN, NordPass uses the modern XChaCha20 encryption algorithm — a step beyond the industry-standard AES-256. It's fast, clean, and integrates beautifully with other Nord products.
-
-- Passkey support for passwordless logins on compatible sites
-- Data breach scanner included with premium plans
-- Free plan supports unlimited passwords but only one active device at a time
-- Premium pricing starts at $1.49/month when billed annually
-
-### 5. Keeper
-
-**Best for:** Enterprise users and high-security needs
-
-Keeper is built with compliance and enterprise-grade security in mind, but its personal plans are equally impressive. It offers zero-knowledge encryption, robust admin controls, and an optional secure file storage vault called KeeperChat for encrypted messaging.
-
-- BreachWatch continuously scans the dark web for compromised credentials
-- Role-based access controls make it ideal for businesses
-- Highly customizable and scalable
-- Personal plans start at $2.92/month
-
-## How to Get Started with a Password Manager
-
-Switching to a password manager might feel overwhelming, but the process is simpler than you think. Here's a step-by-step approach:
-
-1. **Choose a manager** from the list above based on your needs and budget.
-2. **Create a strong master password.** Use a passphrase — something like "correct-horse-battery-staple" — that's long, memorable, and unique. Never reuse it anywhere else.
-3. **Install browser extensions and mobile apps** so auto-fill works everywhere.
-4. **Import existing passwords.** Most managers can import from browsers or CSV files.
-5. **Audit your vault.** Use built-in security tools to identify weak, reused, or compromised passwords and update them.
-6. **Enable two-factor authentication** on your password manager account itself for an added security layer.
-
-Within a week of regular use, auto-fill becomes second nature. Within a month, you'll wonder how you ever managed without it.
-
-## A Quick Word About Passkeys
-
-Passkeys are emerging as the future of authentication, allowing you to log in using biometrics or device-based credentials instead of traditional passwords. Most top password managers — including 1Password, Dashlane, and NordPass — now support passkey storage and management. While passkeys haven't replaced passwords entirely, choosing a manager that supports them ensures you're future-proofed.
-
-## The Best Manager Is the One You Start Using
-
-A password manager is no longer a luxury — it's a necessity. The average person juggles over 100 online accounts, and the only way to keep them all genuinely secure is by using unique, complex passwords managed by a tool designed for exactly that purpose. Whether you go with the open-source transparency of Bitwarden, the polished experience of 1Password, or the all-in-one approach of Dashlane, the most important step is simply starting. Your future self — the one who never has to click "Forgot Password" again — will thank you.
-
-## Sources & References
-
-- [CISA – Cybersecurity Resources](https://www.cisa.gov/topics/cybersecurity-best-practices)
+- [NIST SP 800-63B-4 — Authenticators (password verifiers)](https://pages.nist.gov/800-63-4/sp800-63b/authenticators/)
+- [CISA — Use strong passwords](https://www.cisa.gov/secure-our-world/use-strong-passwords)
+- [Apple Support — About the Passwords app](https://support.apple.com/en-us/120758)
+- [Google Password Manager](https://passwords.google/)
+- [Bitwarden — Pricing](https://bitwarden.com/pricing/)
+- [Proton Pass — Pricing](https://proton.me/pass/pricing)
+- [1Password — Personal pricing](https://1password.com/pricing/personal)
+- [FIDO Alliance — Passkeys](https://fidoalliance.org/passkeys/)

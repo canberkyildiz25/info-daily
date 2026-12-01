@@ -1,98 +1,59 @@
 ---
 title: "How to Protect Your Privacy Online"
-excerpt: "Discover practical, up-to-date strategies to protect your personal data and digital privacy in 2026 — from AI threats to everyday browsing habits."
+excerpt: "Start with the four steps the US cybersecurity agency puts first, then check whether your details have leaked and, if you live in California, remove yourself from hundreds of data brokers with one free request."
 date: "2026-04-13"
-updatedAt: "2026-09-21"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/30885763/pexels-photo-30885763.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["online privacy", "cybersecurity", "data protection", "digital safety", "privacy tools"]
+tags: ["online privacy", "data brokers", "data breaches", "account security", "CISA"]
 ---
 
-Your personal data has never been more valuable — or more vulnerable. In 2026, the digital landscape is shaped by increasingly sophisticated AI systems, pervasive smart devices, and a data economy that treats your browsing habits, biometrics, and location history as currency. Most internet users will experience some form of personal data misuse in a given year, whether that is a breach notification, a fraudulent charge, or advertising that knows more than it should. The good news? Protecting yourself doesn't require a computer science degree. It requires awareness, the right tools, and a handful of habits that quickly become second nature.
+**Rewritten 1 December 2026.** An earlier version of this guide described a federal privacy law, the American Privacy Rights Act, as having been signed in 2025. That was wrong: it never became law. Every recommendation below now links to its source.
 
-## Understanding the 2026 Threat Landscape
+Online privacy advice can run to dozens of steps. It is more useful to start with the few that do the most and add the rest later.
 
-Before diving into solutions, it helps to understand what you're up against. The privacy threats of 2026 aren't the same ones we faced five years ago. They've evolved — and so must our defenses.
+## The Four Steps CISA Puts First
 
-### AI-Powered Phishing and Social Engineering
+The US Cybersecurity and Infrastructure Security Agency says [everyone should take four core steps](https://www.cisa.gov/secure-our-world):
 
-Generative AI has made phishing emails and scam messages nearly indistinguishable from legitimate communication. Attackers can now clone a person's writing style from publicly available social media posts and craft hyper-personalized messages that trick even tech-savvy users. Voice cloning has also matured, meaning a phone call that sounds exactly like your bank manager or your boss could be entirely fabricated.
+1. **Avoid and report phishing.** It was the crime Americans reported to the FBI most often in 2025, [according to Help Net Security](https://www.helpnetsecurity.com/2026/04/07/online-crime-financial-losses-fbi-report/). Our [phishing guide](/technology/how-to-spot-a-phishing-email-before-it-is-too-late) covers the signs and where to report.
+2. **Use strong passwords.** CISA [recommends](https://www.cisa.gov/secure-our-world/use-strong-passwords) at least 16 characters, or a passphrase of four to seven unrelated words.
+3. **Use multi-factor authentication and a password manager.** Our [password manager guide](/technology/best-password-managers-to-keep-your-accounts-safe) compares the free and paid options.
+4. **Update your software.**
 
-### Ambient Data Collection
+None of these is specifically about privacy, but each one protects the accounts that hold most of your personal information.
 
-Smart home devices, wearable tech, connected cars, and even smart city infrastructure are constantly collecting data about your movements, health, conversations, and preferences. Much of this data is shared with third-party advertisers and data brokers without meaningful consent.
+## Check Whether Your Details Have Leaked
 
-### Data Broker Ecosystem
+[Have I Been Pwned](https://haveibeenpwned.com/) lets you check whether your email address appears in a known data breach. When we checked, it listed more than 17.8 billion breached accounts from 1,056 websites. You can also ask it to notify you about future breaches.
 
-There are now thousands of data brokers operating globally, aggregating and selling detailed personal profiles. These profiles often include your home address, income estimate, health conditions, political leanings, and purchase history — all available to anyone willing to pay.
+If your address turns up, change the password for that site, and for any other site where you used the same one.
 
-## Practical Steps to Protect Your Privacy
+## Remove Yourself From Data Brokers
 
-Here's where things get actionable. You don't need to go completely off-grid. Even small, strategic changes can dramatically reduce your digital exposure.
+Data brokers are companies that collect and sell personal information. Opting out has usually meant contacting each one separately.
 
-### 1. Audit Your Digital Footprint
+**If you live in California,** that changed this year. The state's [Delete Request and Opt-out Platform](https://privacy.ca.gov/drop/), known as DROP, opened on 1 January 2026. One request goes to over 600 registered data brokers. Since 1 August 2026, brokers have had to check DROP at least every 45 days and process deletion requests. The state says it could take up to 90 days for your request's status to update. It is free.
 
-Start by understanding what's already out there. Search your own name across multiple search engines. Check data broker sites like Spokeo, BeenVerified, and PeopleFinder to see what information they hold on you.
+We know of no equivalent tool elsewhere in the US. Outside California, opting out still usually means going broker by broker.
 
-- **Request removal** from data broker databases. Many are legally required to comply, especially under regulations like the EU's GDPR, California's CPRA, and the newer American Privacy Rights Act (APRA) signed into law in 2025.
-- **Use automated removal services** like DeleteMe or Optery, which continuously scan and submit opt-out requests on your behalf.
-- **Review old accounts.** Use a service like JustDeleteMe to find and close dormant accounts that may still hold your data.
+## Check What Your Phone Can Hear and See
 
-### 2. Upgrade Your Authentication
+Both iPhone and Android show an indicator when an app is using the microphone or camera, and Android lets you turn both off for every app at once. Our article on [whether your phone is listening to you](/technology/is-your-phone-listening-to-you-the-truth) explains where to look and what the research on secret recording has found.
 
-Passwords alone are no longer enough. In fact, they're becoming obsolete.
+## On Public Wi-Fi
 
-- **Adopt passkeys.** Major platforms — including Google, Apple, Microsoft, and most financial institutions — now support passkeys, which use biometric or device-based authentication instead of traditional passwords. They're phishing-resistant and far more secure.
-- **Use a reputable password manager** like Bitwarden, 1Password, or Proton Pass for any remaining password-based accounts. Generate unique, complex passwords for every service.
-- **Enable multi-factor authentication (MFA)** everywhere possible, but avoid SMS-based codes when you can. Authenticator apps or hardware security keys (like YubiKey) are significantly more secure.
+The US Federal Trade Commission says connecting through public Wi-Fi is now [usually safe](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know), because most websites encrypt their traffic. Whether you also need a VPN depends on who you want to hide your browsing from. Our [VPN guide](/technology/what-is-vpn-and-do-you-really-need-one) explains the trade-off.
 
-### 3. Encrypt Your Communications
+## Secure Your Accounts Before Anything Else
 
-If your messages and emails aren't encrypted, they're readable by service providers, hackers, and potentially governments.
+The order matters. Unique passwords, multi-factor authentication and updates protect the accounts that hold most of your personal information. After that, check Have I Been Pwned, and if you are in California, submit a DROP request. It takes a few minutes and covers hundreds of brokers at once.
 
-- **Use end-to-end encrypted messaging apps** like Signal, which remains the gold standard in 2026. WhatsApp offers E2E encryption too, though its parent company Meta's data practices raise separate concerns.
-- **Switch to encrypted email.** Proton Mail and Tuta (formerly Tutanota) offer zero-access encryption, meaning even the email provider can't read your messages.
-- **Encrypt your devices.** Make sure full-disk encryption is enabled on your phone, laptop, and any external storage. Most modern operating systems offer this by default — just verify it's turned on.
+**Sources**
 
-### 4. Browse Smarter
-
-Your web browser is one of the biggest vectors for data collection. A few changes here make a massive difference.
-
-- **Use a privacy-focused browser** like Brave, Firefox with hardened settings, or Mullvad Browser. Avoid Chrome if privacy is a priority, as it's deeply integrated with Google's advertising infrastructure.
-- **Install essential extensions:** uBlock Origin (ad and tracker blocking), Privacy Badger (intelligent tracker blocking), and a cookie auto-delete extension.
-- **Use a trustworthy VPN.** A VPN encrypts your internet traffic and masks your IP address. Look for audited, no-log providers like Mullvad, IVPN, or Proton VPN. Avoid free VPNs — if you're not paying, your data is the product.
-- **Consider using DNS-level blocking** through services like NextDNS or a self-hosted Pi-hole to filter out trackers and malicious domains across all your devices.
-
-### 5. Lock Down Your Smart Devices
-
-The Internet of Things (IoT) is a privacy nightmare if left unchecked.
-
-- **Review permissions** on every smart device and app. Does your robot vacuum really need access to your contacts? Does your fitness tracker need to share data with third-party advertisers?
-- **Segment your home network.** Place IoT devices on a separate Wi-Fi network from your computers and phones. Most modern routers support guest networks, which work well for this purpose.
-- **Disable always-on microphones and cameras** on devices when not actively in use. Physical covers for laptop webcams remain a simple, effective measure.
-- **Keep firmware updated.** Manufacturers regularly patch security vulnerabilities — but only if you install the updates.
-
-### 6. Be Strategic on Social Media
-
-Social media platforms are designed to extract and monetize your data. You don't have to quit them entirely, but you should use them deliberately.
-
-- **Minimize personal information** in your profiles. Remove your phone number, birthday, and location if they're publicly visible.
-- **Review and restrict app permissions.** Check which third-party apps have access to your social media accounts and revoke anything you don't actively use.
-- **Be cautious about what you share.** Photos can contain metadata revealing your exact location. Life updates can be used for social engineering. Think of every post as potentially permanent and public.
-- **Use platform privacy settings aggressively.** Most platforms bury their strongest privacy controls deep in settings menus. Take 15 minutes to go through every option.
-
-## Staying Informed and Adaptable
-
-Privacy is not a one-time fix — it's an ongoing practice. Threats evolve, new tools emerge, and regulations shift.
-
-- **Follow trusted privacy-focused outlets** like the Electronic Frontier Foundation (EFF), Privacy Guides (privacyguides.org), and Krebs on Security for up-to-date advice.
-- **Review your privacy setup quarterly.** Set a calendar reminder to audit app permissions, check for data breaches (HaveIBeenPwned.com is invaluable for this), and update your tools.
-- **Advocate for stronger privacy protections.** Support legislation and organizations pushing for meaningful data protection. Individual action matters, but systemic change is what truly shifts the balance of power.
-
-## Start With One or Two Changes
-
-Protecting your privacy online in 2026 isn't about paranoia — it's about informed decision-making. Every step you take, from switching to encrypted messaging to removing your data from broker sites, reclaims a piece of your autonomy in a digital world that's designed to erode it. You don't have to do everything at once. Start with one or two changes today, build momentum, and gradually develop a privacy practice that fits your life. Your future self — the one whose identity hasn't been stolen, whose conversations remain private, and whose data isn't sitting in a broker's database — will thank you for it.
-
-## Sources & References
-
-- [CISA – Cybersecurity Resources](https://www.cisa.gov/topics/cybersecurity-best-practices)
+- [CISA — Secure Our World](https://www.cisa.gov/secure-our-world)
+- [CISA — Use strong passwords](https://www.cisa.gov/secure-our-world/use-strong-passwords)
+- [Help Net Security — FBI report: online crime losses reach $20.877 billion](https://www.helpnetsecurity.com/2026/04/07/online-crime-financial-losses-fbi-report/)
+- [Have I Been Pwned](https://haveibeenpwned.com/)
+- [California Privacy Protection Agency — Delete Request and Opt-out Platform (DROP)](https://privacy.ca.gov/drop/)
+- [FTC — Are public Wi-Fi networks safe?](https://consumer.ftc.gov/articles/are-public-wi-fi-networks-safe-what-you-need-know)
