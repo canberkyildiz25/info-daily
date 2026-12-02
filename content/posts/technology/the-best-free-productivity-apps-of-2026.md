@@ -1,70 +1,81 @@
 ---
-title: "The Best Free Productivity Apps"
-excerpt: "From AI-powered note-taking to smart calendar blocking, these free apps have quietly become essential tools for getting more done with less effort."
+title: "Free Productivity Apps Worth Using, and What Their Free Plans Leave Out"
+excerpt: "Notion, Todoist, Obsidian, Google Calendar, Clockify and Reclaim all have free plans. Here is what each one includes according to its own pricing page, where the limits are, and what upgrading costs."
 date: "2026-06-19"
+updatedAt: "2026-12-02"
 author: "InfoDaily Editorial Team"
-category: "technology"
-coverImage: "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=1200"
-tags: ["productivity", "apps", "technology", "AI tools", "work"]
-readingTime: "6 min read"
+coverImage: "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+tags: ["productivity apps", "Notion", "Todoist", "Obsidian", "free apps"]
 ---
 
-The best productivity tools don't feel like productivity tools — they feel like extensions of how your brain already wants to work. In 2026, the gap between free and paid apps has narrowed dramatically, largely because AI capabilities that once required expensive subscriptions have become baseline features. What used to cost $20 a month is now built into free tiers that are genuinely useful.
+**Rewritten 2 December 2026.** An earlier version of this guide described features and free-plan limits that the apps' own pages don't show, such as a free AI allowance in Notion and unlimited users in Clockify. Everything below comes from each company's pricing or help page, read on 2 December 2026. We have not tested these apps ourselves.
 
-Here are the apps that have earned a permanent place on devices across millions of desks — all available without spending a cent.
+A free plan is only useful if its limits don't get in your way. Here is what each of these apps gives you without paying, and where you are likely to hit a wall.
 
-## Notion (Free Tier)
+## At a Glance
 
-Notion has evolved from a note-taking app into a complete personal operating system. The free plan now includes AI writing assistance for up to 20 blocks per day, unlimited pages, and basic database functionality. For personal use — tracking projects, capturing ideas, building a reading list, or managing a job search — the free tier is more than sufficient.
+| App | What it is for | Main free-plan limit | Cheapest paid plan |
+|---|---|---|---|
+| Todoist | To-do lists | 5 personal projects | $3.50 a month, billed yearly |
+| Notion | Notes, documents, databases | Limited storage, AI only as a trial | $10 a month, billed yearly |
+| Obsidian | Notes stored on your own device | None for the app itself | Sync add-on, $4 a month, billed yearly |
+| Google Calendar and Tasks | Scheduling and tasks | Needs a Google account | Free |
+| Clockify | Time tracking | Up to 5 users | $3.99 a month per user, billed yearly |
+| Reclaim | Automatic scheduling | One week ahead, one calendar sync | $10 a month per user, billed yearly |
 
-What makes Notion particularly valuable in 2026 is the template ecosystem. Thousands of pre-built systems for everything from habit tracking to content calendars are available for free in the Notion gallery, meaning you don't need to build from scratch. The learning curve is steeper than simpler tools, but the flexibility reward is proportional.
+## Todoist: To-Do Lists
 
-**Best for**: Knowledge workers, students, anyone managing multiple ongoing projects.
+Todoist's free plan, called Beginner, includes [5 personal projects](https://www.todoist.com/pricing), quick add, task reminders, list and board layouts, 3 filter views and one week of activity history. You can share a project with up to 5 people. File uploads are limited to 5 MB.
 
-## Todoist (Free Tier)
+The Pro plan costs $3.50 a month billed yearly ($42 a year). It raises the limit to 300 projects and adds calendar and table layouts, task durations, deadlines and full history.
 
-Task management apps proliferate, but Todoist remains the most refined. The free plan supports up to 5 active projects and 5 collaborators — enough for most individuals. Its natural language input is still best-in-class: typing "call dentist Friday at 3pm p1" creates a high-priority task scheduled for Friday at 3pm without touching a single dropdown menu.
+**Good for:** anyone who wants a simple list that syncs everywhere. Five projects is enough for home, work and a few personal goals, but not for one project per client.
 
-The 2026 update introduced an AI priority assistant that reviews your task list and suggests which items to focus on today based on deadlines, energy level (which you set manually), and historical completion patterns. This feature is available on the free plan.
+## Notion: Notes, Documents and Databases
 
-**Best for**: Anyone who relies on a to-do list and wants a tool that actually gets out of the way.
+Notion's [free plan](https://www.notion.com/en-us/pricing) is "for individuals to organize personal projects and life." It includes databases, basic forms and sites, and Notion Calendar, with limited storage. Notion AI is available only as a trial.
 
-## Google Calendar + Tasks
+The Plus plan costs $10 per seat a month billed yearly, or $12 month to month. It adds file uploads, charts and custom forms and sites. Notion's AI agents start with the Business plan, at $20 per seat a month billed yearly.
 
-It sounds obvious, but most people use only 20% of what Google Calendar can do. In 2026, the integration between Calendar and Tasks is seamless enough that many professionals have abandoned dedicated project management tools entirely for personal use.
+**Good for:** people who want notes, lists and simple databases in one place. It takes longer to learn than a plain notes app.
 
-The time-blocking feature — where you drag Tasks directly onto your calendar as focus blocks — is now available in the free version. Pair this with Google's AI scheduling assistant (which suggests optimal times for recurring tasks based on your calendar history) and you have a sophisticated personal scheduler at no cost.
+## Obsidian: Notes That Stay on Your Device
 
-**Best for**: People already in the Google ecosystem who want a frictionless start.
+Obsidian is ["free without limits,"](https://obsidian.md/pricing) with no sign-up required. Notes are stored as files on your own device, and the company says the apps collect no telemetry.
 
-## Obsidian
+You pay only for optional extras: Sync, which keeps notes in step across devices with end-to-end encryption, costs $4 a month billed yearly, and Publish, for putting notes on the web, costs $8 a month per site, also billed yearly. A commercial licence is optional too. Obsidian says you are not required to buy one to use it at work, though it encourages organisations to.
 
-Obsidian has built one of the most loyal user communities in the productivity space. It's a local-first note-taking app — your notes are stored as plain text Markdown files on your own device, meaning you own your data completely and the app works entirely offline.
+**Good for:** writers, students and researchers who want their notes in a format they own. Without Sync, moving notes between devices is up to you.
 
-The free version includes the core editor, unlimited notes, bidirectional linking (connecting ideas across notes to build a personal knowledge graph), and a large library of community plugins. The graph view — which visualizes connections between your notes — is genuinely useful for seeing patterns across research, projects, or ideas over time.
+## Google Calendar and Tasks: Planning Your Day
 
-**Best for**: Researchers, writers, and anyone who wants to build a lasting personal knowledge base without vendor lock-in.
+If you have a Google account, you already have both. In Google Calendar you can [create a task](https://support.google.com/tasks/answer/9901136?hl=en&co=GENIE.Platform%3DDesktop) with a start time and how long you expect it to take, and mark it as busy, so it blocks out time like a meeting would. Tasks with a date appear on your calendar. Only you can see your tasks.
 
-## Clockify
+**Good for:** blocking out time for work you have to do, without another app. iPhone and Mac owners have Apple's Calendar and Reminders for the same job.
 
-Time tracking sounds tedious until you discover you've been spending 3 hours a day on low-value tasks. Clockify is the most capable free time tracker available, with no user limit, unlimited projects, and detailed reporting — all free forever. Its business model relies on organizations paying for team management features.
+## Clockify: Where Your Time Goes
 
-The 2026 version includes a browser extension that automatically detects which app or website you're using and offers to log time with one click. A weekly time audit using Clockify data reliably surfaces at least one or two habits worth changing in nearly every person who tries it.
+Clockify's [free plan](https://clockify.me/pricing) covers up to 5 users. It includes unlimited time tracking with a timer, timesheets, an auto tracker, a calendar view, a Pomodoro timer, idle detection, desktop and mobile apps, and reports. Some reports are limited to one month of data on the free plan.
 
-**Best for**: Freelancers, remote workers, and anyone curious about where their hours actually go.
+Paid plans start with Basic at $3.99 per user a month billed yearly, or $4.99 month to month, which adds features such as editing time for others, bulk editing and billable rates.
 
-## Reclaim.ai (Free Tier)
+**Good for:** freelancers and anyone curious about how their week actually splits up. Teams larger than five need a paid plan.
 
-Reclaim is the most impressive AI scheduler in this list. It integrates with Google Calendar and automatically protects time for habits, focus work, and breaks by moving flexible events around fixed commitments. Tell it you want 90 minutes of deep work every morning and it will find that window each day and block it — then quietly reschedule if a meeting appears.
+## Reclaim: A Calendar That Schedules Itself
 
-The free plan supports one calendar, up to three habits, and basic task scheduling. For most individuals, that's enough to meaningfully reduce the cognitive load of calendar management.
+Reclaim fits flexible work around your fixed meetings. Its free [Lite plan](https://reclaim.ai/pricing) includes focus time, habits, buffer time and smart meetings, but schedules only one week ahead and supports one calendar sync and one scheduling link. The Starter plan costs $10 per seat a month, billed yearly, and extends the range to eight weeks.
 
-**Best for**: Anyone whose calendar fills up with meetings before they can protect time for actual work.
+**Good for:** people whose calendars fill with meetings before they can protect time for other work.
 
-## How to Choose
+## Pick One App per Job and Give It a Month
 
-The most common productivity mistake is tool-hopping — switching apps every few months looking for the perfect system. The tools that produce the best results are almost always the ones you've used long enough to develop intuition for.
+The free plans of Todoist, Obsidian and Google Calendar cover what most people need from a to-do list, a notes app and a planner. Notion is worth its learning curve if you want everything in one place. Clockify and Reclaim solve narrower problems. Whichever you choose, use one app for each job long enough to build the habit before trying another.
 
-A simple starting point: pick one task manager (Todoist or a Notion database), one note-taking app (Notion or Obsidian), and one calendar tool (Google Calendar with Tasks). Use only those three for 60 days before evaluating whether you need anything else. Constraints force creativity, and simplicity is almost always more productive than complexity.
+**Sources**
 
-The best productivity system is the one you actually use.
+- [Todoist — Pricing](https://www.todoist.com/pricing)
+- [Notion — Pricing](https://www.notion.com/en-us/pricing)
+- [Obsidian — Pricing](https://obsidian.md/pricing)
+- [Google Tasks Help — Create and manage tasks in Google Calendar](https://support.google.com/tasks/answer/9901136?hl=en&co=GENIE.Platform%3DDesktop)
+- [Clockify — Plans and pricing](https://clockify.me/pricing)
+- [Reclaim — Pricing](https://reclaim.ai/pricing)

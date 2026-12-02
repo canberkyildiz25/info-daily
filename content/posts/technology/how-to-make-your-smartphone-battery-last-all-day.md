@@ -1,90 +1,80 @@
 ---
-title: "How to Make Your Smartphone Battery Last All Day"
-excerpt: "Your phone dying at 2 PM isn't inevitable. These practical tweaks will dramatically extend your battery life without sacrificing what you actually use."
+title: "How to Make Your Phone Battery Last All Day"
+excerpt: "Find out what is draining it first, then change the settings Apple and Google point to: background activity, location, screen and signal. Plus how heat and charging habits wear the battery out, and what a replacement costs."
 date: "2026-05-02"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/4387770/pexels-photo-4387770.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["smartphone", "battery life", "technology tips", "Android", "iPhone"]
+tags: ["battery life", "iPhone", "Android", "charging", "Low Power Mode"]
 ---
 
-Few things are more frustrating than watching your phone hit 20% battery before noon. You've probably tried turning down brightness or switching to low power mode, but if you're doing those things reactively — when the battery is already dying — you're already losing the battle.
+**Rewritten 1 December 2026.** An earlier version of this guide listed sources that had nothing to do with batteries, including a survey about reading habits, and gave figures we could not confirm. The advice below comes from Apple's and Google's own pages, linked throughout.
 
-The real solution is understanding what actually drains your battery and addressing it before it becomes a problem. Here's what actually works in 2026.
+Two different things get called "battery life." Apple [separates them](https://www.apple.com/batteries/maximizing-performance/): battery life is how long a phone runs on one charge, and battery lifespan is how long the battery lasts before it needs replacing. Settings help the first. Heat and charging habits affect the second.
 
-## The Biggest Battery Drain You're Ignoring
+## See What Is Using the Battery
 
-Screen brightness is the most obvious culprit, but it's not the worst one. **Background app activity** is. Apps that you're not actively using are still running in the background, syncing data, checking for notifications, and refreshing content. On most phones, this happens constantly unless you tell it not to.
+Before changing anything, check where the charge is going.
 
-On iPhone: Go to Settings → General → Background App Refresh. Turn it off globally, or selectively for apps that don't need real-time updates. Social media apps, news apps, and shopping apps are prime candidates for disabling.
+- **iPhone:** **Settings > Battery** shows how much each app has used. Apple explains the labels you may see under an app. "Background Activity" means it used power while you were in another app. "No Mobile Coverage and Low Signal" means the phone spent energy searching for a signal.
+- **Android:** the **Battery** section of Settings shows usage by app. Google suggests [restricting apps with high battery use](https://support.google.com/android/answer/7664692) and turning on Adaptive Battery. Menu names vary by manufacturer.
 
-On Android: Go to Settings → Battery → Battery Optimization (exact path varies by manufacturer). Set non-essential apps to "Optimized" or "Restricted."
+If one app stands out, that is the place to start.
 
-This single change can extend battery life by 20–30% for heavy users.
+## Limit Background Activity and Location
 
-## Location Services: The Silent Drain
+On an iPhone, Apple suggests turning off **Background App Refresh** under **Settings > General**, either entirely or for apps that don't need to update while you aren't using them. If the Mail app shows background activity, you can make it fetch new mail less often, or only when you open it.
 
-Every app that's tracking your location is drawing power. Check which apps have "Always On" location access — you may be surprised.
+Apps using your location also cost power. In **Settings > Privacy & Security > Location Services**, you can see each app's permission and change it to "While Using" or "Never." Apple also suggests turning off notifications for apps that keep waking the screen.
 
-On iPhone: Settings → Privacy & Security → Location Services. Any app set to "Always" that doesn't genuinely need it (like a flashlight app or a game) should be changed to "While Using" or "Never."
+On Android, Google's list includes [restricting background use](https://support.google.com/android/answer/7664692), turning off Location when you don't need it, and deleting accounts you no longer use.
 
-On Android: Settings → Location → App Permissions. Same logic applies.
+## The Screen and the Signal
 
-Google Maps, Uber, and similar apps legitimately need background location. Most others don't.
+Both companies start with the screen. Apple recommends dimming it or turning on Auto-Brightness. Google adds letting the screen turn off sooner, turning on dark theme, and turning off keyboard sounds and vibrations.
 
-## Screen Settings That Actually Matter
+Wi-Fi is the other easy win. A Wi-Fi connection "uses less power than a mobile network," [Apple says](https://www.apple.com/batteries/maximizing-performance/), so keep it on. Google gives the same advice: [use Wi-Fi instead of mobile data](https://support.google.com/android/answer/7664692).
 
-**Adaptive brightness** is your friend — let the phone adjust automatically rather than keeping it pinned at max. On iPhones, this is called "Auto-Brightness" under Accessibility → Display & Text Size. On Android, it's typically under Display settings.
+A weak mobile signal drains the battery as the phone keeps searching. If you are somewhere with no coverage and don't need calls, Apple suggests turning on Airplane Mode.
 
-**Always-On Display** features look great in ads but cost real battery. If your phone has one and you're not getting through the day, disable it.
+## Use Low Power Mode or Battery Saver
 
-**Refresh rate**: Many flagship phones now default to 120Hz refresh rates. Dropping to 60Hz (usually under Display → Motion settings) can noticeably extend battery life with minimal visible difference for most users.
+**Low Power Mode** on an iPhone lowers screen brightness, reduces animations and stops some background downloads and syncing until the phone is charged again. You can turn it on in **Settings > Battery**, and the iPhone offers it when the battery falls to 20% and again at 10%.
 
-## Push Email vs. Fetch: Pick Your Battles
+Many Android phones have **Battery Saver** under **Settings > Battery**. Google notes that it turns on dark theme and limits background activity, so some apps and notifications may be delayed.
 
-Having your email set to "Push" means the server contacts your phone the moment a new message arrives. This keeps a persistent connection open and drains battery. Switching to "Fetch" — where your phone checks for new email every 15 or 30 minutes — saves power without meaningfully affecting your workflow for most people.
+## Keep It Cool
 
-On iPhone: Settings → Mail → Accounts → Fetch New Data.
-On Android: This is managed within individual email apps, usually under account sync settings.
+Heat damages batteries permanently. Apple says iPhones work best at ambient temperatures between 0° and 35°C, with 16° to 22°C ideal, and that temperatures above 35°C "can permanently damage battery capacity." Charging in the heat does more damage. If your phone gets hot while charging, Apple suggests taking it out of its case.
 
-## Wi-Fi vs. Cellular: The Counterintuitive Truth
+Google says the same: a battery [drains much faster when it is hot](https://support.google.com/android/answer/7664692), even when the phone isn't in use, and that this can damage it. Avoid leaving a phone in a hot car or in direct sun.
 
-Many people think turning off Wi-Fi saves battery. It often doesn't. When you're in an area with Wi-Fi available, your phone uses significantly less power on Wi-Fi than on cellular. The exception is when you're in a poor Wi-Fi coverage area — then the phone struggles to maintain both connections and uses more power overall.
+Cold is different. Apple notes that battery life drops in very cold weather but recovers once the battery warms up.
 
-The real rule: keep Wi-Fi on when you have good signal, turn it off when you're moving between locations and relying on cellular anyway.
+## Charging Habits
 
-Similarly, **Bluetooth** drains minimal battery unless you have active connections (headphones, smartwatch). Don't stress about Bluetooth if you're actually using it.
+Phones manage much of this for you now.
 
-## 5G: Worth the Battery Cost?
+- **iPhone 15 and later** let you set a [charge limit](https://support.apple.com/en-us/108055) between 80% and 100%, in **Settings > Battery > Charging**. At 100%, **Optimized Battery Charging** learns your routine and waits at 80% until shortly before you usually unplug. It needs at least 14 days of your habits before it starts working.
+- **iPhone 14 and earlier** have Optimized Battery Charging under **Settings > Battery > Battery Health & Charging**. Apple says turning it off "can increase wear on your battery."
+- **Android:** Google says you don't need to run the battery from full to empty to "teach" the phone its capacity. It recommends [occasionally draining it below 10%](https://support.google.com/android/answer/7664692) and then charging it fully overnight, and using the charger that came with your phone, since others can charge slowly or damage the battery.
 
-In 2026, 5G coverage is broad enough that most urban and suburban users stay connected most of the day. But 5G does consume more power than LTE, particularly when your phone is actively searching for a 5G signal in marginal coverage areas.
+## When the Battery Is Simply Worn Out
 
-If you're in a weak 5G zone and your battery is struggling, switching to LTE-only mode (Settings → Cellular → Network Selection on iPhone; Settings → Network & Internet → SIMs on Android) can make a real difference.
+All lithium-ion batteries lose capacity as they age. Apple says the batteries in [iPhone 14 models and earlier](https://support.apple.com/en-us/101575) are designed to keep 80% of their original capacity after 500 full charge cycles, and those in iPhone 15 models after 1,000 cycles, under ideal conditions. **Settings > Battery** shows your iPhone's battery health and tells you if it has degraded significantly.
 
-## Charge Smarter
+Apple's warranty doesn't cover batteries that wear down through normal use. When we checked Apple's US [service price estimator](https://support.apple.com/iphone/repair/battery-replacement), an out-of-warranty battery replacement cost $89 for an iPhone 13 Pro Max and $119 for an iPhone 16 Pro Max or iPhone 17 Pro Max, before tax. Authorised service providers set their own prices.
 
-How you charge matters as much as how you use.
+For Android phones, battery health tools and replacement prices depend on the manufacturer, so check its support site.
 
-**Avoid full discharge cycles.** Lithium-ion batteries degrade faster if you regularly run them to 0%. Try to plug in before you hit 20%.
+## Check Battery Usage Before Changing Anything
 
-**Don't leave it at 100% indefinitely.** Leaving a phone plugged in at full charge overnight generates heat that gradually degrades the battery. Many modern phones have "Optimized Charging" features that slow the final phase of charging — make sure this is enabled.
+The battery screen tells you whether one app, a weak signal or the screen is the problem, and that decides which setting to change. After that, Wi-Fi over mobile data, Low Power Mode when you need it, and keeping the phone out of the heat do the most for daily battery life. If the battery health figure has dropped a long way, a replacement will help more than any setting.
 
-**Heat is the enemy.** Don't leave your phone in a hot car, don't use fast charging constantly if you can avoid it, and don't cover it with a thick case while charging for extended periods. Heat permanently reduces battery capacity.
+**Sources**
 
-## When to Accept That Your Battery Is Just Old
-
-Lithium-ion batteries lose capacity over time, no matter how carefully you treat them. After 500–800 full charge cycles (roughly 1.5–2 years of daily use), most batteries are at 80% or less of their original capacity.
-
-iPhone: Check Settings → Battery → Battery Health & Charging. Anything below 80% and Apple recommends replacement.
-
-Android: Battery health tools vary by manufacturer. Some have it built in; third-party apps like AccuBattery can give you an estimate.
-
-A battery replacement typically costs $50–$100 and can make a two-year-old phone feel new again. It's often the best value upgrade you can make before buying a new device.
-
-The bottom line: most battery problems are behavioral before they're hardware. Spend 20 minutes adjusting your settings, and your phone will start making it to dinner.
-
-## Sources & References
-
-- [FCC – Broadband Resources](https://www.fcc.gov/consumers/guides/broadband-speed-guide)
-- [IEEE – Wireless Standards](https://standards.ieee.org/featured/802-11/)
-- [Pew Research Center – Reading Habits](https://www.pewresearch.org/internet/2021/01/09/who-doesnt-read-books-in-america/)
+- [Apple — Maximizing battery life and lifespan](https://www.apple.com/batteries/maximizing-performance/)
+- [Apple Support — About Charge Limit and Optimized Battery Charging on iPhone](https://support.apple.com/en-us/108055)
+- [Apple Support — iPhone battery and performance](https://support.apple.com/en-us/101575)
+- [Apple Support — iPhone battery service and repair](https://support.apple.com/iphone/repair/battery-replacement)
+- [Google — Get the most life from your Android device's battery](https://support.google.com/android/answer/7664692)

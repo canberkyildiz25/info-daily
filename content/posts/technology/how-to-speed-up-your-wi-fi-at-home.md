@@ -1,102 +1,85 @@
 ---
 title: "How to Speed Up Your Wi-Fi at Home"
-excerpt: "Slow Wi-Fi is rarely an ISP problem — usually the fix is in your home setup. These practical changes can double or triple your wireless speeds."
+excerpt: "Test your speed first, then move the router, use the right band and check a few settings. Here is what the US communications regulator and Apple recommend, including the router settings Apple says to avoid."
 date: "2025-11-19"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/28348054/pexels-photo-28348054.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["Wi-Fi", "router", "internet speed", "home network", "technology"]
+tags: ["Wi-Fi", "router", "internet speed", "home network", "mesh Wi-Fi"]
 ---
 
-Sluggish Wi-Fi has become one of the most universal modern frustrations. Before calling your ISP to complain — or paying more for a faster plan — it's worth knowing that the bottleneck is almost always inside your home, not between your ISP and your house. Most people are paying for speeds they're getting at the modem, but losing a large portion by the time the signal reaches their devices.
+**Rewritten 1 December 2026.** An earlier version of this guide listed sources unrelated to its advice, including an article about household clutter, and gave equipment prices we could not confirm. The steps below come from the US Federal Communications Commission and Apple, linked throughout.
 
-Here's how to systematically diagnose and fix slow home Wi-Fi.
+Slow Wi-Fi can be the internet connection itself or the network inside your home. It is worth finding out which before you change anything or pay for a faster plan.
 
-## Step 1: Test Your Actual Speeds
+## Test Your Speed First
 
-Before changing anything, establish a baseline. Go to Fast.com or Speedtest.net:
+The FCC suggests using a speed test app or website to [check your download and upload speeds](https://www.fcc.gov/home-network-tips) and compare them with the plan you pay for. If they are slower than expected, contact your provider: there may be an outage, or it may have troubleshooting steps. Sometimes simply turning the router off and on again fixes the problem.
 
-1. Test **connected directly via ethernet cable** to your router — this tells you what speed your ISP is actually delivering
-2. Test on **Wi-Fi in the same room as the router**
-3. Test in the **problem locations** where speeds are slow
+A useful way to narrow it down is to test three times:
 
-If the ethernet speed matches your plan speed, your ISP is delivering. The issue is Wi-Fi. If even the ethernet speed is slow, contact your ISP.
+1. With a computer plugged into the router by cable, if you can. This is closest to what your provider delivers.
+2. Over Wi-Fi in the same room as the router.
+3. Over Wi-Fi where the connection is slow.
 
-## Step 2: Router Placement Matters Enormously
+If the wired test is slow too, the problem is the connection or the router, and your provider is the place to start. If only the Wi-Fi tests are slow, the fixes below are the ones to try.
 
-Wi-Fi signal radiates outward in all directions. The single most impactful change most people can make is moving their router.
+## Move the Router
 
-**Ideal placement:**
-- **Central location** in your home — not in a corner or at one end
-- **Elevated** — on a shelf or table, not on the floor (signal spreads more horizontally)
-- **Open space** — not inside a cabinet, closet, or behind a TV
-- Away from concrete and brick walls (these absorb signal significantly)
-- Away from microwaves and cordless phones (2.4 GHz interference)
+The FCC's first tip for coverage is to put the router [in a central location](https://www.fcc.gov/home-network-tips) rather than at one end of the home.
 
-Moving a router from a corner of your home to the center can dramatically improve coverage throughout.
+What sits between the router and your device matters too. Apple [rates common materials](https://support.apple.com/en-us/102319) by how much they interfere with wireless signals:
 
-## Step 3: Use the Right Frequency Band
+| Interference | Materials |
+|---|---|
+| Low | Wood, glass, many synthetic materials |
+| Medium | Water, bricks, marble |
+| High | Plaster, concrete, bulletproof glass |
+| Very high | Metal |
 
-Modern routers broadcast on two or three frequencies:
+Apple also suggests keeping wireless devices away from microwaves, power cables, fluorescent lights, wireless video cameras and cordless phones. A router inside a metal cabinet or behind a television is working against itself.
 
-**2.4 GHz:**
-- Longer range, better wall penetration
-- Slower maximum speed
-- More crowded (all neighbors' routers and smart devices compete)
+## Use the Faster Band
 
-**5 GHz:**
-- Shorter range
-- Much faster speeds
-- Less congested
+Most routers broadcast on at least two bands. The FCC [explains the trade-off](https://www.fcc.gov/home-network-tips): 2.4 GHz covers a wider area but carries data more slowly, and is shared with many household devices and neighbouring networks. 5 GHz is faster and often less crowded, but its range is shorter. Newer routers add a 6 GHz band.
 
-**6 GHz (Wi-Fi 6E only):**
-- Very short range
-- Extremely fast, almost no congestion
+Apple recommends [enabling every band your router supports](https://support.apple.com/en-us/102766) and giving them all the same network name, so devices can move to the best band on their own. Separate names for each band, it says, can stop devices connecting reliably. If your router does give the bands separate names, the FCC suggests keeping 5 GHz for the things that matter most, such as work or school.
 
-For devices close to the router (same room or next room): connect to 5 GHz or 6 GHz for faster speeds. For devices far from the router: 2.4 GHz provides more reliable coverage.
+Apple also suggests moving more devices to 5 GHz to [reduce interference](https://support.apple.com/en-us/102319), because Bluetooth shares the 2.4 GHz band.
 
-Most modern routers have a "band steering" feature that automatically connects devices to the best band — make sure it's enabled in router settings.
+## Check Your Router's Settings
 
-## Step 4: Reduce Interference
+You change these in the router's app or its settings web page. Apple suggests backing up the current settings first. Its [recommended settings](https://support.apple.com/en-us/102766) include:
 
-**Change your Wi-Fi channel.** On the 2.4 GHz band, channels 1, 6, and 11 are non-overlapping — use one of these. If your neighbor is on channel 6, try channel 1 or 11. Most routers have an "auto" channel selection, but manually selecting a less congested channel often helps.
+- **Automatic firmware updates: on.** Updates bring improvements to "stability, performance and security."
+- **Channel: Auto.** The router picks the least crowded channel itself. If you have more than one router, give each a different channel.
+- **Channel width: 20 MHz on 2.4 GHz,** and Auto on 5 GHz and 6 GHz. Wider channels are faster but more prone to interference, which matters most on the crowded 2.4 GHz band.
+- **Radio mode: all.** Enabling every Wi-Fi version lets each device use the fastest one it supports.
+- **Security: WPA3 Personal,** or WPA2/WPA3 Transitional if you have older devices. Apple says to avoid WEP, TKIP and WPA/WPA2 mixed modes, which it says "reduce network reliability and performance" as well as security.
+- **WMM: on.** It prioritises voice and video traffic, and Apple says turning it off can affect performance.
 
-Tools like WiFi Analyzer (Android) or Apple's Wireless Diagnostics show which channels nearby networks are using.
+If you own a TP-Link router, our guide on [what TP-Link owners should check](/technology/tp-link-router-owners-what-to-check) covers firmware and support dates.
 
-**Move interfering devices.** Microwaves, baby monitors, and some cordless phones operate at 2.4 GHz and can interfere. Keep your router away from them.
+## Too Many Devices at Once
 
-## Step 5: Update Router Firmware
+Even fast routers slow down when several people stream, game and video-call at the same time, the FCC notes. It suggests agreeing on when the heaviest uses happen, removing devices that don't need to be on your network, and, if your phone has a good mobile signal, taking it off Wi-Fi. Check your data allowance before you do.
 
-Router manufacturers regularly release firmware updates that improve performance, fix security vulnerabilities, and optimize connection handling. Most routers have an update option in their admin interface (usually accessed at 192.168.1.1 or 192.168.0.1 from a browser). Some modern routers update automatically.
+## Extenders, Mesh and New Routers
 
-## Step 6: Consider a Mesh Network or Wi-Fi Extender
+If some rooms stay slow, the FCC says a [range extender or mesh system](https://www.fcc.gov/home-network-tips) can strengthen the signal across your home. A mesh system uses several units that work as one network.
 
-If you have a large home or multiple floors and speeds drop significantly in certain areas, a single router may not cover your space adequately.
+The router itself may also be the limit. The FCC notes that an outdated router may not be able to deliver the speeds your plan offers. If no firmware update is available, you may need a new one, or an upgraded model rented from your provider.
 
-**Wi-Fi extenders** are inexpensive ($30–$80) but create a separate network your devices must manually switch to, and speed is roughly halved (the extender communicates with the router over the same Wi-Fi it's extending).
+## Use a Cable Where You Can
 
-**Mesh networks** (Google Nest WiFi Pro, Eero, TP-Link Deco) use multiple nodes that communicate on a dedicated backhaul channel, providing seamless, fast coverage throughout your home. Prices range from $150–$400 for a 3-node system. For homes over 2,000 sq ft or with complex layouts, mesh systems typically outperform single routers plus extenders.
+A wired connection "will provide the highest speeds and alleviate Wi-Fi congestion issues," [according to the FCC](https://www.fcc.gov/home-network-tips). For a desktop computer, games console or television that never moves, a cable to the router is the most reliable fix, and it leaves more Wi-Fi capacity for everything else. Devices without an Ethernet port can use an adapter.
 
-## Step 7: Is It Actually Time for a New Router?
+## Test, Move the Router, Then Change Settings
 
-Consumer routers typically work well for 3–5 years before performance degrades or security support ends. Signs you need a new router:
-- Router is older than 5 years
-- Doesn't support Wi-Fi 5 (802.11ac) or Wi-Fi 6 (802.11ax)
-- Frequent disconnections even after reboots
-- Can't handle 10+ simultaneous connected devices
+Start with a speed test to find out whether the problem is your connection or your Wi-Fi. If it is the Wi-Fi, a central, open spot for the router and a cable for anything that stays in one place usually help most. After that, turn on automatic updates and let the router choose its channel. Extenders, mesh systems and a new router are worth considering only once those steps have been tried.
 
-Modern Wi-Fi 6 routers handle more simultaneous devices more efficiently — important as smart home devices multiply. Budget options from TP-Link and ASUS start around $80–$150.
+**Sources**
 
-## Step 8: Ethernet for Stationary Devices
-
-For devices that don't move — desktop computers, smart TVs, game consoles, streaming boxes — a wired ethernet connection is faster, more stable, and more reliable than any Wi-Fi solution. It also frees up Wi-Fi bandwidth for devices that actually need wireless connectivity.
-
-Ethernet cables (Cat5e or Cat6) are inexpensive, and even a 50-foot cable run is straightforward to manage with cable clips.
-
-The combination of good router placement, the right frequency band, and ethernet for stationary devices solves the vast majority of home Wi-Fi complaints without spending a dollar.
-
-## Sources & References
-
-- [FCC – Broadband Resources](https://www.fcc.gov/consumers/guides/broadband-speed-guide)
-- [IEEE – Wireless Standards](https://standards.ieee.org/featured/802-11/)
-- [Psychology Today – Clutter and Well-Being](https://www.psychologytoday.com/us/basics/clutter)
+- [FCC — Home Network Tips](https://www.fcc.gov/home-network-tips)
+- [Apple Support — Recommended settings for Wi-Fi routers and access points](https://support.apple.com/en-us/102766)
+- [Apple Support — Resolve Wi-Fi and Bluetooth issues caused by wireless interference](https://support.apple.com/en-us/102319)

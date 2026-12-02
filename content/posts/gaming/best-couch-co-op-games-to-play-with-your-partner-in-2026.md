@@ -1,74 +1,75 @@
 ---
-title: "Best Couch Co-Op Games to Play with Your Partner"
-excerpt: "Gaming together is one of the best ways to spend an evening. These couch co-op games work for couples, friends, and families — no competitive stress required."
+title: "Couch Co-op and Party Games You Can Play on One Screen"
+excerpt: "Two-player story games, chaotic co-op for up to four, and party games where phones replace controllers. Every game here lists shared-screen play on its Steam page, and we note which ones let a second player join for free."
 date: "2026-07-01"
-updatedAt: "2026-07-02"
-author: Canberk Yildiz
-coverImage: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=1200&q=80"
-tags: ["couch co-op games", "couples gaming", "split screen games", "local multiplayer 2026", "gaming together"]
+updatedAt: "2026-12-02"
+author: "InfoDaily Editorial Team"
+coverImage: "https://images.pexels.com/photos/9069273/pexels-photo-9069273.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+tags: ["couch co-op", "party games", "split screen", "It Takes Two", "Overcooked"]
 ---
 
-Gaming together, on the same couch, with controllers in hand, is one of those experiences that streaming and online multiplayer simply can't replicate. The shared screen, the shared reactions, the arguing over whose fault that was — it's irreplaceable. The challenge is finding games that work for couples with different gaming experience levels, or friends who want to cooperate rather than compete.
+**Rewritten 2 December 2026.** This list now also covers our separate party games guide. Earlier versions of both gave no sources. Every game below lists shared or split-screen play on its Steam page, which we checked on 2 December 2026, along with its Metacritic score where Steam shows one. Steam covers the PC versions, so if you play on a console, check that store's listing too. We haven't played them all.
 
-These are the best options in 2026.
+Playing on one screen, on one sofa, is a different experience from playing online. These games are built for it.
 
-## Best for Couples Who Have Never Gamed Together
+## Two-Player Story Games
 
-Starting with something approachable is crucial. Nothing kills enthusiasm faster than a game that requires an hour of tutorials before you touch another player.
+**[It Takes Two](https://store.steampowered.com/app/1426210/)** (Hazelight Studios, Metacritic 89). A co-op adventure full of very different challenges, and the winner of Game of the Year at The Game Awards 2021, as its Steam page notes. With the Friend's Pass, a friend can join you for free, so only one of you needs to buy it.
 
-**It Takes Two** is the definitive couch co-op game for couples. You play as a husband and wife going through a divorce who are magically transformed into toys and must work together to get back to their human bodies. Every chapter introduces a completely new mechanic — you'll fly planes, wrestle on a wrestling ring made of socks, and use tools that require both players to succeed. The writing is emotional, the gameplay is inventive, and neither player needs previous gaming experience. It won Game of the Year at The Game Awards and absolutely deserved it.
+**[Split Fiction](https://store.steampowered.com/app/2001120/)** (Hazelight Studios, March 2025). The same studio's follow-up, a co-op adventure across many worlds. It also has a free Friend's Pass on Steam, which needs an EA account.
 
-**Unravel Two** is gentler. You play as yarn figures, and the second player can literally be carried by the first if they get tired or stuck. It's a platform game with a beautiful art style and a calm atmosphere that makes it perfect for an evening wind-down.
+**[A Way Out](https://store.steampowered.com/app/1222700/)** (Hazelight Studios, Metacritic 78). An "exclusively co-op" adventure about two prisoners escaping jail. It can't be played alone.
 
-**Lovers in a Dangerous Spacetime** puts two players inside a spaceship navigating neon galaxies. It's colorful, energetic, and cooperative in a way that requires genuine teamwork without ever feeling stressful.
+**[Unravel Two](https://store.steampowered.com/app/1225570/)** (Coldwood Interactive, Metacritic 76). A platformer about building friendships between two Yarnys, playable in local co-op or alone.
 
-## Best for Players Who Want a Challenge
+## Co-op for Up to Four
 
-If you're both comfortable with games and want something that tests you, these titles deliver difficulty alongside the cooperation.
+**[Overcooked! 2](https://store.steampowered.com/app/728880/)** (Ghost Town Games and Team17, Metacritic 81). Chaotic cooking for up to four players, on the sofa or online.
 
-**A Way Out** is built specifically for two-player co-op and nothing else. You're two prisoners planning and executing a prison break, and the game frequently splits the screen to show both characters' parallel experiences simultaneously. The tonal range — from tense stealth sections to completely absurd mini-games — makes it one of the most varied co-op experiences available.
+**[PlateUp!](https://store.steampowered.com/app/1599600/)** (It's happening). Also about running a kitchen, but you design the restaurant too, and progress carries over between runs.
 
-**Halo: The Master Chief Collection** offers the complete Halo 1-4 campaign experience with local split-screen co-op. If either player has nostalgia for the series, revisiting it together is genuinely special. If neither has played it, it's an extraordinary sci-fi shooter campaign that holds up beautifully.
+**[Moving Out 2](https://store.steampowered.com/app/1641700/)** (SMG Studio and Devm Games). Co-op furniture removal, locally or online.
 
-**Kirby's Return to Dream Land Deluxe** (on Switch) is deceivingly challenging at higher difficulties. Up to four players can join, and the game is deeply replayable with genuinely funny interactions between characters.
+**[Lovers in a Dangerous Spacetime](https://store.steampowered.com/app/252110/)** (Asteroid Base, Metacritic 80). A one- to four-player couch co-op game in which you explore a neon galaxy in your own battleship.
 
-## Best Competitive Games That Feel Fair
+**[Cuphead](https://store.steampowered.com/app/268910/)** (Studio MDHR, Metacritic 88). A run-and-gun game built around boss battles, hand-drawn in the style of 1930s cartoons.
 
-Sometimes you want to play against each other rather than alongside — but without the frustration that comes from a severe skill gap.
+Our list of [story-first RPGs](/gaming/best-rpgs-to-play-in-2026-if-you-love-deep-stories) includes Sea of Stars, a turn-based RPG with shared-screen co-op.
 
-**Overcooked! 2** is technically cooperative, but it might be the most chaotic experience on this list. You're chefs in an increasingly absurd kitchen trying to fill orders before time runs out. When it works, you feel like a synchronized team. When it doesn't, you're screaming at each other about why nobody chopped the onions. It's genuinely hilarious.
+## Party Games
 
-**Rocket League** has a steep learning curve, but playing together in local exhibition matches is a blast from the very beginning. Cars playing soccer with a ball the size of a house, boostable at will. Simple to learn, effectively impossible to master.
+**[The Jackbox Party Pack 10](https://store.steampowered.com/app/2216830/)** (Jackbox Games). Five party games, including drawing battles and trivia, played with your phone or tablet: "no special controller required." The easiest choice when some of your guests don't play games.
 
-**Mario Kart 8 Deluxe** remains the single best party game for mixed skill levels. The item system means a skilled player can't simply dominate, and the track variety keeps things interesting after dozens of sessions.
+**[TowerFall Ascension](https://store.steampowered.com/app/251470/)** (Metacritic 87). A four-player local archery battle game inspired by classic couch multiplayer, with simple controls.
 
-## Platform-Specific Picks
+**[Move or Die](https://store.steampowered.com/app/323850/)** (Those Awesome Guys, Metacritic 80). A fast four-player party game, local or online, whose rules change every 20 seconds.
 
-**Nintendo Switch** is the best platform for couch co-op in 2026 by a significant margin. The detachable Joy-Cons mean you always have two controllers available, and Nintendo's first-party lineup is built around local multiplayer. Beyond Mario Kart and Kirby, look at:
-- *Luigi's Mansion 3* (cooperative ghost hunting)
-- *Super Mario 3D World* (chaotic platforming)
-- *Pikmin 4* (cooperative puzzle-strategy)
+**[Gang Beasts](https://store.steampowered.com/app/285900/)** (Boneloaf). A silly slapstick brawler with gelatinous characters, local or online.
 
-**PlayStation 5** has a smaller couch co-op library but some excellent options:
-- *Sackboy: A Big Adventure* (polished platformer)
-- *Trine 4* (gorgeous puzzle-platformer)
-- *Gran Turismo 7* (split-screen racing)
+## When Skill Levels Differ
 
-## Making It Work When Skill Levels Differ
+- **Let the less experienced player choose.** They are the one who needs to enjoy it.
+- **Pick co-op over versus.** In It Takes Two or Overcooked! 2, a stronger player helps rather than wins.
+- **Use the easiest setting.** It is there for a reason.
+- **Keep party games short,** and switch games before anyone gets bored.
+- **Set up first.** Connect controllers or open the Jackbox room before guests arrive.
 
-The biggest obstacle to couch co-op for couples is when one person is a veteran gamer and the other barely plays. A few tips:
+## Start With It Takes Two or Jackbox
 
-- **Choose the game together**, not just whatever the experienced player wants
-- **Play on the easiest difficulty** the first time through — you can always increase it
-- **Agree that death is okay** — some games punish failure harshly, others don't. Know which one you're playing
-- **Take breaks when frustration spikes** — a short break resets the mood faster than pushing through
+For two people, It Takes Two is the obvious first choice, and its Friend's Pass means only one of you needs to buy it. For a group with mixed experience, a Jackbox pack works with the phones everyone already has. Overcooked! 2 sits between the two, for up to four players working together.
 
-The goal is a good evening, not a gaming achievement. The best co-op games understand this and design around it. *It Takes Two* does this better than almost anything else ever made.
+**Sources**
 
-## If You Only Buy One, Make It It Takes Two
-
-Couch co-op gaming in 2026 has never been in a better place. From the inventive brilliance of *It Takes Two* to the chaos of *Overcooked* to the timeless fun of *Mario Kart*, there's something that works for every pairing.
-
-If you're new to gaming together, start with *It Takes Two*. If you want something relaxed and beautiful, try *Unravel Two*. If you want to laugh and argue in equal measure, buy *Overcooked! 2*.
-
-Some of the best conversations happen with a controller in your hand.
+- [Steam — It Takes Two](https://store.steampowered.com/app/1426210/)
+- [Steam — Split Fiction](https://store.steampowered.com/app/2001120/)
+- [Steam — A Way Out](https://store.steampowered.com/app/1222700/)
+- [Steam — Unravel Two](https://store.steampowered.com/app/1225570/)
+- [Steam — Overcooked! 2](https://store.steampowered.com/app/728880/)
+- [Steam — PlateUp!](https://store.steampowered.com/app/1599600/)
+- [Steam — Moving Out 2](https://store.steampowered.com/app/1641700/)
+- [Steam — Lovers in a Dangerous Spacetime](https://store.steampowered.com/app/252110/)
+- [Steam — Cuphead](https://store.steampowered.com/app/268910/)
+- [Steam — The Jackbox Party Pack 10](https://store.steampowered.com/app/2216830/)
+- [Steam — TowerFall Ascension](https://store.steampowered.com/app/251470/)
+- [Steam — Move or Die](https://store.steampowered.com/app/323850/)
+- [Steam — Gang Beasts](https://store.steampowered.com/app/285900/)

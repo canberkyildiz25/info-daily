@@ -1,118 +1,78 @@
 ---
-title: "How to Speed Up Your Slow Computer in 10 Minutes"
-excerpt: "Discover quick, actionable fixes to boost your slow computer's performance in just 10 minutes — no tech expertise required."
+title: "How to Speed Up a Slow Computer: The Fixes Microsoft and Apple Suggest"
+excerpt: "Restart, update, stop apps launching at startup and free up space: the steps Microsoft and Apple list first for a slow PC or Mac, where to find each one, and when the hardware itself is the problem."
 date: "2026-04-13"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-01"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/5474294/pexels-photo-5474294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["computer speed", "PC optimization", "slow computer fix", "tech tips", "performance boost"]
+tags: ["slow computer", "Windows 11", "macOS", "Task Manager", "storage"]
 ---
 
-There's nothing more frustrating than staring at a spinning wheel or an hourglass cursor when you're trying to get things done. A slow computer doesn't just waste your time — it drains your patience and kills your productivity. According to a 2023 study by Sanyo, the average worker loses approximately 46 minutes per day waiting on slow technology, which adds up to nearly two full weeks per year. The good news? You don't need to be a tech wizard or spend hours troubleshooting to get your machine running faster. With the right approach, you can dramatically improve your computer's performance in just 10 minutes. Let's dive into the most effective quick fixes you can start using right now.
+**Rewritten 1 December 2026.** An earlier version of this guide quoted a study we could not find and recommended a browser extension that [Google removed from its store in 2021 for containing malware](https://9to5google.com/2021/02/04/the-great-suspender-extension-has-been-removed-from-chrome-web-store-for-containing-malware/). The steps below now come from Microsoft's and Apple's own support pages, linked throughout.
 
-## Close Unnecessary Startup Programs
+A computer rarely slows down for a single reason. Microsoft's own advice is to [try every step on its list](https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96), because several things usually add up. Most of them take a minute or two each.
 
-One of the biggest reasons your computer feels sluggish — especially right after booting up — is that dozens of programs are launching automatically in the background. Many applications sneak themselves into your startup list during installation, and over time, they pile up and compete for your system's limited resources.
+## Restart and Update First
 
-Here's how to fix it:
+Microsoft lists Windows updates first, because they "often include fixes and performance improvements." Go to **Settings > Windows Update > Check for updates**, then look under **Advanced options > Optional updates** for driver updates as well.
 
-**On Windows:**
-1. Press **Ctrl + Shift + Esc** to open Task Manager.
-2. Click the **Startup** tab.
-3. Review the list and right-click any program you don't need at startup, then select **Disable**.
+Then restart. Microsoft's last step is to close the apps and browser tabs you aren't using and, if that doesn't help, restart from **Start > Power > Restart**. A restart also finishes installing updates that are waiting.
 
-**On Mac:**
-1. Go to **System Settings > General > Login Items**.
-2. Remove any apps you don't need launching at boot by clicking the minus (-) button.
+On a Mac, the equivalent is **System Settings > General > Software Update**.
 
-Common culprits include Spotify, Discord, Skype, OneDrive syncing tools, and various manufacturer bloatware. Disabling these won't delete them — they simply won't run until you open them yourself. This single step can shave 30 seconds to several minutes off your boot time.
+## Stop Apps Launching at Startup
 
-## Free Up Disk Space
+Apps that start with your computer "can slow boot time and increase background usage," Microsoft says.
 
-When your hard drive or SSD is nearly full, your computer struggles to perform basic operations. Your operating system needs free space for temporary files, virtual memory, and system updates. As a general rule, you should aim to keep at least **15-20% of your primary drive free** at all times.
+- **Windows:** press **Ctrl + Shift + Esc** to open Task Manager, choose **Startup apps**, right-click anything you don't need and select **Disable**. The app still works when you open it yourself.
+- **Mac:** go to **System Settings > General > Login Items & Extensions**, select the item and click the remove button, [Apple explains](https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac).
 
-Quick ways to reclaim space:
+Windows can also stop individual apps running in the background at all: **Settings > Apps > Installed apps**, the **…** menu next to an app, **Advanced options**, then set **Let this app run in the background** to **Never**. Not every app offers this option.
 
-- **Empty your Recycle Bin or Trash** — files sitting here still take up space.
-- **Delete old downloads** — your Downloads folder is probably a graveyard of forgotten installers and PDFs.
-- **Use built-in cleanup tools** — on Windows, search for **Disk Cleanup** and run it on your C: drive. On Mac, click the **Apple menu > About This Mac > Storage > Manage** to find recommendations.
-- **Uninstall apps you no longer use** — that video editor you tried once six months ago? It's taking up gigabytes for no reason.
+## Free Up Storage
 
-You'd be surprised how much space you can recover in just a few minutes of focused cleanup.
+Both companies name low disk space as a cause.
 
-## Check for Resource-Hogging Processes
+- **Windows:** **Settings > System > Storage** has **Storage Sense**, which deletes temporary files automatically, and a **Temporary files** page where you can choose what to remove. The older **Disk Cleanup** tool is still there if you search for it. Uninstalling apps you no longer use, under **Settings > Apps > Installed apps**, frees space and stops their background activity.
+- **Mac:** **System Settings > General > Storage** shows recommendations, such as storing files in iCloud or finding large files you no longer need, [according to Apple](https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac). Apple also suggests moving files to an external drive before deleting them from the Mac.
 
-Sometimes a single rogue application or background process is consuming an outsized share of your CPU or memory, dragging everything else down with it.
+## Find What Is Using the Most Resources
 
-### How to Identify the Culprit
+If one app is hogging the processor or memory, everything else slows down with it.
 
-- **Windows:** Open Task Manager (Ctrl + Shift + Esc) and click the **Processes** tab. Sort by CPU or Memory usage to see what's eating up your resources.
-- **Mac:** Open **Activity Monitor** from your Applications > Utilities folder and check the CPU and Memory tabs.
+- **Windows:** in Task Manager, the **Processes** tab lists what is running. Sort by CPU, Memory or Disk, and close apps you aren't using. The **Performance** tab shows whether memory or the disk is maxed out.
+- **Mac:** **Activity Monitor**, in Applications > Utilities, shows how much memory each app uses. Apple notes that an app may simply need more memory than your Mac has free, and suggests quitting apps you aren't using and any app that isn't compatible with your Mac.
 
-If you see a browser with 4 GB of RAM usage, it's probably time to close some of those 47 open tabs. If an unfamiliar process is consuming significant resources, do a quick web search for its name to determine whether it's safe to end or if it might be malware.
+If you don't recognise a process, look up its name before ending it. Some belong to the system.
 
-## Restart Your Computer (Seriously)
+## Scan for Malware
 
-It sounds almost too simple, but restarting your computer is one of the most effective performance fixes available. Many people put their computers to sleep or hibernate rather than fully shutting down, which means temporary files, memory leaks, and background processes accumulate over days or even weeks.
+Malware "can consume CPU and disk resources," Microsoft says. Windows has a scanner built in: **Settings > Privacy & security > Windows Security > Virus & threat protection > Quick scan**.
 
-A fresh restart:
+## Windows Settings Worth Changing
 
-- Clears your system's RAM
-- Closes all running processes and services
-- Allows pending updates to install
-- Resets temporary file caches
+- **Visual effects.** Search for **Adjust the appearance and performance of Windows** and, on the **Visual Effects** tab, choose **Adjust for best performance**. Windows looks plainer but responds faster on older hardware.
+- **Power mode.** Under **Settings > System > Power & battery**, **Best performance** lets the processor run faster when needed. Microsoft warns that on a laptop this drains the battery more quickly and may make it run warmer, so use it when plugged in.
+- **Optimise drives.** Search for **Defragment and Optimize Drives**, select the drive and click **Optimize**.
+- **Notifications.** Turning off notifications you don't need, under **Settings > System > Notifications**, gives what Microsoft calls "small performance improvements."
 
-If you can't remember the last time you restarted your machine, do it now. It takes two minutes and often produces an immediate, noticeable improvement.
+Microsoft also offers a free [PC Manager app](https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96) that gathers storage clean-up and startup controls in one place.
 
-## Update Your Operating System and Drivers
+On a Mac, if the problem seems to be the disk itself, Apple suggests running **Disk Utility** to check and repair it.
 
-Running outdated software is a common — and frequently overlooked — cause of poor performance. OS updates include performance optimizations, bug fixes, and security patches that keep everything running smoothly.
+## When the Computer Is Simply Too Old
 
-- **Windows:** Go to **Settings > Windows Update** and click **Check for updates**.
-- **Mac:** Go to **System Settings > General > Software Update**.
+Microsoft is candid about the limits: older PCs "may not see significant improvements from these steps," and in those cases replacing the computer may be the better long-term answer.
 
-Don't forget about driver updates, especially your graphics card drivers. Outdated GPU drivers can cause lag, visual glitches, and sluggish overall performance. NVIDIA, AMD, and Intel all offer free tools that automatically detect and install the latest drivers for your hardware.
+Before you do, two things are worth checking. If Task Manager shows memory constantly full, more RAM may help, though memory prices have risen sharply this year; our guide to [which PC upgrades still make sense](/technology/ram-and-ssd-prices-which-pc-upgrades-still-make-sense) covers that. And if your PC runs Windows 10, our [Windows 10 guide](/technology/windows-10-security-updates-now-run-to-october-2027) explains how long it will keep getting security updates.
 
-### A Word on Browser Updates
+## Restart, Update and Check Startup Apps First
 
-Since most of us spend the majority of our computer time in a web browser, keeping Chrome, Firefox, Edge, or Safari up to date is equally important. Browser updates frequently include significant speed and memory improvements that make everyday browsing feel snappier.
+Most of the fixes Microsoft and Apple suggest cost nothing and take minutes: install updates and restart, stop apps from launching at startup, free up storage, and look at what is using the most memory. If a computer is still slow after all of that, the hardware is likely the limit.
 
-## Adjust Your Visual Effects and Power Settings
+**Sources**
 
-Modern operating systems come with slick animations, transparency effects, and visual flourishes that look beautiful but consume processing power. If your computer is struggling, dialing these back can provide an instant performance boost.
-
-**On Windows:**
-1. Search for **"Adjust the appearance and performance of Windows"** in the Start menu.
-2. Select **"Adjust for best performance"** or manually uncheck effects you don't need, like window animations and shadow effects.
-
-**On Mac:**
-1. Go to **System Settings > Accessibility > Display**.
-2. Enable **Reduce Motion** and **Reduce Transparency**.
-
-Additionally, make sure your power settings aren't throttling performance. On laptops, switching from a "Battery Saver" or "Power Saver" plan to a **"Balanced"** or **"High Performance"** plan can make a significant difference, especially when you're plugged in.
-
-## Run a Quick Malware Scan
-
-If your computer suddenly became slow without an obvious explanation, malware could be the cause. Viruses, adware, and cryptominers can silently consume your system resources in the background while you wonder why everything is crawling.
-
-Run a quick scan using:
-
-- **Windows Defender** (built into Windows — search "Windows Security" and run a Quick Scan)
-- **Malwarebytes** (free version available for both Windows and Mac)
-
-A quick scan typically takes just 3-5 minutes and can identify threats that are actively degrading your performance. If anything is found, follow the tool's recommendations to quarantine or remove it immediately.
-
-## Manage Your Browser Extensions and Tabs
-
-Your web browser might be the single biggest resource consumer on your computer. Each open tab uses memory, and each extension runs its own background processes. If you're the type of person who keeps 30+ tabs open at all times, your browser alone could be using several gigabytes of RAM.
-
-Practical steps to lighten the load:
-
-- **Close tabs you're not actively using** — bookmark them if you need them later.
-- **Remove browser extensions you don't use** — go to your browser's extension settings and audit what's installed.
-- **Use a tab management extension** like OneTab or The Great Suspender to automatically suspend inactive tabs.
-- **Consider switching browsers** — if Chrome is too heavy for your system, Firefox or Edge may perform better with fewer resources.
-
-## Make It a Monthly Ten-Minute Habit
-
-You don't need to spend money on new hardware or hire a technician to breathe new life into a slow computer. By tackling startup programs, freeing up disk space, managing resource-hungry processes, and keeping your software updated, you can achieve a noticeably faster machine in 10 minutes or less. The key is making these small optimizations part of your regular routine — a quick monthly checkup can prevent slowdowns from creeping back in. Your computer was fast once, and with a little attention, it can feel that way again.
+- [Microsoft Support — Tips to improve PC performance in Windows](https://support.microsoft.com/en-us/windows/tips-to-improve-pc-performance-in-windows-b3b3ef5b-5953-fb6a-2528-4bbed82fba96)
+- [Apple Support — If your Mac runs slowly](https://support.apple.com/guide/mac-help/if-your-mac-runs-slowly-mchlp1731/mac)
+- [Apple Support — Change Login Items & Extensions settings on Mac](https://support.apple.com/guide/mac-help/change-login-items-extensions-settings-mtusr003/mac)
+- [9to5Google — The Great Suspender extension has been removed from the Chrome Web Store for containing malware](https://9to5google.com/2021/02/04/the-great-suspender-extension-has-been-removed-from-chrome-web-store-for-containing-malware/)

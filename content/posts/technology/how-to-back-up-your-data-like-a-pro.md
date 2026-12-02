@@ -1,116 +1,107 @@
 ---
-title: "How to Back Up Your Data Like a Pro"
-excerpt: "Hard drives fail. Phones get lost. Ransomware encrypts everything. A proper backup strategy means none of these events destroy your irreplaceable files."
+title: "How to Back Up Your Computer, Phone and Photos"
+excerpt: "Three copies, two kinds of storage, one kept somewhere else. How to set that up with the tools already built into Windows, macOS, iPhone and Android, how to keep photos without iCloud or Google Photos, and what each option costs."
 date: "2025-11-05"
-updatedAt: "2026-05-18"
+updatedAt: "2026-12-02"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/2644597/pexels-photo-2644597.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["data backup", "cloud storage", "data recovery", "technology", "cybersecurity"]
+tags: ["backup", "photos", "Time Machine", "iCloud", "external drive"]
 ---
 
-A dead hard drive, a stolen laptop, a ransomware attack, an accidental deletion — these events happen every day to millions of people. Whether it's ten years of family photos, years of work files, or an irreplaceable creative project, losing data without a backup is a uniquely modern tragedy.
+**Rewritten 2 December 2026.** This guide now also covers what our separate guide to backing up phone photos did. Earlier versions of both gave prices and product details we could not confirm. Everything below comes from the official pages of CISA, Microsoft, Apple, Google and Backblaze, linked throughout, with prices read on 2 December 2026.
 
-Data backup professionals follow a simple principle that protects against virtually every failure scenario.
+A drive fails, a laptop is stolen, ransomware locks your files, or you delete the wrong folder. With a backup, each of those is an inconvenience. Without one, it can mean losing years of photos.
 
-## The 3-2-1 Backup Rule
+## The 3-2-1 Rule
 
-This is the gold standard in data protection:
+The US Cybersecurity and Infrastructure Security Agency calls the [3-2-1 rule](https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data) "a trusted guideline":
 
-- **3** copies of your data
-- **2** different storage media types
-- **1** copy offsite (or in the cloud)
+- **3** copies of important files.
+- **2** different types of storage, such as a hard drive and the cloud.
+- **1** copy kept off-site.
 
-In practice: Your original files + a local backup (external drive) + a cloud backup. If your house burns down, you still have the cloud. If your cloud provider has an outage, you still have the local backup. If one drive fails, the others protect you.
+For a household, that usually means the files on your computer or phone, a copy on an external drive at home, and a copy in the cloud. CISA also recommends a backup that "runs automatically and regularly," because one you have to remember is the one that stops happening.
 
-## What Actually Needs to Be Backed Up
+## Decide What Matters
 
-Not everything requires equal protection. Prioritize:
+Photos and videos, personal documents and anything you created yourself are irreplaceable. Apps and the operating system can be reinstalled. If storage or money is tight, protect the irreplaceable files first.
 
-**Critical (irreplaceable):**
-- Photos and videos (especially pre-smartphone era)
-- Personal documents: tax returns, legal documents, ID scans
-- Work files and projects
-- Password manager vault
-- Creative work: writing, design files, music
+## Back Up a Windows PC
 
-**Important (recoverable but painful to lose):**
-- Bookmarks and browser data
-- Email archives
-- Application settings and preferences
+Windows has two built-in options:
 
-**Skip backup:**
-- Operating system files (reinstall from scratch is faster)
-- Applications (re-download)
-- Temporary files and caches
+- **Windows Backup** syncs your Desktop, Documents, Pictures, Videos and Music folders to OneDrive, and can also save your settings and list of apps. It needs a Microsoft account, and a free account comes with 5 GB of OneDrive storage, [Microsoft says](https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup). Search for "Windows Backup" in the Start menu.
+- **File History** copies your libraries to an external drive or network location automatically. Connect a drive, open Control Panel, go to **System and Security > Save backup copies of your files with File History**, and turn it on, [according to Microsoft](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history).
 
-## Option 1: Automatic Cloud Backup (Simplest)
+Using both gives you a local copy and a cloud copy.
 
-Cloud backup services automatically upload your files in the background and maintain version history.
+## Back Up a Mac
 
-**Best services:**
+**Time Machine** is built into macOS. Connect an external drive and go to **System Settings > General > Time Machine > Add Backup Disk**. Apple recommends a drive with [at least twice the storage](https://support.apple.com/en-us/104984) of your Mac, used only for Time Machine.
 
-**Backblaze Personal Backup** ($9/month): Back up unlimited data from one computer. Simple, reliable, automatic. Stores 1 year of version history. Excellent for whole-computer backup. Can mail you a hard drive with your data for recovery.
+After that it works on its own: hourly backups for the past 24 hours, daily backups for the past month and weekly backups for every month before that. When the drive fills up, the oldest backups are deleted. You can also turn on **Encrypt Backup** during setup, which protects the drive if it is lost or stolen.
 
-**iCloud** (Apple, $0.99–$9.99/month): Best for iPhone/Mac users. Automatically backs up iPhone photos, contacts, messages. On Mac, can back up Documents and Desktop folders.
+## Back Up a Phone
 
-**Google One** ($1.99–$9.99/month): Best for Android and Google Workspace users. Automatically backs up Android phones (photos, contacts, apps).
+**iPhone:** iCloud Backup saves your phone's data automatically. Apple gives every account [5 GB of iCloud storage free](https://support.apple.com/en-us/108047), which fills quickly with photos. iCloud+ plans in the US cost:
 
-**OneDrive** (included with Microsoft 365, ~$7/month): Excellent for Windows users, integrates deeply with Windows backup features.
+| Storage | Monthly price |
+|---|---|
+| 50 GB | $0.99 |
+| 200 GB | $2.99 |
+| 2 TB | $9.99 |
+| 6 TB | $29.99 |
+| 12 TB | $59.99 |
 
-## Option 2: External Hard Drive (Local Backup)
+Every plan can be shared with up to five other family members.
 
-An external hard drive provides a fast local backup you control entirely — no subscription fees, no internet required for recovery.
+**Android:** every Google account comes with up to 15 GB of storage, [shared between Google Photos, Drive and Gmail](https://one.google.com/about/plans). Paid Google One plans add more, and their prices vary by country.
 
-**How to automate it:**
+## Keeping Photos Without iCloud or Google Photos
 
-- **Windows**: Use the built-in File History feature (Settings → Update & Security → Backup). Connect your external drive and enable automatic hourly backups.
-- **Mac**: Time Machine — connect any external drive and Mac automatically creates hourly snapshots. Stores multiple versions so you can go back in time.
+You don't need a cloud photo service to protect your photos. The simplest route is to copy them to your computer, where the computer's own backup then covers them.
 
-**Best practice:** Leave the drive connected or plugged in on a schedule rather than only when you think about it. A backup you have to remember to do is a backup that eventually won't happen.
+**From an iPhone,** Apple [explains three ways](https://support.apple.com/en-us/120267):
 
-**Hardware recommendation:** For home use, a 2TB–4TB external drive from Western Digital or Seagate costs $60–$100 and provides years of automatic backup. SSDs are faster but more expensive — for backup purposes, a traditional HDD is fine.
+- **Mac:** connect with a cable and import them with the Photos app, or use **Image Capture** to save them straight into a folder.
+- **Windows:** install the **Apple Devices** app from the Microsoft Store, connect the iPhone, and import with Microsoft's Photos app.
+- If iCloud Photos is turned on, download the full-resolution originals to the iPhone before importing to a PC.
 
-## Option 3: Network Attached Storage (NAS) — For Advanced Users
+Apple also notes that setting the camera format to **Most Compatible** makes the iPhone save photos as JPEG files, which open more easily on Windows.
 
-A NAS is essentially a small server that lives on your home network and stores files accessible from all your devices. Brands like Synology and QNAP offer user-friendly NAS devices starting around $200 (plus drives).
+**From an Android phone,** connect it to a computer with a USB cable, tap the USB notification on the phone and choose **File transfer**, then drag the photos across, [Google explains](https://support.google.com/android/answer/9064445). If it doesn't work, Google suggests another cable, since not all USB cables can transfer files.
 
-Benefits: central storage for your household, accessible from all devices, can sync with cloud for offsite redundancy. Best for households with multiple computers or large media libraries.
+Once the photos are on the computer, File History or Time Machine copies them to your external drive. That is two of your three copies.
 
-## The Ransomware Problem
+## The Off-Site Copy
 
-Ransomware encrypts your files and demands payment. Cloud sync services like Dropbox and Google Drive are NOT protection against ransomware — the ransomware encrypts files on your computer and the sync service faithfully uploads the encrypted versions, overwriting your good copies.
+A drive kept next to your computer won't survive a fire or a burglary. The third copy needs to be elsewhere.
 
-Protection: use a backup service with version history (most cloud backup services keep 30–90 days of versions) or an air-gapped local backup (a drive not connected to the network most of the time).
+- **A cloud backup service.** [Backblaze Personal Backup](https://www.backblaze.com/cloud-backup/pricing) costs $99 a year, backs up a computer and its attached drives with no data limit, and runs continuously. We haven't tested it.
+- **Cloud storage you already have.** iCloud, OneDrive or Google Drive can serve as the off-site copy if your plan is big enough.
+- **A second drive kept somewhere else,** such as at work or with a relative, and swapped regularly.
 
-## Phone Backup (Often Overlooked)
+## Ransomware and Offline Copies
 
-Your phone contains some of your most irreplaceable data — photos, messages, contacts.
+Ransomware doesn't only lock your files. CISA's [ransomware guide](https://www.cisa.gov/stopransomware/ransomware-guide) warns that attackers try to find backups they can reach and delete or encrypt them too, and recommends keeping "offline, encrypted backups" and testing them regularly. For a household, that can be as simple as unplugging the external drive when a backup finishes, or keeping a second drive that is only connected occasionally.
 
-**iPhone:**
-- iCloud backup: Settings → [Your Name] → iCloud → iCloud Backup → Back Up Now
-- Also manually export photos periodically to a computer or external drive
+## Test That You Can Restore
 
-**Android:**
-- Google One backup: Settings → System → Backup
-- Google Photos with backup enabled (first 15GB free, then storage plans available)
+A backup only matters if you can get files back from it. CISA advises [testing restores](https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data), both of a whole system and of individual files. At home, try restoring a single photo or document from your external drive and from your cloud copy every few months.
 
-## Testing Your Backup
+## One Automatic Backup, One Copy Somewhere Else
 
-A backup you've never tested is a backup you can't trust. At minimum once per year:
-- Restore a random file from your backup to verify it works
-- Confirm your cloud backup is current (check the last backup time)
-- Verify you remember your cloud account login details
+Turn on File History or Time Machine with an external drive, and make sure your phone's photos reach that computer or a cloud service. Then add a copy that lives outside your home. Two of those three steps cost nothing beyond a drive, and all of them run on their own once set up.
 
-Most people discover their backup was broken or incomplete only when they need it — which is too late.
+**Sources**
 
-## Minimum Viable Backup Setup
-
-If you do nothing else, do this:
-1. **Enable iCloud or Google Photos** backup on your phone (protects photos)
-2. **Install Backblaze** ($9/month) on your computer and let it run (protects everything)
-
-That's the 80% solution in under 10 minutes. Build from there as your needs grow.
-
-## Sources & References
-
-- [CISA – Cybersecurity Resources](https://www.cisa.gov/topics/cybersecurity-best-practices)
+- [CISA — Back up business data](https://www.cisa.gov/audiences/small-and-medium-businesses/secure-your-business/back-up-business-data)
+- [CISA — #StopRansomware Guide](https://www.cisa.gov/stopransomware/ransomware-guide)
+- [Microsoft Support — Back up and restore with Windows Backup](https://support.microsoft.com/en-us/windows/experience/backup-recovery/back-up-and-restore-with-windows-backup)
+- [Microsoft Support — Backup and restore with File History](https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-and-restore-with-file-history)
+- [Apple Support — Back up your Mac with Time Machine](https://support.apple.com/en-us/104984)
+- [Apple Support — iCloud+ plans and pricing](https://support.apple.com/en-us/108047)
+- [Apple Support — Transfer photos from your iPhone or iPad](https://support.apple.com/en-us/120267)
+- [Google One — Plans](https://one.google.com/about/plans)
+- [Google — Transfer files between your computer and Android device](https://support.google.com/android/answer/9064445)
+- [Backblaze — Computer backup pricing](https://www.backblaze.com/cloud-backup/pricing)

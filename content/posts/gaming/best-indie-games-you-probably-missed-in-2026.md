@@ -1,52 +1,76 @@
 ---
-title: "Best Indie Games You Probably Missed in 2026"
-excerpt: "Buried under the noise of AAA releases, these indie games quietly delivered some of the best experiences of the year."
+title: "Indie Games Worth Catching Up On, Including This Year's Award Nominees"
+excerpt: "The five games up for Best Independent Game at The Game Awards 2026, three debut nominees, and five smaller games from the last two years, each with its release date and Metacritic score where it has one."
 date: "2026-07-09"
-updatedAt: "2026-07-09"
-author: Canberk Yildiz
+updatedAt: "2026-12-02"
+author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/807330/pexels-photo-807330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["indie games", "best indie games 2026", "hidden gems", "PC gaming", "underrated games"]
+tags: ["indie games", "The Game Awards", "Mewgenics", "Big Walk", "Blue Prince"]
 ---
 
-Every year, a handful of indie games get buried under the marketing weight of AAA releases despite being just as good — sometimes better. Without triple-A budgets for advertising, discovery depends almost entirely on word of mouth. Here are the indie titles from this year that deserved far more attention than they got.
+**Rewritten 2 December 2026.** An earlier version of this list gave no sources and called 2025 releases games "of 2026." Descriptions, release dates and Metacritic scores below come from each game's Steam page, read on 2 December 2026. Not every game has a Metacritic score yet. We haven't played them all.
 
-## Storytelling That Punches Above Its Budget
+Smaller games are easy to miss among big releases. The Game Awards' independent categories are a good place to start, and there are some from last year worth going back for.
 
-**Lost Records: Bloom & Rage** continued the tradition of small studios telling intimate, character-driven stories that big publishers rarely greenlight. Its slow-burn narrative about a group of friends reconnecting decades later is the kind of quiet, emotionally specific story that gets overshadowed by louder releases in the same release window.
+## Up for Best Independent Game at The Game Awards 2026
 
-**Citizen Sleeper 2: Starward Vector** expanded on its predecessor's dice-based narrative RPG formula with a bigger world and higher stakes, without losing the intimate, melancholic tone that made the original so distinctive. If you like games that make you think as much as they make you act, this belongs on your list.
+The winners are announced on 10 December. The nominees, [as listed by Game Informer](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026), are:
 
-## Mechanically Inventive Games That Deserve More Players
+**[Big Walk](https://store.steampowered.com/app/1478500/)** (House House, August 2026, Metacritic 91). An online co-op game about exploring a big world and talking with friends, from the makers of Untitled Goose Game. It is also nominated for Best Family Game and Best Multiplayer.
 
-**Blue Prince** turned a simple premise — exploring a procedurally rearranging mansion — into one of the most genuinely surprising puzzle games in years. Every run reveals the space differently, and the game trusts players to piece together its logic without hand-holding.
+**[Cairn](https://store.steampowered.com/app/1588550/)** (The Game Bakers, January 2026). A survival climbing game: you can climb anywhere, and plan your route while managing pitons and supplies on a mountain no one has climbed. From the makers of Furi and Haven.
 
-**Cairn**, a climbing simulator built around genuinely tense, physical-feeling ascent mechanics, proved that a tightly scoped idea executed well beats a sprawling one executed adequately. It's short, but every hour is deliberate.
+**[Denshattack!](https://store.steampowered.com/app/2524850/)** (Undercoders, July 2026, Metacritic 88). A fast arcade game in which you flip, trick and grind a train through a colourful Japanese dystopia.
 
-## Best Cozy and Low-Stakes Picks
+**[Mewgenics](https://store.steampowered.com/app/686060/)** (Edmund McMillen and Tyler Glaiel, February 2026, Metacritic 88). A roguelike tactics game about breeding cats and sending them on turn-based adventures, from the creator of The Binding of Isaac.
 
-Not every great game needs tension. A few 2026 indie releases leaned fully into comfort:
+**[Mina the Hollower](https://store.steampowered.com/app/1875580/)** (Yacht Club Games, May 2026, Metacritic 90). A pixel-art action adventure from the developers of Shovel Knight, in which you whip enemies and burrow underground to save a cursed island.
 
-- **Wanderstop** — a slow, reflective game about running a tea shop that deals surprisingly directly with burnout and identity
-- **Mars After Midnight** — a strange, gentle life-sim from a beloved indie creator that rewards curiosity over efficiency
-- **Tiny Bookshop** — exactly what it sounds like, and exactly as relaxing as it sounds
+## Three Debut Nominees
 
-## Best Roguelikes Beyond the Obvious Picks
+Three of this year's nominees for Best Debut Indie Game:
 
-The roguelike genre remains oversaturated, which means genuinely excellent entries get lost in the noise. **Wizard of Legend 2** refined its predecessor's fast, stylish spellcasting combat into something with real build depth. **Hades II**, despite its higher profile, is still worth mentioning for anyone who slept on it during early access — the full release is a meaningful step up.
+- **[Esoteric Ebb](https://store.steampowered.com/app/2057760/)** (Christoffer Bodegård, March 2026). A single-player RPG inspired by tabletop games: you unravel a political conspiracy with a goblin sidekick and roll dice in tense encounters.
+- **[Silver Pines](https://store.steampowered.com/app/2333000/)** (Wych Elm, October 2026, Metacritic 83). A survival horror game set in a small American town, where you fight, solve puzzles and manage scarce supplies.
+- **[Dressmaker](https://store.steampowered.com/app/4019220/)** (Cozy Lives, September 2026). A relaxed crafting game in which you choose fabric, cut out pattern pieces and sew dresses, inspired by real dressmaking.
 
-## Why These Games Get Overlooked
+The other two nominees are Orbitals and Replaced.
 
-Discovery on major storefronts increasingly favors games with existing name recognition or large marketing budgets — a self-reinforcing cycle that makes it harder for genuinely excellent smaller titles to break through, regardless of quality. Wishlisting games during their announcement, following smaller game-focused outlets, and checking end-of-year indie roundups (like this one) remain some of the most reliable ways to find games that algorithms won't surface for you.
+## Five From the Last Two Years
 
-## How to Actually Find More Games Like These
+**[Blue Prince](https://store.steampowered.com/app/1569580/)** (Dogubomb, April 2025, Metacritic 92). A puzzle and strategy game set in a mansion whose rooms change every day, as you search for the rumoured Room 46.
 
-A few practical habits help surface hidden gems before they disappear from storefront visibility entirely:
+**[Citizen Sleeper 2: Starward Vector](https://store.steampowered.com/app/2442460/)** (Jump Over The Age, January 2025, Metacritic 85). A dice-driven science fiction RPG about an escaped android with a price on its head, assembling a crew and taking on contracts.
 
-1. **Check curated indie showcases** rather than relying purely on storefront algorithms
-2. **Follow smaller outlets and critics** who specifically cover games outside the AAA space
-3. **Wishlist during festivals** like major digital showcases, where discovery algorithms briefly favor newly announced titles
-4. **Revisit "overlooked games" roundups** at the end of each year — many genuinely great titles get a second wind through these lists
+**[Hades II](https://store.steampowered.com/app/1145350/)** (Supergiant Games, September 2025, Metacritic 94). The sequel to the award-winning roguelike, in which you fight your way beyond the Underworld to take on the Titan of Time. The highest-scoring game on this list.
 
-## Worth Looking Past the Storefront Front Page
+**[Tiny Bookshop](https://store.steampowered.com/app/2133760/)** (neoludic games, August 2025). A cosy management game about running a second-hand bookshop by the sea and getting to know the locals.
 
-The best games of any given year aren't always the ones with the biggest marketing budgets. This list represents some of the most thoughtful, inventive, and genuinely well-crafted games released this year — all of which are easy to miss if you're only paying attention to what storefronts push to the front page.
+**[Wanderstop](https://store.steampowered.com/app/1299460/)** (Ivy Road, March 2025, Metacritic 80). A story-led cosy game "about change and tea," from the creator of The Stanley Parable.
+
+## How to Find More
+
+- **Follow the nominations.** Award shortlists, like The Game Awards' independent categories, put smaller games next to big ones.
+- **Use your wishlist.** Add games you are curious about and check back when they are discounted.
+- **Browse by tag or genre.** It turns up more than a store's front page.
+
+## Start With the Nominees
+
+The five Best Independent Game nominees cover very different tastes, from Mewgenics' tactics to Big Walk's co-op wandering and Cairn's climbing. If you want something from last year, Hades II and Blue Prince have the highest scores here.
+
+**Sources**
+
+- [Game Informer — Here are the nominees for The Game Awards 2026](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026)
+- [Steam — Big Walk](https://store.steampowered.com/app/1478500/)
+- [Steam — Cairn](https://store.steampowered.com/app/1588550/)
+- [Steam — Denshattack!](https://store.steampowered.com/app/2524850/)
+- [Steam — Mewgenics](https://store.steampowered.com/app/686060/)
+- [Steam — Mina the Hollower](https://store.steampowered.com/app/1875580/)
+- [Steam — Esoteric Ebb](https://store.steampowered.com/app/2057760/)
+- [Steam — Silver Pines](https://store.steampowered.com/app/2333000/)
+- [Steam — Dressmaker](https://store.steampowered.com/app/4019220/)
+- [Steam — Blue Prince](https://store.steampowered.com/app/1569580/)
+- [Steam — Citizen Sleeper 2: Starward Vector](https://store.steampowered.com/app/2442460/)
+- [Steam — Hades II](https://store.steampowered.com/app/1145350/)
+- [Steam — Tiny Bookshop](https://store.steampowered.com/app/2133760/)
+- [Steam — Wanderstop](https://store.steampowered.com/app/1299460/)

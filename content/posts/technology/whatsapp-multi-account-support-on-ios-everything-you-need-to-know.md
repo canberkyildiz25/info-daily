@@ -1,94 +1,82 @@
 ---
-title: "WhatsApp Multi-Account Support on iOS: Everything You Need to Know"
-excerpt: "Juggling two WhatsApp accounts on your iPhone is finally seamless. Here's how multi-account support works on iOS and why it changes everything."
+title: "Two WhatsApp Accounts on One iPhone: How It Works"
+excerpt: "WhatsApp now lets iPhone users stay signed in to two accounts at once, as Android users already could. Here is what you need, how to add and switch accounts, what doesn't work on the second account, and what to do if the option hasn't appeared."
 date: "2026-06-12"
+updatedAt: "2026-12-02"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/20716657/pexels-photo-20716657.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-tags: ["WhatsApp", "iOS", "multi-account", "iPhone tips", "messaging apps"]
+tags: ["WhatsApp", "iPhone", "multiple accounts", "dual SIM", "messaging apps"]
 ---
 
-For years, iPhone users who needed to manage two WhatsApp accounts — say, one personal and one for work — were forced into awkward workarounds. Carrying a second phone, using WhatsApp Business as a makeshift alternative, or relying on sketchy third-party cloning apps were the only options. Those days are officially over. WhatsApp's multi-account support on iOS now lets you run two separate accounts on a single iPhone, and it's a genuine game-changer for millions of users worldwide. Let's break down exactly how it works, how to set it up, and what to watch out for.
+**Rewritten 2 December 2026.** An earlier version of this guide gave the wrong app version, quoted a user figure and battery-drain numbers we could not find a source for, and described features WhatsApp does not mention. Everything below comes from WhatsApp's own announcement and Help Center, linked throughout.
 
-## What Is WhatsApp Multi-Account Support?
+Until this year, keeping a work and a personal WhatsApp account on one iPhone meant using the separate WhatsApp Business app for one of them, or carrying two phones. On 26 March 2026, WhatsApp [announced](https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more?lang=en) that iPhone users could now have two accounts "logged in at the same time on iOS—just like on Android."
 
-Multi-account support is a native WhatsApp feature that allows you to add and switch between two different WhatsApp accounts — each linked to its own phone number — within a single app on your iPhone. There's no need for a second app, no duplicate installations, and no jailbreaking required.
+## It Reached People Gradually
 
-This feature first rolled out to Android users before arriving on iOS, and as of mid-2026, it's available to all iPhone users running iOS 17 or later with the latest version of WhatsApp installed. According to WhatsApp's parent company Meta, over 100 million users globally were already using the multi-account feature within six months of its broader rollout — a clear sign of just how much demand existed.
+WhatsApp said the features in that announcement were "rolling out now and will be available to everyone soon." In practice it took months. In June, [9to5Mac reported](https://9to5mac.com/2026/06/11/whatsapp-rolling-out-multi-account-support-more-widely-on-ios/) that the feature was only then reaching users more widely through the App Store version, after many people had been unable to add a second account at first.
 
-## Why This Matters More Than You Think
+So if you don't see the option yet, your app may simply not have it. The troubleshooting steps are further down.
 
-You might be thinking, *"I only have one number, so this doesn't apply to me."* But the use cases are broader than most people realize:
+## What You Need
 
-- **Work-life separation:** Keep your professional contacts and group chats completely separate from your personal life without carrying two devices.
-- **Dual-SIM iPhone users:** If you use an iPhone with both a physical SIM and an eSIM (iPhone XS and later), you can now assign a WhatsApp account to each number.
-- **International users:** People who maintain a local number and a home-country number can finally use both on WhatsApp simultaneously.
-- **Small business owners:** Entrepreneurs who previously relied on WhatsApp Business as their "second account" can now use two standard WhatsApp accounts — or one standard and one Business account.
-- **Privacy-conscious users:** Some people prefer to give out a secondary number to new contacts or online services, keeping their primary number private.
+- **A second phone number.** Each account needs its [own number](https://faq.whatsapp.com/492167569769444/?cms_platform=iphone&locale=en_US) that can receive a verification code by text or call.
+- **The regular WhatsApp app.** WhatsApp's Help Center says account switching "isn't currently available on the WhatsApp Business app."
+- **Your main phone.** Secondary accounts can only be created on your primary mobile device.
 
-## How to Set Up a Second WhatsApp Account on iPhone
+The limit is two accounts.
 
-Setting everything up is straightforward. Here's a step-by-step walkthrough:
+## How to Add a Second Account
 
-1. **Update WhatsApp** to the latest version available in the App Store. You need version 24.x or newer to access multi-account support.
-2. **Open WhatsApp** and go to **Settings** (bottom-right corner).
-3. Tap on your **profile name** at the top of the Settings screen.
-4. Scroll down and select **"Add Account."**
-5. You'll be prompted to enter the **phone number** for your second account. This must be a different number from your primary one.
-6. **Verify the number** via SMS or a phone call. If the SIM for that number is in your iPhone (or it's your eSIM line), verification is nearly instant.
-7. Once verified, your second account is active. You'll see a small **account switcher icon** appear in the Settings tab, allowing you to toggle between accounts.
+These are WhatsApp's [steps for iPhone](https://faq.whatsapp.com/492167569769444/?cms_platform=iphone&locale=en_US):
 
-### A Few Things to Note During Setup
+1. Open WhatsApp and tap **Settings**.
+2. Next to your name, tap the add button, then **Add Account**.
+3. Tap **Agree and Continue** to accept the terms.
+4. Choose your country and enter the second phone number.
+5. Tap **Continue** to get your code. **Verify another way** lets you choose a text or a phone call.
+6. Enter the six-digit code.
+7. Add a name and, if you like, a profile photo and an "about" line.
 
-- You need an active phone number that can receive an SMS or call for verification. You can't use a number that's already registered to another device's WhatsApp unless you transfer it.
-- Your chat history from each account remains completely separate. There's no merging or crossover.
-- Each account maintains its own profile photo, status, privacy settings, and notification preferences.
+9to5Mac describes the option under **Settings > Account > Add account**, and says you can also link an existing account by scanning a QR code. Where the button sits may depend on your app version.
 
-## Switching Between Accounts: How It Actually Works
+## Switching and Notifications
 
-Once both accounts are set up, switching is remarkably smooth. Here's what the day-to-day experience looks like:
+To switch, go to **Settings**, tap the control next to your profile and choose the other account. Since the March update, your profile picture appears in the bottom tab bar, so you can see which account you are in.
 
-- **Tap the account switcher** in the bottom navigation bar or in Settings to toggle between your two accounts.
-- **Notifications arrive independently** for both accounts. You'll see which account a message belongs to directly in the notification, with a small label indicating the account name or number.
-- **Customizable notifications:** You can set different notification tones or even silence one account entirely — perfect for muting work chats after hours.
-- **Both accounts stay logged in simultaneously.** You don't need to log out of one to use the other.
+The account you are not using keeps receiving notifications for messages and calls, but you have to switch to it to read them. If someone calls that account, a notification lets you ignore the call or switch accounts to answer it.
 
-### Pro Tip: Customize Your Profiles
+Each account keeps its own profile photo, "about" text, notification settings and privacy settings. Setting different notification sounds is an easy way to tell them apart.
 
-To avoid confusion, take a few minutes to differentiate your two accounts visually:
+## What Doesn't Work on the Second Account
 
-- Use distinct **profile photos** (e.g., a professional headshot for work, a casual photo for personal).
-- Set different **About** statuses so contacts know which account they're reaching.
-- Assign **unique notification sounds** to each account so you can tell them apart without looking at your screen.
+WhatsApp notes that some features, including connecting a payment method, aren't available for secondary accounts on iOS for now. You can link a companion device, such as a computer, to the second account.
 
-## Common Questions and Concerns
+## If "Add Account" Isn't There
 
-### Does it drain battery faster?
+WhatsApp suggests:
 
-Running two accounts does consume slightly more battery since WhatsApp maintains two active connections. In practice, most users report a negligible difference — roughly 3-5% more daily battery usage based on community testing. If battery life is a concern, you can adjust background app refresh settings or limit notifications on one account.
+- Restarting your phone.
+- Switching between Wi-Fi and mobile data.
+- Making sure you have the latest version of WhatsApp from the App Store.
 
-### Can I use two WhatsApp Business accounts?
+If none of those works, the feature may not have reached your account yet.
 
-As of June 2026, WhatsApp supports one standard account and one Business account, or two standard accounts. Running two WhatsApp Business accounts on a single device is not yet supported.
+WhatsApp also warns against getting a second account by other means: "only use the official WhatsApp and don't download imitations or fake versions," [it says](https://blog.whatsapp.com/multiple-accounts-coming-to-whatsapp?lang=en), because messages are only secure in the official app.
 
-### Is my data secure with two accounts?
+## Removing an Account
 
-Yes. Each account is end-to-end encrypted independently. Your chats, media, and call history are siloed. One account cannot access the other's data, even on the same device. If you use biometric lock (Face ID or Touch ID) for WhatsApp, it applies to the entire app, covering both accounts.
+Go to **Settings > Account > Remove account**. WhatsApp offers to back up the chat history first, and anything you haven't backed up is lost. Removing an account only takes it off that phone. Your groups and channels aren't deleted, and companion devices linked to it are signed out after 14 days.
 
-### What happens if I remove the second account?
+Deleting an account is different: it erases the account, its message history and its groups everywhere.
 
-You can remove your second account at any time through **Settings > Account > Remove Account.** This won't affect your primary account. Your chat history for the removed account will be deleted from the device, so make sure to back it up first if needed.
+## Update, Then Look for Add Account
 
-## Limitations to Keep in Mind
+Two WhatsApp accounts on one iPhone now work the way they have on Android. You need a second number and the regular WhatsApp app, and the second account can't yet connect a payment method. If the option is missing, update the app first, then check again later.
 
-While multi-account support is a massive improvement, it's not without boundaries:
+**Sources**
 
-- **Maximum of two accounts.** You cannot add a third account, at least not yet.
-- **Storage usage increases.** Media from both accounts is stored on your device, so keep an eye on your iPhone's storage if you're in media-heavy group chats.
-- **Widgets and Siri integration** currently default to your primary account. Switching the default requires going into WhatsApp settings.
-- **iPad support** for multi-account is still limited. WhatsApp's linked devices feature works, but true multi-account on iPad remains in beta as of mid-2026.
-
-## Worth Five Minutes to Set Up
-
-WhatsApp multi-account support on iOS is one of those features that feels overdue — but now that it's here, it's hard to imagine going back. Whether you're a freelancer separating client communication from personal chats, a dual-SIM user who's been waiting for this exact functionality, or simply someone who values a cleaner digital life, this feature delivers.
-
-The setup takes less than five minutes, switching is seamless, and the privacy boundaries between accounts are solid. If you haven't activated it yet, open WhatsApp on your iPhone right now and give it a try. Your second phone's days are numbered.
+- [WhatsApp Blog — New feature roundup: free up space, multiple accounts, cross-platform transfer and more (26 March 2026)](https://blog.whatsapp.com/new-feature-roundup-free-up-space-multiple-accounts-cross-platform-transfer-and-more?lang=en)
+- [WhatsApp Help Center — How to switch accounts on WhatsApp (iPhone)](https://faq.whatsapp.com/492167569769444/?cms_platform=iphone&locale=en_US)
+- [WhatsApp Blog — Multiple accounts coming to WhatsApp](https://blog.whatsapp.com/multiple-accounts-coming-to-whatsapp?lang=en)
+- [9to5Mac — WhatsApp rolling out multi-account support more widely on iOS](https://9to5mac.com/2026/06/11/whatsapp-rolling-out-multi-account-support-more-widely-on-ios/)

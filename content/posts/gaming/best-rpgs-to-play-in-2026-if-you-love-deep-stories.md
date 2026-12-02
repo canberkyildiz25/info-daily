@@ -1,45 +1,66 @@
 ---
-title: "Best RPGs to Play If You Love Deep Stories"
-excerpt: "For players who care more about character and choice than combat stats, these RPGs deliver the richest, most memorable stories this year."
+title: "Story-First RPGs Worth Playing, Plus This Year's Award Nominees"
+excerpt: "Seven role-playing games known for their writing, each with its Metacritic score and release date, and the five games up for Best RPG at The Game Awards on 10 December."
 date: "2026-07-11"
-updatedAt: "2026-07-11"
-author: Canberk Yildiz
+updatedAt: "2026-12-02"
+author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/23224881/pexels-photo-23224881.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["best RPGs 2026", "story driven games", "narrative RPGs", "role playing games", "gaming recommendations"]
+tags: ["RPGs", "story games", "The Game Awards", "Baldur's Gate 3", "Clair Obscur"]
 ---
 
-Not every RPG fan is chasing loot tables and build optimization. For a huge portion of players, the appeal has always been the story — characters worth caring about, choices that actually matter, and worlds that feel lived-in rather than just populated with quest markers. Here are the RPGs from this year that deliver on that promise.
+**Rewritten 2 December 2026.** An earlier version of this list called 2025 games "this year's" releases and gave no sources. Release dates and Metacritic scores below come from each game's Steam page, read on 2 December 2026. We haven't played every game here, so we say why each is worth a look and point you to where to check.
 
-## The Standouts for Character Writing
+Some RPGs are about loot and builds. These are the ones people recommend for their characters, choices and worlds.
 
-**Baldur's Gate 3** continues to set the standard years after release, and its influence is visible across the genre — companions with genuine arcs, choices with consequences that ripple forward for hours, and dialogue that treats player agency as central rather than decorative. If you somehow still haven't played it, there's never been a better time; years of patches and community discovery have only deepened appreciation for how much reactivity is actually built into the game.
+## Seven With a Track Record
 
-**Clair Obscur: Expedition 33** proved that a smaller studio could deliver a story with the emotional weight of the genre's biggest names. Its turn-based combat is excellent, but it's the central mystery and character relationships that stayed with players long after credits rolled — a rare game where the ending genuinely recontextualizes everything before it.
+**[Baldur's Gate 3](https://store.steampowered.com/app/1086940/)** (Larian Studios, August 2023, Metacritic 96). A party-based Dungeons & Dragons RPG in which, as its Steam page puts it, your choices shape "a tale of fellowship and betrayal." It can also be played in co-op online.
 
-## Best for Player Choice and Consequence
+**[Disco Elysium – The Final Cut](https://store.steampowered.com/app/632470/)** (ZA/UM, October 2019, Metacritic 97). The highest-scoring game on this list. You play a detective with an unusual skill system and a city block to explore, and you can solve murders or take bribes. Most of it is conversation rather than combat.
 
-**Disco Elysium** remains essential for anyone who hasn't played it, and its ongoing influence is visible in newer titles built around dialogue-as-gameplay rather than combat-as-gameplay. If you want an RPG with almost no traditional combat and entirely dialogue-and-investigation-driven progression, nothing else fully replicates what it does.
+**[Clair Obscur: Expedition 33](https://store.steampowered.com/app/1903340/)** (Sandfall Interactive, April 2025, Metacritic 91). A turn-based RPG with real-time elements, set in a world inspired by Belle Époque France. It won Game of the Year, Best RPG and Best Narrative at The Game Awards 2025, [among nine awards](https://www.videogameschronicle.com/news/the-game-awards-2025-complete-list-of-winners-as-clair-obscur-wins-game-of-the-year-and-sets-a-new-record-for-awards).
 
-**Avowed** brought Obsidian's signature reactive writing to a more traditional action-RPG framework, with companion relationships and world-state changes that reward paying attention to dialogue rather than skipping through it.
+**[Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)** (Warhorse Studios, February 2025, Metacritic 89). A story-driven open-world RPG set in 15th-century Europe, seen through the eyes of a young man called Henry.
 
-## Best World-Building Over a Long Playthrough
+**[Elden Ring](https://store.steampowered.com/app/1245620/)** (FromSoftware, February 2022, Metacritic 94). Mostly a combat game, but its world tells its story indirectly, for players who like to piece things together themselves.
 
-Some RPGs earn their length through sheer density of lore and place rather than plot twists. **Elden Ring**, despite being combat-focused on the surface, rewards players who piece together its scattered, indirect storytelling — the game trusts you to build your own understanding rather than explaining itself, which is precisely why its world feels so mysterious years after release.
+**[Chained Echoes](https://store.steampowered.com/app/1229240/)** (Matthias Linda, December 2022, Metacritic 91). A 16-bit-style RPG about ending a war between three kingdoms, in a world where dragons are as common as piloted mechs.
 
-**Kingdom Come: Deliverance 2** doubled down on grounded, historically-researched world-building, telling a personal story within a meticulously realized setting that rewards players who slow down and engage with its systems rather than rushing the main quest.
+**[Sea of Stars](https://store.steampowered.com/app/1244090/)** (Sabotage Studio, August 2023, Metacritic 87). A turn-based RPG "inspired by the classics," with timed button presses in combat. Its Steam page lists shared-screen co-op, so you can play it with someone else on one screen.
 
-## Best Shorter RPGs for a Focused Story
+## Up for Best RPG at The Game Awards 2026
 
-Not every great narrative RPG needs 80 hours. A few titles deliver a complete, satisfying arc in a fraction of the time:
+The Game Awards take place on 10 December. The five nominees for Best Role-Playing Game, [as listed by Game Informer](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026), are:
 
-- **Chained Echoes** — a tightly scoped JRPG homage with a genuinely surprising political plot
-- **Sea of Stars** — a shorter, warmer story with combat systems that respect your time
-- **Weird West** — an anthology-style RPG that tells several shorter, interconnected stories rather than one sprawling epic
+- **Final Fantasy Resonance**
+- **Fire Emblem: Fortune's Weave**
+- **Monster Hunter Stories 3: Twisted Reflection**
+- **[The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/)** (Rebel Wolves, September 2026). An open-world dark fantasy RPG set in 14th-century Europe, where the main character is human by day and a vampire by night. It is also nominated for Best Narrative.
+- **[Trails in the Sky 2nd Chapter](https://store.steampowered.com/app/4225980/)** (Nihon Falcom, September 2026). The second part of the Trails in the Sky story, following Estelle Bright's search for Joshua.
 
-## What Makes a "Story-First" RPG Actually Work
+For a smaller story RPG from this year, **[Esoteric Ebb](https://store.steampowered.com/app/2057760/)** (March 2026), a single-player RPG inspired by tabletop games with dice rolls in tense encounters, is nominated for Best Debut Indie Game.
 
-The best narrative RPGs share a few traits beyond just having good writing: choices that feel genuinely open rather than illusion-of-choice, companions whose opinions and arcs evolve based on player behavior, and pacing that trusts silence and slower moments rather than constant plot escalation. Combat mechanics matter less in these games than whether the world and characters feel like they'd keep existing whether or not the player was there.
+We'll update this list once the winners are announced.
 
-## Start With Clair Obscur or Baldur's Gate 3
+## What These Games Have in Common
 
-If character and consequence matter more to you than build theorycrafting, this year's RPG lineup has real depth to offer. Start with Clair Obscur: Expedition 33 if you want the newest standout, or Baldur's Gate 3 if you want the genre's current gold standard for reactive storytelling — either is a strong entry point into what narrative RPGs can do in 2026.
+The RPGs people keep recommending for their stories tend to let choices change what happens later, give companions opinions of their own, and leave quiet moments alone. Combat matters less than whether the world feels like it would carry on without you.
+
+## Start With Baldur's Gate 3 or Disco Elysium
+
+If you want choices that matter, Baldur's Gate 3 is the obvious starting point. If you would rather read and talk than fight, Disco Elysium has the highest score of any game here. For something from the last two years, Clair Obscur: Expedition 33 is the one that won Game of the Year.
+
+**Sources**
+
+- [Steam — Baldur's Gate 3](https://store.steampowered.com/app/1086940/)
+- [Steam — Disco Elysium – The Final Cut](https://store.steampowered.com/app/632470/)
+- [Steam — Clair Obscur: Expedition 33](https://store.steampowered.com/app/1903340/)
+- [Steam — Kingdom Come: Deliverance II](https://store.steampowered.com/app/1771300/)
+- [Steam — Elden Ring](https://store.steampowered.com/app/1245620/)
+- [Steam — Chained Echoes](https://store.steampowered.com/app/1229240/)
+- [Steam — Sea of Stars](https://store.steampowered.com/app/1244090/)
+- [Steam — The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/)
+- [Steam — Trails in the Sky 2nd Chapter](https://store.steampowered.com/app/4225980/)
+- [Steam — Esoteric Ebb](https://store.steampowered.com/app/2057760/)
+- [Video Games Chronicle — The Game Awards 2025: complete list of winners](https://www.videogameschronicle.com/news/the-game-awards-2025-complete-list-of-winners-as-clair-obscur-wins-game-of-the-year-and-sets-a-new-record-for-awards)
+- [Game Informer — Here are the nominees for The Game Awards 2026](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026)

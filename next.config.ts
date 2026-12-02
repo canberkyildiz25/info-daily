@@ -55,6 +55,11 @@ const nextConfig: NextConfig = {
       { source: '/gaming/how-to-build-a-home-gaming-setup-on-a-tight-budget-in-2026', destination: '/gaming/how-to-build-a-budget-gaming-pc-for-under-700-in-2026', permanent: true },
       { source: '/gaming/how-to-get-better-at-competitive-gaming-without-spending-money-on-gear', destination: '/category/gaming', permanent: true },
       { source: '/gaming/how-to-start-streaming-games-on-twitch-with-under-200-in-equipment-in-2026', destination: '/category/gaming', permanent: true },
+      // Aralık 2026: kaynaklı yeniden yazımda birleştirilen yazılar
+      { source: '/technology/how-to-use-chatgpt-for-work', destination: '/technology/the-ai-tools-actually-worth-paying-for-in-2026', permanent: true },
+      { source: '/technology/how-to-use-ai-to-write-better-emails', destination: '/technology/the-ai-tools-actually-worth-paying-for-in-2026', permanent: true },
+      { source: '/technology/how-to-back-up-your-phone-photos-without-icloud-or-google-photos', destination: '/technology/how-to-back-up-your-data-like-a-pro', permanent: true },
+      { source: '/gaming/best-party-games-for-game-night-with-friends-in-2026', destination: '/gaming/best-couch-co-op-games-to-play-with-your-partner-in-2026', permanent: true },
     ];
   },
   images: {
