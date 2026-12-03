@@ -1,63 +1,62 @@
 ---
-title: "Best Single Player Games to Play When You Want to Disconnect"
-excerpt: "Sometimes you just want to disappear into a world that has nothing to do with real life. These single-player games deliver that escape better than anything else."
+title: "Single-Player Games to Disappear Into"
+excerpt: "Quiet story games, big worlds, hard-but-fair adventures and one strategy game that eats evenings. Ten single-player games with their Metacritic scores, checked on each Steam page."
 date: "2026-07-02"
-updatedAt: "2026-07-02"
-author: Canberk Yildiz
-coverImage: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&q=80"
-tags: ["single player games 2026", "best solo games", "immersive games", "story games", "gaming escape"]
+updatedAt: "2026-12-02"
+author: "InfoDaily Editorial Team"
+coverImage: "https://images.pexels.com/photos/7870604/pexels-photo-7870604.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+tags: ["single-player games", "story games", "Hollow Knight: Silksong", "Red Dead Redemption 2", "Outer Wilds"]
 ---
 
-There's a specific kind of gaming session that no multiplayer experience can replicate: the one where you shut down notifications, put on headphones, and spend three hours completely absorbed in a world that is not this one. Single-player games at their best are more like extended immersive fiction than entertainment — they require your attention, reward your curiosity, and occasionally make you feel things that are difficult to explain to someone who wasn't there.
+**Rewritten 2 December 2026.** An earlier version of this list gave no sources. Descriptions, release dates and Metacritic scores now come from each game's Steam page, read on 2 December 2026, and every game here can be played alone. We haven't played them all. For story RPGs such as Disco Elysium, see our separate [RPG list](/gaming/best-rpgs-to-play-in-2026-if-you-love-deep-stories).
 
-These are the best of them in 2026.
+Sometimes the point of a game is that nobody else is in it. These are sorted by the kind of escape they offer.
 
-## Games That Feel Like Reading a Great Novel
+## Quiet Stories
 
-**Red Dead Redemption 2** is the most ambitious narrative game ever made. Set in a meticulously recreated 1890s American West, it follows outlaw Arthur Morgan as the era of frontier gangs draws to a close. The pacing is deliberately slow — more Cormac McCarthy than action movie — and the world rewards exploration in ways that feel genuinely meaningful rather than checklist-driven. It is five years old and still holds up as a technical and artistic achievement.
+**[What Remains of Edith Finch](https://store.steampowered.com/app/501300/)** (Giant Sparrow, 2017, Metacritic 89). A collection of strange stories about a family in Washington state. As Edith, you explore the family house and try to work out why she is the last one left alive.
 
-**The Last of Us Part I and Part II** are survival games in a post-apocalyptic world that care more about character and consequence than shooting mechanics. Part II in particular divided audiences on release because it made morally complicated choices that most games avoid. Played back to back, they constitute one of the most emotionally demanding gaming experiences available.
+**[Cocoon](https://store.steampowered.com/app/1497440/)** (Geometric Interactive, 2023, Metacritic 88). A puzzle adventure about leaping between worlds within worlds, from the lead gameplay designer of Limbo and Inside.
 
-**Disco Elysium** (PC/consoles) remains unmatched in RPG writing. You are an amnesiac detective rebuilding your identity while investigating a murder in a decaying political city. The skill system — which pits different aspects of your personality against each other in internal monologue — is unlike anything else in the medium. There is essentially no action; the game is entirely about choices, conversations, and consequences.
+**[Unpacking](https://store.steampowered.com/app/1135690/)** (Witch Beam, 2021, Metacritic 83). A calm puzzle game about taking possessions out of boxes and fitting them into a new home, and piecing together the life of the person they belong to.
 
-## Games for Exploring Without a Destination
+**[Outer Wilds](https://store.steampowered.com/app/753640/)** (Mobius Digital, Metacritic 85). An open-world mystery about a solar system caught in a time loop. Its Steam page notes it was named Game of the Year 2019 by Giant Bomb, Polygon, Eurogamer and The Guardian.
 
-**The Legend of Zelda: Breath of the Wild** and its sequel **Tears of the Kingdom** represent the pinnacle of open-world design because they trust the player completely. There are no waypoints forcing you toward objectives. The world is filled with discoveries that exist to be found, not collected. You can climb any surface, approach problems from any direction, and spend a hundred hours before touching the main story. Tears of the Kingdom adds vertical exploration through sky islands and underground depths that double the world's size.
+## Big Worlds
 
-**Death Stranding** is divisive by design. Hideo Kojima's post-apocalyptic delivery game is peaceful and contemplative rather than action-focused, requiring you to traverse a beautifully desolate American landscape while building infrastructure. It sounds tedious in description. For the players it connects with, it's meditative in a way no other game achieves.
+**[Red Dead Redemption 2](https://store.steampowered.com/app/1174180/)** (Rockstar Games, Metacritic 93). The highest-scoring game on this list: an outlaw gang on the run, robbing and fighting its way across America's heartland. It also has an online mode, but the story is single-player.
 
-**Shadow of the Colossus** (PS5 version) is an older game that nothing has successfully imitated. You travel a vast, empty landscape to locate and defeat sixteen colossi — each one a puzzle, a boss fight, and an emotionally weighted encounter. The game is about something, and what it's about becomes clear only near the end.
+**[Death Stranding Director's Cut](https://store.steampowered.com/app/1850570/)** (Kojima Productions, Metacritic 85). Hideo Kojima's game about reconnecting the last survivors of a shattered America, as a courier called Sam Bridges.
 
-## Games That Absorb You in Systems
+**[The Last of Us Part I](https://store.steampowered.com/app/1888930/)** (Naughty Dog). The game behind the television series, following Joel and Ellie across a post-apocalyptic America. Steam doesn't show a Metacritic score for the PC version.
 
-**Civilization VI** is the game that coined "one more turn" as a concept. A turn-based strategy game covering all of human history from 4000 BC to the future, it creates a "just five more minutes" compulsion that results in sessions of four or more hours without noticing the time pass.
+## Hard but Fair
 
-**Hollow Knight** is a hand-drawn 2D action game in the tradition of Metroid and Castlevania — exploring a vast underground kingdom of insects, uncovering lore, and fighting bosses with increasing difficulty. The art style is distinctive, the atmosphere is melancholic, and the world is large enough that discoveries keep coming for thirty to forty hours.
+**[Hollow Knight](https://store.steampowered.com/app/367520/)** (Team Cherry, 2017, Metacritic 87). A hand-drawn 2D action adventure through a vast, ruined kingdom of insects, full of caverns to explore and creatures to fight.
 
-**Hades II** expands on the original's roguelike formula with a new protagonist and mythology, an expanded world, and a narrative structure that makes dying feel narratively meaningful rather than punishing. Running it repeatedly — each death revealing new dialogue, new story beats, new combinations of abilities — is the definition of "one more run."
+**[Hollow Knight: Silksong](https://store.steampowered.com/app/1030300/)** (Team Cherry, September 2025, Metacritic 90). The sequel, set in a haunted kingdom "ruled by silk and song."
 
-## For When You Have Limited Time
+## One More Turn
 
-Single-player games don't always require a weekend commitment. These are excellent for players who can only dedicate two or three hours at a time.
+**[Sid Meier's Civilization VI](https://store.steampowered.com/app/289070/)** (Firaxis Games, Metacritic 88). Expand an empire, develop its culture and take on history's great leaders. Not a story game, but the kind where an evening disappears one turn at a time.
 
-**Cocoon** is a puzzle game where you carry worlds within worlds. It sounds abstract, and it is — the visual design is alien and beautiful, and the puzzle logic is satisfying in a way that feels like pure discovery. You can finish it in four to five hours, and they're four to five memorable hours.
+## What Makes a Good Solo Game
 
-**What Remains of Edith Finch** is a narrative experience lasting about two hours that has produced some of gaming's most memorable moments. You explore a family home, discovering the stories of relatives who died in unusual ways. Some sequences are genuinely affecting. It is the best short game available.
+The single-player games people return to tend to let you set the pace and give you a world worth exploring without needing anyone else online. They also don't punish you for putting them down for a week.
 
-**Unpacking** puts you in charge of unpacking boxes in different homes across a person's life. The gameplay is exactly what it sounds like — placing objects in rooms — but the narrative that emerges from what a person owns and how they arrange it is unexpectedly moving.
+## Pick by the Escape You Want
 
-## What Makes a Good Solo Game Different from Multiplayer
+For a quiet story, What Remains of Edith Finch or Outer Wilds. For a world to live in, Red Dead Redemption 2, the highest-rated game here. For a challenge, Hollow Knight: Silksong. For evenings that vanish, Civilization VI.
 
-The best single-player games share a quality that multiplayer experiences rarely achieve: they are designed to be experienced at your own pace, with no external pressure. There's no team waiting, no ranked match to lose, no social obligation.
+**Sources**
 
-This changes the relationship between player and game fundamentally. You can explore without purpose. You can put it down mid-section and return a week later. You can play it quietly, without voice chat, letting the game's atmosphere fill the room.
-
-In a media environment of constant connectivity and social comparison, that permission to simply be alone in a world — without anyone watching or judging — has become increasingly rare and increasingly valuable.
-
-## Let the Time You Have Decide Where to Start
-
-The single-player games on this list offer something streaming, social media, and multiplayer can't: genuine absorption in a world that demands nothing of you except your attention.
-
-Start with *What Remains of Edith Finch* if you have two hours. Start with *Hollow Knight* if you want to disappear for a month. Start with *Red Dead Redemption 2* if you're ready for the best narrative the medium has produced.
-
-Close the apps. Put on headphones. Disconnect.
+- [Steam — What Remains of Edith Finch](https://store.steampowered.com/app/501300/)
+- [Steam — Cocoon](https://store.steampowered.com/app/1497440/)
+- [Steam — Unpacking](https://store.steampowered.com/app/1135690/)
+- [Steam — Outer Wilds](https://store.steampowered.com/app/753640/)
+- [Steam — Red Dead Redemption 2](https://store.steampowered.com/app/1174180/)
+- [Steam — Death Stranding Director's Cut](https://store.steampowered.com/app/1850570/)
+- [Steam — The Last of Us Part I](https://store.steampowered.com/app/1888930/)
+- [Steam — Hollow Knight](https://store.steampowered.com/app/367520/)
+- [Steam — Hollow Knight: Silksong](https://store.steampowered.com/app/1030300/)
+- [Steam — Sid Meier's Civilization VI](https://store.steampowered.com/app/289070/)
