@@ -4,11 +4,9 @@
  * yazısıyla birlikte, 24 veya 40 pikselik bir daireye sıkıştırılıyordu.
  * Sonuç okunmuyordu; küçük boyutta gri bir lekeye dönüyordu.
  *
- * Yerine monogram geldi. Gerekçesi sadece görsel değil: site bir editör
- * masası adına yayın yapıyor, kişi adına değil. Yuvarlak bir portre yuvası
- * orada bir insan varmış gibi okunur; harf rozeti ise ne olduğunu olduğu
- * gibi söyler. Author tipinde zaten kullanılmayan bir `avatarColor` alanı
- * duruyordu — artık işe yarıyor.
+ * Yerine monogram geldi. Yazılar bir editör masasının imzasıyla çıkıyor;
+ * editör gerçek bir kişi ama fotoğrafı yok, o da baş harfleriyle görünür.
+ * Rengi `avatarColor`'dan gelir: masa accent-700, editör accent-900; ikisi de sabit renk, koyu temada beyaz harf okunur kalsın diye.
  */
 import { getAuthorByName } from '@/lib/authors';
 

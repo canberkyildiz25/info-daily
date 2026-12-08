@@ -27,6 +27,11 @@ const ORGANIZATION_SCHEMA = {
   },
   description: 'InfoDaily is an independent digital publication covering technology, gaming, science, streaming and consumer news, with every claim linked to its source.',
   foundingDate: '2025',
+  founder: {
+    '@type': 'Person',
+    name: 'Canberk Yıldız',
+    url: 'https://www.infodaily.net/author/canberk-yildiz',
+  },
   contactPoint: {
     '@type': 'ContactPoint',
     contactType: 'editorial',
@@ -121,7 +126,7 @@ export default function AboutPage() {
 
           <h2>Who writes it</h2>
           <p>
-            Guides are published under the <strong>InfoDaily Editorial Team</strong> byline. We do not invent personal profiles or credentials to look more authoritative. <Link href="/authors">More about the editorial desk</Link>.
+            Articles are published under the <strong>InfoDaily Editorial Team</strong> byline and edited by <Link href="/author/canberk-yildiz">Canberk Yıldız</Link>, a full-stack web developer who built InfoDaily and runs it. He decides which articles are published, and when one is corrected, rewritten or retired. We do not invent personal profiles or credentials to look more authoritative. <Link href="/authors">More about who writes InfoDaily</Link>.
           </p>
 
           <h2>Corrections</h2>

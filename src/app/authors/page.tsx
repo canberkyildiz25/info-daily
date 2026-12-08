@@ -1,5 +1,5 @@
 import { AUTHORS } from '@/lib/authors';
-import { getPostsByAuthor } from '@/lib/posts';
+import { getAllPosts, getPostsForAuthor } from '@/lib/posts';
 import Link from 'next/link';
 import PageHead from '@/components/PageHead';
 import AuthorBadge from '@/components/AuthorBadge';
@@ -24,12 +24,14 @@ export const metadata: Metadata = {
 };
 
 export default function AuthorsPage() {
+  /* Masa önce, editör sonra. Editör her yazının editörü olduğu için
+     toplam, satırların toplamı değil arşivin kendisi. */
   const authorsWithCounts = AUTHORS.map(author => ({
     ...author,
-    articleCount: getPostsByAuthor(author.name).length,
-  })).sort((a, b) => b.articleCount - a.articleCount);
+    articleCount: getPostsForAuthor(author).length,
+  }));
 
-  const total = authorsWithCounts.reduce((sum, a) => sum + a.articleCount, 0);
+  const total = getAllPosts().length;
 
   /* Buradaki üç kutulu sayaç şeridinden biri elle yazılmış "11 Topics
      covered" idi; site iki bölüme indiğinden beri yanlıştı. Sayılar artık
@@ -39,10 +41,10 @@ export default function AuthorsPage() {
       <PageHead
         label="Editorial"
         title="Who writes InfoDaily"
-        intro="We publish practical guides and timely explainers under one accountable editorial byline. Here is who that is, what we cover, and what to expect from every article."
+        intro="We publish practical guides and timely explainers under one editorial byline, and every article is edited by a named person. Here is who they are, what we cover, and what to expect from every article."
       >
         <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">
-          {total} articles · {CATEGORIES.length} sections · {AUTHORS.length === 1 ? 'one editorial desk' : `${AUTHORS.length} bylines`}
+          {total} articles · {CATEGORIES.length} sections · one editorial desk · one editor
         </p>
       </PageHead>
 
@@ -61,7 +63,7 @@ export default function AuthorsPage() {
                   <p className="mt-4 max-w-[60ch] text-[var(--text-muted)] leading-relaxed">{author.bio}</p>
                 </div>
                 <span className="type-label text-[var(--text-muted)] tabular-nums sm:pt-2">
-                  {author.articleCount} article{author.articleCount !== 1 ? 's' : ''}
+                  {author.articleCount} article{author.articleCount !== 1 ? 's' : ''}{author.kind === 'person' ? ' edited' : ''}
                 </span>
               </Link>
             </li>

@@ -1,5 +1,5 @@
 import { AUTHORS, getAuthorBySlug } from '@/lib/authors';
-import { getPostsByAuthor } from '@/lib/posts';
+import { getPostsForAuthor } from '@/lib/posts';
 import ArticleCard from '@/components/ArticleCard';
 import { permanentRedirect } from 'next/navigation';
 import PageHead from '@/components/PageHead';
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const author = getAuthorBySlug(slug);
   if (!author) return { robots: { index: false, follow: true } };
-  const title = `${author.name} – ${author.title} | InfoDaily`;
+  const title = `${author.name} – ${author.title}`;
   return {
     title,
     description: author.bio,
@@ -36,22 +36,33 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
   const author = getAuthorBySlug(slug);
   if (!author) permanentRedirect('/authors');
 
-  const allPosts = getPostsByAuthor(author.name);
+  const allPosts = getPostsForAuthor(author);
+  const isPerson = author.kind === 'person';
   /* Her yazı için Pexels'ten yeni görsel istenip yazının kendi kapağının
      önüne geçiriliyordu — 24 API çağrısı ve anasayfadakinden farklı
      fotoğraflar. Kapaklar artık içerikte, olduğu gibi kullanılıyor. */
   const posts = allPosts.slice(0, 24);
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: author.name,
-    jobTitle: author.title,
-    description: author.longBio || author.bio,
-    url: `${SITE_URL}/author/${slug}`,
-    logo: `${SITE_URL}/logo.svg`,
-    knowsAbout: author.expertise,
-  };
+  /* Masa Organization, editör Person. Person'a logo konmaz. */
+  const jsonLd = isPerson
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        name: author.name,
+        jobTitle: author.title,
+        description: author.longBio || author.bio,
+        url: `${SITE_URL}/author/${slug}`,
+        knowsAbout: author.expertise,
+      }
+    : {
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        name: author.name,
+        description: author.longBio || author.bio,
+        url: `${SITE_URL}/author/${slug}`,
+        logo: `${SITE_URL}/logo.svg`,
+        knowsAbout: author.expertise,
+      };
 
   return (
     <div>
@@ -67,7 +78,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
           </p>
           {author.expertise && author.expertise.length > 0 && (
             <div>
-              <p className="type-label text-[var(--text-muted)] mb-3">Covers</p>
+              <p className="type-label text-[var(--text-muted)] mb-3">{isPerson ? 'Role' : 'Covers'}</p>
               <ul className="space-y-1.5">
                 {author.expertise.map(tag => (
                   <li key={tag} className="text-[0.9375rem] text-[var(--text-base)]">{tag}</li>
@@ -79,7 +90,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       </PageHead>
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10">
-        <SectionHead id="guides" title="Articles" meta={`${allPosts.length} in the archive`} />
+        <SectionHead id="guides" title={isPerson ? 'Articles he edited' : 'Articles'} meta={`${allPosts.length} in the archive`} />
         {posts.length === 0 ? (
           <p className="text-[var(--text-muted)] py-20">No articles yet.</p>
         ) : (

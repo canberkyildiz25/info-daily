@@ -15,7 +15,7 @@ import ArticleEngagement from '@/components/ArticleEngagement';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { authorNameToSlug } from '@/lib/authors';
+import { authorNameToSlug, EDITOR } from '@/lib/authors';
 import { extractFaqFromHtml, buildFaqJsonLd } from '@/lib/faq';
 import { injectInternalLinks } from '@/lib/injectInternalLinks';
 
@@ -139,12 +139,25 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
           <div className="flex items-center gap-3 min-w-0">
             <AuthorBadge name={post.author} size={36} />
             <div className="min-w-0">
-              <Link
-                href={`/author/${authorNameToSlug(post.author)}`}
-                className="text-[0.9375rem] font-semibold text-[var(--text-base)] hover:text-[var(--accent)] transition-colors"
-              >
-                {post.author}
-              </Link>
+              <p className="text-[0.9375rem] text-[var(--text-muted)]">
+                <Link
+                  href={`/author/${authorNameToSlug(post.author)}`}
+                  className="font-semibold text-[var(--text-base)] hover:text-[var(--accent)] transition-colors"
+                >
+                  {post.author}
+                </Link>
+                {/* Dar ekranda "Edited by" ikinci satıra bütün olarak iner. */}
+                <span className="block sm:inline">
+                  <span className="hidden sm:inline" aria-hidden>{' · '}</span>
+                  {'Edited by '}
+                  <Link
+                    href={`/author/${EDITOR.slug}`}
+                    className="font-semibold text-[var(--text-base)] hover:text-[var(--accent)] transition-colors"
+                  >
+                    {EDITOR.name}
+                  </Link>
+                </span>
+              </p>
               <p className="type-label text-[var(--text-muted)]">
                 <time dateTime={post.date}>{published}</time>
                 {updated && <> · Updated <time dateTime={post.updatedAt}>{updated}</time></>}
@@ -237,6 +250,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                   '@type': 'Organization',
                   name: post.author,
                   url: 'https://www.infodaily.net/authors',
+                },
+                /* Editör gerçek bir kişi, o yüzden Person; imzadaki
+                   "Edited by" ile aynı ad ve aynı sayfa. */
+                editor: {
+                  '@type': 'Person',
+                  name: EDITOR.name,
+                  url: `https://www.infodaily.net/author/${EDITOR.slug}`,
                 },
                 publisher: {
                   '@type': 'Organization',

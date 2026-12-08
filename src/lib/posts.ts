@@ -6,7 +6,7 @@ import remarkGfm from 'remark-gfm';
 import remarkHtml from 'remark-html';
 import readingTime from 'reading-time';
 import { CATEGORIES } from './categories';
-import { normalizeAuthorName } from './authors';
+import { normalizeAuthorName, EDITOR, type Author } from './authors';
 import { decodeEntities } from './entities';
 
 export { CATEGORIES } from './categories';
@@ -130,6 +130,11 @@ export function getPostsByCategory(category: string): Post[] {
 
 export function getPostsByAuthor(authorName: string): Post[] {
   return getAllPosts().filter(p => p.author === authorName);
+}
+
+/* Editör her yazının editörü; imza sahibi yalnızca kendi imzalı yazılarının. */
+export function getPostsForAuthor(author: Author): Post[] {
+  return author.slug === EDITOR.slug ? getAllPosts() : getPostsByAuthor(author.name);
 }
 
 export async function getPost(category: string, slug: string): Promise<Post | null> {
