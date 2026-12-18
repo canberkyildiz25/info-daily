@@ -1,14 +1,14 @@
 ---
-title: "Story-First RPGs Worth Playing, Plus This Year's Award Nominees"
-excerpt: "Seven role-playing games known for their writing, each with its Metacritic score and release date, and the five games up for Best RPG at The Game Awards on 10 December."
+title: "Story-First RPGs Worth Playing, Plus This Year's Best RPG Winner"
+excerpt: "Seven role-playing games known for their writing, each with its Metacritic score and release date, and The Blood of Dawnwalker, which won Best RPG at The Game Awards 2026."
 date: "2026-07-11"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-18"
 author: "InfoDaily Editorial Team"
 coverImage: "https://images.pexels.com/photos/23224881/pexels-photo-23224881.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-tags: ["RPGs", "story games", "The Game Awards", "Baldur's Gate 3", "Clair Obscur"]
+tags: ["RPGs", "story games", "The Game Awards", "The Blood of Dawnwalker", "Baldur's Gate 3", "Clair Obscur"]
 ---
 
-**Rewritten 2 December 2026.** An earlier version of this list called 2025 games "this year's" releases and gave no sources. Release dates and Metacritic scores below come from each game's Steam page, read on 2 December 2026. We haven't played every game here, so we say why each is worth a look and point you to where to check.
+**Updated 18 December 2026** with the results of The Game Awards 2026. **Rewritten 2 December 2026.** An earlier version of this list called 2025 games "this year's" releases and gave no sources. Release dates and Metacritic scores below come from each game's Steam page, read on 2 December 2026. We haven't played every game here, so we say why each is worth a look and point you to where to check.
 
 Some RPGs are about loot and builds. These are the ones people recommend for their characters, choices and worlds.
 
@@ -28,19 +28,20 @@ Some RPGs are about loot and builds. These are the ones people recommend for the
 
 **[Sea of Stars](https://store.steampowered.com/app/1244090/)** (Sabotage Studio, August 2023, Metacritic 87). A turn-based RPG "inspired by the classics," with timed button presses in combat. Its Steam page lists shared-screen co-op, so you can play it with someone else on one screen.
 
-## Up for Best RPG at The Game Awards 2026
+## The Blood of Dawnwalker Won Best RPG at The Game Awards 2026
 
-The Game Awards take place on 10 December. The five nominees for Best Role-Playing Game, [as listed by Game Informer](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026), are:
+At The Game Awards on 10 December, Best Role-Playing Game went to The Blood of Dawnwalker, according to [Game Informer's list of winners](https://gameinformer.com/the-game-awards-2026/2026/12/09/every-winner-at-the-game-awards-2026) and [NPR's](https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees).
+
+**[The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/)** (Rebel Wolves, September 2026). An open-world dark fantasy RPG set in 14th-century Europe. You play Coen, human by day and a vampire by night, in a story its Steam page says is shaped by your actions. Steam shows no Metacritic score for it yet. It was also nominated for Best Narrative, which went to Grand Theft Auto VI, the night's Game of the Year.
+
+The other four nominees, [as listed by Game Informer](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026), were:
 
 - **Final Fantasy Resonance**
 - **Fire Emblem: Fortune's Weave**
 - **Monster Hunter Stories 3: Twisted Reflection**
-- **[The Blood of Dawnwalker](https://store.steampowered.com/app/3751260/)** (Rebel Wolves, September 2026). An open-world dark fantasy RPG set in 14th-century Europe, where the main character is human by day and a vampire by night. It is also nominated for Best Narrative.
 - **[Trails in the Sky 2nd Chapter](https://store.steampowered.com/app/4225980/)** (Nihon Falcom, September 2026). The second part of the Trails in the Sky story, following Estelle Bright's search for Joshua.
 
-For a smaller story RPG from this year, **[Esoteric Ebb](https://store.steampowered.com/app/2057760/)** (March 2026), a single-player RPG inspired by tabletop games with dice rolls in tense encounters, is nominated for Best Debut Indie Game.
-
-We'll update this list once the winners are announced.
+For a smaller story RPG from this year, **[Esoteric Ebb](https://store.steampowered.com/app/2057760/)** (March 2026), a single-player RPG inspired by tabletop games with dice rolls in tense encounters, was nominated for Best Debut Indie Game. That award went to Orbitals.
 
 ## What These Games Have in Common
 
@@ -48,7 +49,7 @@ The RPGs people keep recommending for their stories tend to let choices change w
 
 ## Start With Baldur's Gate 3 or Disco Elysium
 
-If you want choices that matter, Baldur's Gate 3 is the obvious starting point. If you would rather read and talk than fight, Disco Elysium has the highest score of any game here. For something from the last two years, Clair Obscur: Expedition 33 is the one that won Game of the Year.
+If you want choices that matter, Baldur's Gate 3 is the obvious starting point. If you would rather read and talk than fight, Disco Elysium has the highest score of any game here. For something newer, Clair Obscur: Expedition 33 won Game of the Year in 2025, and The Blood of Dawnwalker is this year's Best RPG.
 
 **Sources**
 
@@ -64,3 +65,5 @@ If you want choices that matter, Baldur's Gate 3 is the obvious starting point. 
 - [Steam — Esoteric Ebb](https://store.steampowered.com/app/2057760/)
 - [Video Games Chronicle — The Game Awards 2025: complete list of winners](https://www.videogameschronicle.com/news/the-game-awards-2025-complete-list-of-winners-as-clair-obscur-wins-game-of-the-year-and-sets-a-new-record-for-awards)
 - [Game Informer — Here are the nominees for The Game Awards 2026](https://gameinformer.com/2026/11/17/here-are-the-nominees-for-the-game-awards-2026)
+- [Game Informer — Every winner at The Game Awards 2026](https://gameinformer.com/the-game-awards-2026/2026/12/09/every-winner-at-the-game-awards-2026)
+- [NPR (via KUOW) — The Game Awards: all 2026 winners and nominees](https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees)
