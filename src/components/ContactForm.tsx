@@ -9,7 +9,7 @@ export default function ContactForm() {
     return (
       <div role="status" className="border-l-2 border-[var(--accent)] pl-5 py-2">
         <h2 className="type-display type-display-m text-[var(--text-base)] mb-2">Message sent</h2>
-        <p className="text-[var(--text-muted)]">Thanks for reaching out. We'll get back to you within two business days.</p>
+        <p className="text-[var(--text-muted)]">Thanks for reaching out. We read every message, and if you reported an error we will check it and correct the guide.</p>
       </div>
     );
   }

@@ -8,7 +8,6 @@ import { CATEGORIES } from '@/lib/categories';
 const LINKS = [
   ...CATEGORIES.map(c => ({ href: `/category/${c.slug}`, label: c.label })),
   { href: '/articles', label: 'All articles' },
-  { href: '/videos', label: 'Videos' },
   { href: '/about', label: 'About' },
   { href: '/authors', label: 'Editorial standards' },
   { href: '/contact', label: 'Contact' },

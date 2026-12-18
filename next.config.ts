@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
       { source: '/technology/how-to-use-ai-to-write-better-emails', destination: '/technology/the-ai-tools-actually-worth-paying-for-in-2026', permanent: true },
       { source: '/technology/how-to-back-up-your-phone-photos-without-icloud-or-google-photos', destination: '/technology/how-to-back-up-your-data-like-a-pro', permanent: true },
       { source: '/gaming/best-party-games-for-game-night-with-friends-in-2026', destination: '/gaming/best-couch-co-op-games-to-play-with-your-partner-in-2026', permanent: true },
+      // Aralık 2026: başka kanalların videoları ve tarayıcı oyunları kaldırıldı
+      { source: '/videos', destination: '/', permanent: true },
+      { source: '/videos/:path*', destination: '/', permanent: true },
+      { source: '/games', destination: '/', permanent: true },
+      { source: '/games/:path*', destination: '/', permanent: true },
     ];
   },
   images: {

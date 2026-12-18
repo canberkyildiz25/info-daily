@@ -11,8 +11,6 @@ import type { Post } from '@/lib/posts';
 import ArticleCard, { formatCardDate } from '@/components/ArticleCard';
 import Reveal from '@/components/Reveal';
 import SectionHead from '@/components/SectionHead';
-import VideoBand from '@/components/VideoBand';
-import { getVideos } from '@/lib/videos';
 import { widePexels } from '@/lib/images';
 import { keepHyphenated } from '@/lib/typeset';
 
@@ -130,11 +128,6 @@ export default async function HomePage() {
   if (!lead) return null;
   const rest = allPosts.filter(p => p !== lead);
 
-  /* Teknoloji kanallarının (MKBHD, Linus Tech Tips, Fireship) son
-     videoları. Altı saatte bir tazeleniyor. YouTube yanıt vermezse bant
-     hiç çizilmiyor. */
-  const videos = (await getVideos('technology', 21600).catch(() => [])).slice(0, 5);
-
   /* Aynı yazı iki bantta görünmesin: gösterilenler buraya düşer. */
   const shown = new Set<string>([lead.slug]);
   const take = (pool: Post[], n: number) => {
@@ -174,15 +167,9 @@ export default async function HomePage() {
           </section>
         )}
 
-        {/* Watch — other people's reviews, credited, played in place. */}
-        {videos.length > 0 && (
-          <section aria-labelledby="watch" className="pt-20 sm:pt-28">
-            <Reveal>
-              <SectionHead id="watch" title="Watch" meta="Reviews from the channels we follow" href="/videos" linkLabel="All videos" />
-            </Reveal>
-            <Reveal delay={80}><VideoBand videos={videos} /></Reveal>
-          </section>
-        )}
+        {/* Aralık 2026: başka kanalların YouTube videolarını gösteren "Watch"
+            bandı kaldırıldı. Anasayfa yalnızca sitenin kendi yazılarını
+            gösteriyor; /videos ve /games anasayfaya yönleniyor. */}
 
         {/* Category bands. The first is a four-up grid; the second mirrors
             the Latest band so the rhythm changes on the way down. */}

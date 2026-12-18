@@ -3,7 +3,7 @@
  * arama, yazı tipi seçici, tema seçici, mobil menü, ve altında kaydırma
  * oklarıyla ikinci bir kategori satırı — sayfadaki en yoğun şey. Şimdi
  * logo solda; kategoriler, arama ve menü sağda. Geri kalan her şey (tüm
- * yazılar, About, Videos, Games, Editorial, tema, okuma yazı tipi) menüde.
+ * yazılar, About, Editorial, tema, okuma yazı tipi) menüde.
  *
  * Anasayfada başlık sahnenin parçası: koyu, ve sayfanın en üstündeyken
  * açılış görselinin üstünde saydam. */
@@ -29,8 +29,6 @@ const PRIMARY = CATEGORIES.map(c => ({
 
 const MORE = [
   { href: '/articles', label: 'All articles' },
-  { href: '/videos',  label: 'Videos' },
-  { href: '/games',   label: 'Games' },
 ];
 
 const ABOUT = [

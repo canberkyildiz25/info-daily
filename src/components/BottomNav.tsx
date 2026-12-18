@@ -55,12 +55,10 @@ export default function BottomNav() {
             <span className="text-[11px] font-medium">Sections</span>
           </button>
 
-          <Tab href="/videos" label="Videos" active={pathname.startsWith('/videos')}>
-            <svg {...ICON}><path d="M3 6h13v12H3zM16 10l5-3v10l-5-3" strokeLinejoin="round" /></svg>
-          </Tab>
-
-          <Tab href="/games" label="Games" active={pathname.startsWith('/games')}>
-            <svg {...ICON}><path d="M6 8h12a3 3 0 0 1 3 3v3a3 3 0 0 1-5.2 2L14 14h-4l-1.8 2A3 3 0 0 1 3 14v-3a3 3 0 0 1 3-3zM8 10v3M6.5 11.5h3M15.5 11h.01M17.5 13h.01" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          {/* Videos ve Games sekmeleri Aralık 2026'da kalktı; yerine
+              arşiv geldi. */}
+          <Tab href="/articles" label="Articles" active={pathname.startsWith('/articles')}>
+            <svg {...ICON}><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </Tab>
 
           <button

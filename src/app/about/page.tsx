@@ -141,7 +141,7 @@ export default function AboutPage() {
 
           <h2>Contact</h2>
           <p>
-            For corrections, questions or partnership enquiries, use the <Link href="/contact">contact page</Link>. We read every message and reply to most within two business days.
+            For corrections, questions or partnership enquiries, use the <Link href="/contact">contact page</Link>. We read every message.
           </p>
         </div>
       </div>
