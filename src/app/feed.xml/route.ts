@@ -1,20 +1,20 @@
-import { getAllPosts } from '@/lib/posts';
+import { getAllPosts, postTime } from '@/lib/posts';
 
 export const dynamic = 'force-dynamic';
 
 const SITE_URL = 'https://www.infodaily.net';
 const SITE_TITLE = 'InfoDaily — News and Guides That Show Their Sources';
-const SITE_DESCRIPTION = 'Technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.';
+const SITE_DESCRIPTION = 'World, business, technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.';
 
 export async function GET() {
   const posts = getAllPosts()
-    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+    .sort((a, b) => postTime(b) - postTime(a))
     .slice(0, 50);
 
   const items = posts
     .map(post => {
       const url = `${SITE_URL}/${post.category}/${post.slug}`;
-      const pubDate = new Date(post.date).toUTCString();
+      const pubDate = new Date(post.publishedAt ?? post.date).toUTCString();
       const tags = post.tags?.map(tag => `<category>${escapeXml(tag)}</category>`).join('') ?? '';
 
       return `

@@ -70,6 +70,12 @@ export interface Post {
   title: string;
   excerpt: string;
   date: string;
+  /* Saatli haber: dakikasına kadar yayın anı (ISO, UTC). Yoksa yazı yalnızca
+     günüyle tarihlenir. */
+  publishedAt?: string;
+  /* "Breaking" etiketinin kalkacağı an (ISO, UTC). Kontrol okurun
+     tarayıcısında yapılıyor; statik sayfada etiket bayatlayamaz. */
+  breakingUntil?: string;
   updatedAt?: string;
   canonicalUrl?: string;
   author: string;
@@ -109,6 +115,8 @@ export function getAllPosts(): Post[] {
         title: data.title,
         excerpt: data.excerpt,
         date: data.date,
+        publishedAt: data.publishedAt,
+        breakingUntil: data.breakingUntil,
         updatedAt: data.updatedAt,
         canonicalUrl: data.canonicalUrl,
         author: normalizeAuthorName(data.author),
@@ -121,7 +129,20 @@ export function getAllPosts(): Post[] {
     }
   }
 
-  return posts.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+  return posts.sort((a, b) => postTime(b) - postTime(a));
+}
+
+/* Yazının yayın anı: saatli haberde publishedAt, diğerlerinde gün başı. */
+export function postTime(post: Pick<Post, 'date' | 'publishedAt'>): number {
+  return new Date(post.publishedAt ?? post.date).getTime();
+}
+
+/* Anasayfadaki News bandı. İki haftadan eski haber banda girmiyor: haber
+   yazılmayan bir dönemde sayfanın en üstünde eski haber durmasın. */
+const NEWS_WINDOW_MS = 14 * 24 * 60 * 60 * 1000;
+export function getRecentNews(limit: number): Post[] {
+  const since = Date.now() - NEWS_WINDOW_MS;
+  return getAllPosts().filter(p => p.publishedAt && postTime(p) > since).slice(0, limit);
 }
 
 export function getPostsByCategory(category: string): Post[] {
@@ -160,6 +181,8 @@ export async function getPost(category: string, slug: string): Promise<Post | nu
     title: data.title,
     excerpt: data.excerpt,
     date: data.date,
+    publishedAt: data.publishedAt,
+    breakingUntil: data.breakingUntil,
     updatedAt: data.updatedAt,
     canonicalUrl: data.canonicalUrl,
     author: normalizeAuthorName(data.author),

@@ -33,8 +33,11 @@ inside it go dark without being edited.
   The lead is the post with `featured: true` in its frontmatter (newest wins
   if several), otherwise the newest post. Move that one line to change it.
   Below the fold the page becomes an index: Latest (one large, a list beside
-  it), Watch (review videos), then one band per section, each band a
-  different shape so the page does not read as one rail repeated.
+  it), then one band per section, each band a different shape so the page does
+  not read as one rail repeated. When there are timed news stories from the
+  last two weeks, a News band comes first: a ruled list with no photographs —
+  headline, summary, and the section and time at the right edge. It is the one
+  band made of type alone, which is what sets it apart from the card bands.
 - Reading pages: **Long Document.** A single reading column at a measured line
   length, serif text, the headline at display scale. The left margin holds
   the table of contents; above 1400px the right margin holds one ad slot.
@@ -117,8 +120,17 @@ videos, credited by name on every item. The front page loads thumbnails only;
 the YouTube player (youtube-nocookie) is created on click. Shorts are
 filtered out — vertical video does not sit in a 16:9 frame.
 
+## News stories
+A post is a timed news story when its frontmatter has `publishedAt` (ISO,
+UTC). It is dated to the minute, sorts by that time, and appears in the News
+band. `breakingUntil` (ISO, UTC) adds the word "Breaking" in the accent
+colour until that moment, checked in the reader's browser, so a static page
+can never carry a stale label. No red, no pulsing dot, no ticker.
+
 ## Navigation — N9, edge-aligned
-Wordmark left; Technology, Gaming, Articles; search; menu. That is all. The
+Wordmark left; the sections, from the single list in `lib/categories.ts`;
+search; menu. The row opens at 1024px, where seven sections fit; an eighth
+would need measuring again. Below that the menu lists them. That is all. The
 font picker, the theme picker, About, Videos, Games and Editorial move into the
 menu drawer. The header previously carried about twelve controls and a second
 row of category tabs, which is the densest thing on the page and the least

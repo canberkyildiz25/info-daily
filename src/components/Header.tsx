@@ -17,10 +17,10 @@ import { useTheme, THEMES } from './ThemeProvider';
 import { useFont, FONTS } from './FontProvider';
 import { CATEGORIES } from '@/lib/categories';
 
-/* Kategoriler tek kaynaktan geliyor (lib/categories). Beşe çıkınca Articles
-   başlıktan menüye taşındı: beş kategori ile arama ve menü 1024px'e sığıyor,
-   altısı sığmıyordu. Aynı sebeple masaüstü satırı md yerine lg'de açılıyor;
-   aradaki genişlikte kategoriler menüde ve alttaki bölüm çekmecesinde. */
+/* Kategoriler tek kaynaktan geliyor (lib/categories). Yedi kategori, arama ve
+   menü 1024px'e sığıyor (ölçüldü, Aralık 2026); sekizincisi eklenirse yeniden
+   bakılmalı. Masaüstü satırı bu yüzden md yerine lg'de açılıyor; aradaki
+   genişlikte kategoriler menüde ve alttaki bölüm çekmecesinde. */
 const PRIMARY = CATEGORIES.map(c => ({
   href: `/category/${c.slug}`,
   label: c.label,

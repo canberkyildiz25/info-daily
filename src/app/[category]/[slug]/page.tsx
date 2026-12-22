@@ -18,6 +18,9 @@ import type { Metadata } from 'next';
 import { authorNameToSlug, EDITOR } from '@/lib/authors';
 import { extractFaqFromHtml, buildFaqJsonLd } from '@/lib/faq';
 import { injectInternalLinks } from '@/lib/injectInternalLinks';
+import { NEWS_SECTIONS } from '@/lib/categories';
+import { formatStoryTime } from '@/lib/storyTime';
+import BreakingLabel from '@/components/BreakingLabel';
 
 export const revalidate = 86400; // ISR: regenerate each article page after 24h
 export const dynamicParams = true; // Allow non-pre-rendered articles to be generated on demand
@@ -164,7 +167,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                 )}
               </p>
               <p className="type-label text-[var(--text-muted)]">
-                <time dateTime={post.date}>{published}</time>
+                {post.breakingUntil && <BreakingLabel until={post.breakingUntil} />}
+                <time dateTime={post.publishedAt ?? post.date}>
+                  {published}{post.publishedAt && `, ${formatStoryTime(post.publishedAt)}`}
+                </time>
                 {updated && <> · Updated <time dateTime={post.updatedAt}>{updated}</time></>}
                 {' · '}{post.readingTime}
               </p>
@@ -234,9 +240,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
             dangerouslySetInnerHTML={{
               __html: JSON.stringify({
                 '@context': 'https://schema.org',
-                /* Kasım 2026'da açılan üç bölüm haber yazıyor; teknoloji ve
-                   oyun yazılarının çoğu rehber. */
-                '@type': ['science', 'streaming', 'consumer'].includes(category) ? 'NewsArticle' : 'Article',
+                '@type': post.publishedAt || NEWS_SECTIONS.includes(category) ? 'NewsArticle' : 'Article',
                 headline: post.title,
                 description: post.excerpt,
                 image: coverImage ? {
@@ -245,8 +249,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                   width: 1200,
                   height: 675,
                 } : undefined,
-                datePublished: post.date,
-                dateModified: post.updatedAt ?? post.date,
+                datePublished: post.publishedAt ?? post.date,
+                dateModified: post.updatedAt ?? post.publishedAt ?? post.date,
                 /* Masa imzalı yazılarda Organization: yazan bir birey değil.
                    Person yalnızca editörün kendi imzasını taşıyan yazılarda;
                    işaretleme sayfadaki imzayla aynı kişiyi söyler. */

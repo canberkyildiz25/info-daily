@@ -7,13 +7,13 @@ const SITE_UPDATED_AT = new Date('2026-08-28T00:00:00.000Z');
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const latestPostDate = posts.reduce((latest, post) => {
-    const candidate = new Date(post.updatedAt ?? post.date);
+    const candidate = new Date(post.updatedAt ?? post.publishedAt ?? post.date);
     return candidate > latest ? candidate : latest;
   }, new Date(0));
 
   const now = Date.now();
   const postEntries: MetadataRoute.Sitemap = posts.map(post => {
-    const effectiveDate = post.updatedAt ?? post.date;
+    const effectiveDate = post.updatedAt ?? post.publishedAt ?? post.date;
     const daysOld = (now - new Date(effectiveDate).getTime()) / (1000 * 60 * 60 * 24);
     return {
       url: `${SITE_URL}/${post.category}/${post.slug}`,
@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const latestCategoryPost = posts
       .filter(post => post.category === cat.slug)
       .reduce((latest, post) => {
-        const candidate = new Date(post.updatedAt ?? post.date);
+        const candidate = new Date(post.updatedAt ?? post.publishedAt ?? post.date);
         return candidate > latest ? candidate : latest;
       }, new Date(0));
 
@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/articles`, lastModified: latestPostDate, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${SITE_URL}/authors`, lastModified: new Date('2026-12-08'), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${SITE_URL}/author/canberk-yildiz`, lastModified: new Date('2026-12-08'), changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${SITE_URL}/about`, lastModified: new Date('2026-12-08'), changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${SITE_URL}/about`, lastModified: new Date('2026-12-22'), changeFrequency: 'monthly', priority: 0.5 },
     { url: `${SITE_URL}/contact`, lastModified: new Date('2026-04-01'), changeFrequency: 'monthly', priority: 0.4 },
     { url: `${SITE_URL}/privacy-policy`, lastModified: new Date('2026-04-01'), changeFrequency: 'yearly', priority: 0.3 },
     { url: `${SITE_URL}/terms`, lastModified: new Date('2026-04-01'), changeFrequency: 'yearly', priority: 0.3 },

@@ -32,12 +32,12 @@ export const metadata: Metadata = {
     default: 'InfoDaily — News and Guides That Show Their Sources',
     template: '%s | InfoDaily',
   },
-  description: 'Technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.',
+  description: 'World, business, technology, gaming, science, streaming and consumer news, explained with what it means for you and linked to every source.',
   /* Anahtar kelimeler sitede gerçekten yazı olan konulardan seçiliyor;
      Eylül'de burada içeriği olmayan sağlık, yemek, seyahat kelimeleri
      duruyordu. */
   keywords: [
-    'tech news', 'gaming news', 'space news', 'streaming prices', 'product recalls',
+    'world news', 'business news', 'tech news', 'gaming news', 'space news', 'streaming prices', 'product recalls',
     'how-to', 'PC hardware', 'console gaming', 'privacy settings', 'security',
   ],
   authors: [{ name: 'InfoDaily Editorial Team', url: 'https://www.infodaily.net' }],
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.infodaily.net',
     title: 'InfoDaily — News and Guides That Show Their Sources',
-    description: 'Technology, gaming, science, streaming and consumer news, linked to every source.',
+    description: 'World, business, technology, gaming, science, streaming and consumer news, linked to every source.',
     images: [
       {
         url: '/opengraph-image',
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     site: '@infodaily',
     creator: '@infodaily',
     title: 'InfoDaily — News and Guides That Show Their Sources',
-    description: 'Technology, gaming, science, streaming and consumer news, linked to every source.',
+    description: 'World, business, technology, gaming, science, streaming and consumer news, linked to every source.',
     images: ['/opengraph-image'],
   },
   robots: {

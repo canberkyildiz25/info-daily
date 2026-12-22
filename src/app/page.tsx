@@ -6,11 +6,12 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
-import { getAllPosts, CATEGORIES } from '@/lib/posts';
+import { getAllPosts, getRecentNews, CATEGORIES } from '@/lib/posts';
 import type { Post } from '@/lib/posts';
 import ArticleCard, { formatCardDate } from '@/components/ArticleCard';
 import Reveal from '@/components/Reveal';
 import SectionHead from '@/components/SectionHead';
+import NewsBand from '@/components/NewsBand';
 import { widePexels } from '@/lib/images';
 import { keepHyphenated } from '@/lib/typeset';
 
@@ -136,6 +137,7 @@ export default async function HomePage() {
     return out;
   };
 
+  const news = take(getRecentNews(5), 5);
   const [latestLead, ...latestList] = take(rest, 5);
   const bands = CATEGORIES.map(cat => {
     const all = allPosts.filter(p => p.category === cat.slug);
@@ -149,6 +151,9 @@ export default async function HomePage() {
       <LeadStory post={lead} />
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10">
+
+        {/* News — timed stories, type only. Absent when there are none. */}
+        {news.length > 0 && <NewsBand posts={news} />}
 
         {/* Latest — one large, a quiet list beside it. */}
         {latestLead && (

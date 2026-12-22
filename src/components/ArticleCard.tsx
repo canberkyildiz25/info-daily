@@ -30,6 +30,8 @@ interface ArticleCardProps {
 const CATEGORY_TINT: Record<string, string> = {
   technology: 'bg-accent-800',
   gaming: 'bg-accent-900',
+  world: 'bg-accent-800',
+  business: 'bg-accent-900',
   science: 'bg-accent-700',
   streaming: 'bg-accent-900',
   consumer: 'bg-accent-800',

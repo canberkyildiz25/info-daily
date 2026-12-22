@@ -51,6 +51,13 @@ const PATHS: Record<string, ReactElement> = {
       <path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5M3 12h18" />
     </>
   ),
+  // Dünya — küre, meridyen ve ekvator
+  world: (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.1 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.1-3.6-8.5s1.2-6.2 3.6-8.5Z" />
+    </>
+  ),
   // Bilim — erlenmayer
   science: (
     <path d="M9.5 3v6.2L4.6 18a2 2 0 0 0 1.7 3h11.4a2 2 0 0 0 1.7-3l-4.9-8.8V3M8 3h8M7.2 14h9.6" />
