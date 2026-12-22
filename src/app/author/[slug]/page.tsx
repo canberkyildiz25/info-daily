@@ -90,7 +90,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       </PageHead>
 
       <div className="max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-10">
-        <SectionHead id="guides" title={isPerson ? 'Articles he edited' : 'Articles'} meta={`${allPosts.length} in the archive`} />
+        <SectionHead id="guides" title={isPerson ? 'Articles he wrote or edited' : 'Articles'} meta={`${allPosts.length} in the archive`} />
         {posts.length === 0 ? (
           <p className="text-[var(--text-muted)] py-20">No articles yet.</p>
         ) : (

@@ -27,9 +27,10 @@ export const EDITORIAL_TEAM: Author = {
   joinedYear: 2025,
 };
 
-/* Yazılar masanın imzasıyla çıkıyor; bu kişi onları yazmadı, yayına girip
-   girmeyeceğine karar veriyor. O yüzden imzada "By" değil "Edited by"
-   olarak görünür ve her yazının editörüdür. Biyografide yalnızca onun
+/* Yazılar masanın imzasıyla çıkıyor; bu kişi onların yayına girip
+   girmeyeceğine karar veriyor. O yüzden imzada "Edited by" olarak görünür
+   ve her yazının editörüdür. Kendi başından geçeni anlattığı yazılar ise
+   onun imzasıyla çıkar. Biyografide yalnızca onun
    onayladığı bilgi var: yazılım eğitimi. İşveren ve fotoğraf yok. */
 export const EDITOR: Author = {
   name: 'Canberk Yıldız',
@@ -37,7 +38,7 @@ export const EDITOR: Author = {
   kind: 'person',
   title: 'Editor and publisher',
   bio: 'Canberk Yıldız is a full-stack web developer who built InfoDaily and runs it. He decides which articles are published, and when one is corrected, rewritten or retired.',
-  longBio: 'Canberk Yıldız is a full-stack web developer, trained at GoIT in 2026, who built InfoDaily and runs it. Articles appear under the InfoDaily Editorial Team byline. As editor, he decides which of them are published, and when one is corrected, rewritten or retired because its information stopped being true. Unless an article says otherwise, he has not tested the products it covers.',
+  longBio: 'Canberk Yıldız is a full-stack web developer, trained at GoIT in 2026, who built InfoDaily and runs it. Articles appear under the InfoDaily Editorial Team byline, except those about his own experience, which carry his name. As editor, he decides which of them are published, and when one is corrected, rewritten or retired because its information stopped being true. Unless an article says otherwise, he has not tested the products it covers.',
   specialty: 'Editing and publishing',
   avatarColor: 'bg-accent-900',
   avatar: '',
@@ -47,10 +48,9 @@ export const EDITOR: Author = {
 
 export const AUTHORS: Author[] = [EDITORIAL_TEAM, EDITOR];
 
-/* Yazı dosyalarındaki author alanı ne derse desin imza masanındır. */
-export function normalizeAuthorName(_name?: string): string {
-  void _name;
-  return EDITORIAL_TEAM.name;
+/* İmza ya editöründür ya masanın; başka bir ad yazılmışsa masaya döner. */
+export function normalizeAuthorName(name?: string): string {
+  return name === EDITOR.name ? EDITOR.name : EDITORIAL_TEAM.name;
 }
 
 export function getAuthorByName(name: string): Author | undefined {

@@ -126,7 +126,7 @@ export default function AboutPage() {
 
           <h2>Who writes it</h2>
           <p>
-            Articles are published under the <strong>InfoDaily Editorial Team</strong> byline and edited by <Link href="/author/canberk-yildiz">Canberk Yıldız</Link>, a full-stack web developer who built InfoDaily and runs it. He decides which articles are published, and when one is corrected, rewritten or retired. We do not invent personal profiles or credentials to look more authoritative. <Link href="/authors">More about who writes InfoDaily</Link>.
+            Articles are published under the <strong>InfoDaily Editorial Team</strong> byline and edited by <Link href="/author/canberk-yildiz">Canberk Yıldız</Link>, a full-stack web developer who built InfoDaily and runs it. He decides which articles are published, and when one is corrected, rewritten or retired. Articles about his own experience carry his name instead. We do not invent personal profiles or credentials to look more authoritative. <Link href="/authors">More about who writes InfoDaily</Link>.
           </p>
 
           <h2>Corrections</h2>

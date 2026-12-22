@@ -41,7 +41,7 @@ export default function AuthorsPage() {
       <PageHead
         label="Editorial"
         title="Who writes InfoDaily"
-        intro="We publish practical guides and timely explainers under one editorial byline, and every article is edited by a named person. Here is who they are, what we cover, and what to expect from every article."
+        intro="We publish practical guides and timely explainers under one editorial byline, and every article is edited by a named person, who signs the ones about his own experience. Here is who they are, what we cover, and what to expect from every article."
       >
         <p className="type-label mt-6 text-[var(--text-muted)] tabular-nums">
           {total} articles · {CATEGORIES.length} sections · one editorial desk · one editor

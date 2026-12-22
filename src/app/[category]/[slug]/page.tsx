@@ -105,6 +105,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
 
   const headings = extractHeadings(contentWithLinks);
 
+  /* Editörün kendi imzasını taşıyan yazı: imza ve işaretleme tek kişiyi gösterir. */
+  const byEditor = post.author === EDITOR.name;
   const published = new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
   const updated = post.updatedAt && post.updatedAt !== post.date
     ? new Date(post.updatedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
@@ -146,17 +148,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                 >
                   {post.author}
                 </Link>
-                {/* Dar ekranda "Edited by" ikinci satıra bütün olarak iner. */}
-                <span className="block sm:inline">
-                  <span className="hidden sm:inline" aria-hidden>{' · '}</span>
-                  {'Edited by '}
-                  <Link
-                    href={`/author/${EDITOR.slug}`}
-                    className="font-semibold text-[var(--text-base)] hover:text-[var(--accent)] transition-colors"
-                  >
-                    {EDITOR.name}
-                  </Link>
-                </span>
+                {/* Dar ekranda "Edited by" ikinci satıra bütün olarak iner.
+                    Editörün kendi yazısında aynı ad iki kez yazılmaz. */}
+                {!byEditor && (
+                  <span className="block sm:inline">
+                    <span className="hidden sm:inline" aria-hidden>{' · '}</span>
+                    {'Edited by '}
+                    <Link
+                      href={`/author/${EDITOR.slug}`}
+                      className="font-semibold text-[var(--text-base)] hover:text-[var(--accent)] transition-colors"
+                    >
+                      {EDITOR.name}
+                    </Link>
+                  </span>
+                )}
               </p>
               <p className="type-label text-[var(--text-muted)]">
                 <time dateTime={post.date}>{published}</time>
@@ -242,15 +247,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ catego
                 } : undefined,
                 datePublished: post.date,
                 dateModified: post.updatedAt ?? post.date,
-                /* Person değil Organization: yazan bir birey değil, editör masası.
-                   Person olarak işaretlemek arama motoruna bir kişi varmış gibi
-                   bildirir ve sayfadaki imzayla çelişir. jobTitle/knowsAbout da
-                   kaldırıldı — o alanlar sahte kimliklerden geliyordu. */
-                author: {
-                  '@type': 'Organization',
-                  name: post.author,
-                  url: 'https://www.infodaily.net/authors',
-                },
+                /* Masa imzalı yazılarda Organization: yazan bir birey değil.
+                   Person yalnızca editörün kendi imzasını taşıyan yazılarda;
+                   işaretleme sayfadaki imzayla aynı kişiyi söyler. */
+                author: byEditor
+                  ? {
+                      '@type': 'Person',
+                      name: EDITOR.name,
+                      url: `https://www.infodaily.net/author/${EDITOR.slug}`,
+                    }
+                  : {
+                      '@type': 'Organization',
+                      name: post.author,
+                      url: 'https://www.infodaily.net/authors',
+                    },
                 /* Editör gerçek bir kişi, o yüzden Person; imzadaki
                    "Edited by" ile aynı ad ve aynı sayfa. */
                 editor: {

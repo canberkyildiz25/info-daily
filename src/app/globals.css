@@ -413,6 +413,10 @@ body {
 .article-body :where(blockquote) { font-style: normal; font-weight: 400; }
 .article-body :where(strong) { font-weight: 650; }
 
+/* Eklenti satır içi kodun iki yanına ters tırnak basıyor; harf ailesi yetiyor. */
+.article-body :where(code)::before,
+.article-body :where(code)::after { content: none; }
+
 /* ─── Tablolar ──────────────────────────────────────────
    Gazete tablosu düzeni: üstte iki piksellik mürekkep çizgi, başlık
    satırının altında bir piksellik mürekkep çizgi, satırlar arasında
